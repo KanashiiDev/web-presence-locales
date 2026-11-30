@@ -47,6 +47,7 @@
   "chart.summary.dialog.title": "Изменить URL изображения",
   "chart.summary.dialog.error.protocol": "Недопустимый протокол.",
   "chart.summary.dialog.error.invalid": "Введите корректный URL.",
+  "chart.capture.rows": "Строки",
   "chart.capture.title": "Макет",
   "chart.capture.resolution": "Разрешение",
   "chart.capture.small": "Маленький",
@@ -55,7 +56,6 @@
   "chart.capture.wide": "Широкий",
   "chart.capture.tall": "Высокий",
   "chart.capture.auto": "Авто",
-  "chart.capture.rows": "Строки",
   "settings.save": "Сохранить изменения",
   "settings.reset": "Сбросить по умолчанию",
   "settings.port": "Порт",
@@ -91,6 +91,5 @@
   "settings.newPort": "Подключение к новому порту...",
   "settings.redirect.fail": "Не удалось выполнить перенаправление, пожалуйста, обновите вручную",
   "settings.saving": "Сохранение...",
-  "settings.saved": "Сохранено!",
-  "footer.text": "Web Presence - KanashiiDev"
+  "settings.saved": "Сохранено!"
 }

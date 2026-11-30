@@ -91,6 +91,5 @@
   "settings.newPort": "Verbindung zum neuen Port wird hergestellt...",
   "settings.redirect.fail": "Weiterleitung fehlgeschlagen, bitte manuell aktualisieren",
   "settings.saving": "Wird gespeichert...",
-  "settings.saved": "Gespeichert!",
-  "footer.text": "Web Presence von KanashiiDev"
+  "settings.saved": "Gespeichert!"
 }

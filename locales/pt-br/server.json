@@ -91,6 +91,5 @@
   "settings.newPort": "Conectando à nova porta...",
   "settings.redirect.fail": "Falha no redirecionamento, atualize manualmente",
   "settings.saving": "Salvando...",
-  "settings.saved": "Salvo!",
-  "footer.text": "Web Presence por KanashiiDev"
+  "settings.saved": "Salvo!"
 }

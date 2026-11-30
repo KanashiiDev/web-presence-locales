@@ -4,10 +4,10 @@
   "lang": "it",
   "source": {
     "repo": "KanashiiDev/web-presence",
-    "commit": "12ea65b0cac6f8e7fc8fb464ee140f22a9e87f3c",
+    "commit": "26db7ee453f5e769aba5ef0d5b3356c09642f1f3",
     "blobs": {
-      "extension": "3ff7527103fd5d98b10fde4383d5286ebf1d8870",
-      "server": "786c1f36e63699cb0c10d45454aa1e86ddc16f56",
+      "extension": "6241e332fc8fbdf9615f07b9ce5a32cb03aa6523",
+      "server": "37662e05d74d633272b94ee6e472a0a27e5b7933",
       "shared": "c6ad8ec024fb71d944c5342d35c0c0f1af865495"
     }
   },
@@ -2886,7 +2886,7 @@
       }
     },
     "server": {
-      "targetBlobSha": "27bf04105aba90fadcbe77707f285ac57125146b",
+      "targetBlobSha": "bc6dc97f1bfe5fc9a13ad0875fa4b0f1d6b8905f",
       "keys": {
         "actions.toggle_view": {
           "sourceHash": "b0c7657dd7bfbaee45c1016fddf0ea804691a2e6da7d260d5e1fa49c04a965da"
@@ -3025,9 +3025,6 @@
         },
         "chart.video.other": {
           "sourceHash": "affd51cc5309fff195818c755cb8477ba0674f4acb5490ef6cc66de2be3696eb"
-        },
-        "footer.text": {
-          "sourceHash": "b5085e431ea3de9ce95b569886b6507e77b9c05deefa1de7bf1d0a96bda05627"
         },
         "history.release_hint": {
           "sourceHash": "0ae4033bd55e9a930bcae7a42fa09ffaef4a394e0c788b88c6e28eeede96bde7"

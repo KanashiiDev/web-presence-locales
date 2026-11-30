@@ -91,6 +91,5 @@
   "settings.newPort": "Łączenie z nowym portem...",
   "settings.redirect.fail": "Przekierowanie nie powiodło się, odśwież stronę ręcznie",
   "settings.saving": "Zapisywanie...",
-  "settings.saved": "Zapisano!",
-  "footer.text": "Web Presence autorstwa KanashiiDev"
+  "settings.saved": "Zapisano!"
 }

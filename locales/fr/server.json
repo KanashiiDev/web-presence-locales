@@ -47,6 +47,7 @@
   "chart.summary.dialog.title": "Modifier l’URL de l’image",
   "chart.summary.dialog.error.protocol": "Protocole invalide.",
   "chart.summary.dialog.error.invalid": "Entrez une URL valide.",
+  "chart.capture.rows": "Lignes",
   "chart.capture.title": "Disposition",
   "chart.capture.resolution": "Résolution",
   "chart.capture.small": "Petit",
@@ -58,7 +59,6 @@
   "settings.save": "Enregistrer les modifications",
   "settings.reset": "Réinitialiser par défaut",
   "settings.port": "Port",
-  "chart.capture.rows": "Lignes",
   "settings.port.note": "Port d’écoute du serveur",
   "settings.discord_web_support": "Support Web Discord",
   "settings.discord_web_support.note": "Activer le support Web Discord.",
@@ -91,6 +91,5 @@
   "settings.newPort": "Connexion à un nouveau port...",
   "settings.redirect.fail": "Échec de la redirection, veuillez actualiser manuellement",
   "settings.saving": "Enregistrement...",
-  "settings.saved": "Enregistré !",
-  "footer.text": "Web Presence par KanashiiDev"
+  "settings.saved": "Enregistré !"
 }

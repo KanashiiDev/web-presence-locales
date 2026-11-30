@@ -4,10 +4,10 @@
   "lang": "nl",
   "source": {
     "repo": "KanashiiDev/web-presence",
-    "commit": "12ea65b0cac6f8e7fc8fb464ee140f22a9e87f3c",
+    "commit": "26db7ee453f5e769aba5ef0d5b3356c09642f1f3",
     "blobs": {
-      "extension": "3ff7527103fd5d98b10fde4383d5286ebf1d8870",
-      "server": "786c1f36e63699cb0c10d45454aa1e86ddc16f56",
+      "extension": "6241e332fc8fbdf9615f07b9ce5a32cb03aa6523",
+      "server": "37662e05d74d633272b94ee6e472a0a27e5b7933",
       "shared": "c6ad8ec024fb71d944c5342d35c0c0f1af865495"
     }
   },
@@ -2865,7 +2865,7 @@
       }
     },
     "server": {
-      "targetBlobSha": "1687b294f9e3a150789e533d3790079464980cb7",
+      "targetBlobSha": "fbe4d321ac8c7dbc4f8a8baab96ab5fb727f1c09",
       "keys": {}
     },
     "shared": {
