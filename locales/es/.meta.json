@@ -4,16 +4,16 @@
   "lang": "es",
   "source": {
     "repo": "KanashiiDev/web-presence",
-    "commit": "856eaf7b54af7ec38dd95308973aa6db3eb5330b",
+    "commit": "9668aaacd49a0648d3aa4c54d484c61401558558",
     "blobs": {
-      "extension": "879eae3f7f63aa91c6c7bf090a0528a8a002822d",
+      "extension": "733c458798640dd7862cc14384fbcab2f4b5c551",
       "server": "37662e05d74d633272b94ee6e472a0a27e5b7933",
       "shared": "c6ad8ec024fb71d944c5342d35c0c0f1af865495"
     }
   },
   "namespaces": {
     "extension": {
-      "targetBlobSha": "88cbef6b327e24b334f631bb43f75d44c58a1d5d",
+      "targetBlobSha": "bc3011bdf8be2741337e874476ef82b43111240c",
       "keys": {
         "backup.export": {
           "sourceHash": "4b996e887a0b1f06c4cda9284373fbd9a6456832e24011cc79ae5af40274955e"
@@ -1418,18 +1418,6 @@
         },
         "stats.yesterday": {
           "sourceHash": "1ce8af62a445fb658874b4c555683a9034f5078a334fdd92f5eda2c8fbff064a"
-        },
-        "translationEditor.confirmModal.localOnly": {
-          "sourceHash": "2059bcf8e68b6010f9043d85044cf951e52ca02a26bc42b8f1f4e056d13b0688"
-        },
-        "translationEditor.confirmModal.question": {
-          "sourceHash": "86b113f5f51f61a082f92af6204914c3971ac65c3e46b9f39a33fdbba8b09dc0"
-        },
-        "translationEditor.confirmModal.submit": {
-          "sourceHash": "f8753311bc8b1f4f7a4631ebfd73769ae7e2c5c7dd7adeb7d96f474c4fe09cb1"
-        },
-        "translationEditor.confirmModal.title": {
-          "sourceHash": "f1f4d095ec19a04990bb83c0e68ea61c09b538627e09ab1191b15a4c40eca0c1"
         },
         "translationEditor.conflictTitle": {
           "sourceHash": "c4bab7353d76ebc5bb680e1b801ade33f1eb616a868f0b4a9361cf3b2b85278b"
