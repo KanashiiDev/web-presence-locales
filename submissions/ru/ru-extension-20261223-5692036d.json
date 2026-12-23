@@ -1,0 +1,942 @@
+{
+  "schemaVersion": 1,
+  "id": "ru-extension-20261223-5692036d",
+  "lang": "ru",
+  "ns": "extension",
+  "baseCommit": "388d5f226c55f1646f590313e4988e21825c7f84",
+  "source": {
+    "commit": "cbdfe266e42bc37b3c7bc698cac3031ff25fe458"
+  },
+  "changes": {
+    "history.deleteSelected": {
+      "value": "Удалить выбранное ({count})",
+      "baseTargetHash": "df5e6bd7663062d917aea7fe017e60661a20b834cba1901bad329048c89993eb",
+      "sourceHash": "7c95a1647984d74eb15f1b0ffcb0463d274dff484c657e61c191421ebaf93317"
+    },
+    "history.confirm.delete": {
+      "value": "Удалить выбранные записи из текущего отфильтрованного списка ({count})?",
+      "baseTargetHash": "d61bcf394238b4589e60e9dfb0e4739cf6feba829fb2405af509113c25155740",
+      "sourceHash": "1b36409da814e8ca1012f9c007a86c5c7bf2748252cacc15c717a01d6a6b0bb2"
+    },
+    "history.confirm.deleteAll": {
+      "value": "Удалить все записи истории ({count})?",
+      "baseTargetHash": "4d2add60d2d1ddd4f7464fab99467b8c77cf73f98ae59d85b9716463f64da5da",
+      "sourceHash": "a8542a68aceb8f58b67ca7d1db38f22c68956024e334192e4358c22b759e8e4f"
+    },
+    "button.back": {
+      "value": "Назад",
+      "baseTargetHash": "df9987a0ff84c580435be323ae9b4f53b784d549f95b08b110fd1e8ce742023c",
+      "sourceHash": "98aafba68e7e83525daf098678a4a53b3b9d2e05816245110b40c120bb3e0101"
+    },
+    "stats.totalPlays.count": {
+      "value": "Воспроизведений: {count}",
+      "baseTargetHash": "d03be7cf9eb3be9a8510ff5000b2e4f0062150a546bb18e2a5036b7962db740d",
+      "sourceHash": "6c55f06896e86b259b5a33ddf8f03fbc0968a756456387ac07d4d04650dd75f8"
+    },
+    "stats.alert.emptyDate": {
+      "value": "Выберите дату начала",
+      "baseTargetHash": "a7eb5e464e05c57cd28649feaeef8a1febf18ed7cd10f61ba30fa5dfe5dbfe01",
+      "sourceHash": "eae968f3710b7a9983e46ecdb4f577b99eb2b09b2fcf77f19e4cef1b90c24ab7"
+    },
+    "debug.clearSearch": {
+      "value": "Очистить поиск",
+      "baseTargetHash": "5a0c64666257c7aeb84420733cd1f46a6c06e211513a5b044c1a7a494d7776e9",
+      "sourceHash": "fe4110c5d6b85faa47172f87d754e4d19bbf0769649a06febd2de417118f5a1c"
+    },
+    "settings.debug.desc": {
+      "value": "Просматривайте журналы отладки!",
+      "baseTargetHash": "06970c0102116e8a946bfbae8e5adcc128fa02f1c8b0fbd63541ede4088ca10f",
+      "sourceHash": "79bd210b3a63d069207e53ee890d76d79714e387f9ea3bea25dc56b349797c6b"
+    },
+    "settings.desc": {
+      "value": "Управляйте настройками Web Presence!",
+      "baseTargetHash": "f1456985bc53d4b8dac440166f5f35faa3de3b48ad3f9eb1fa3cf4d99c8afdf3",
+      "sourceHash": "25b8c45cddf52a852d9c625bea5b90c1e506d5dad621ba49fbacec6aa2b60939"
+    },
+    "settings.backup.title": {
+      "value": "Резервное копирование / восстановление",
+      "baseTargetHash": "b378d6115d8140e012fa7e322097c6989db268be1e71b1c85582078ee5f80030",
+      "sourceHash": "8d8cc647d8bd3e99e72a117028f5a67be39362ddd1913ea5e76981cba24a84fc"
+    },
+    "settings.backup.desc": {
+      "value": "Создавайте резервные копии и восстанавливайте настройки Web Presence!",
+      "baseTargetHash": "74ec071fe0268fd11aab6df5376e3aa1179e7ac67971c692f491dca45bc6dcfb",
+      "sourceHash": "c356bfb7630649003073092c3f010df3d954e10ef539565fa25335df6ee8e0d1"
+    },
+    "settings.filter.desc": {
+      "value": "Управляйте активностями, которые нужно фильтровать!",
+      "baseTargetHash": "3256091b6e50e67c3d87268413c9c55b61e4987ea9ba037217f169c76f365a51",
+      "sourceHash": "92a8d9587b2db3392a72584834f222cd0990def3704825685b9ec7b6ab46dfbd"
+    },
+    "settings.priority.desc": {
+      "value": "Выберите, активность какого сайта будет отображаться при одновременном воспроизведении на нескольких сайтах!",
+      "baseTargetHash": "8bf94357c0f48096a55083b0d0c50c406d3d9b5e9c793b5d51be70f718821d06",
+      "sourceHash": "0ee3f342e67a38b5ce814938ef6d00d499419763286660ee62a24191107ed64e"
+    },
+    "settings.priority.add": {
+      "value": "Добавить в список приоритетов",
+      "baseTargetHash": "9f0a47e593ce4a37149f9436905663043f193499d9e747c3eb385e01bb2d4641",
+      "sourceHash": "30a8b9cfb2ca0e7506fd22e3915e847a4a467ab2627a5203655fd2279b805dbc"
+    },
+    "settings.priority.remove": {
+      "value": "Убрать из списка приоритетов",
+      "baseTargetHash": "dba3d8f4d0c487db42e7963ca1454857c2aceadb000bdf4b8bbea7be6b2a8eac",
+      "sourceHash": "00f19dfb5e41a7a5b0503f8184ebaa5bded9c8db7d7ee6e09969bf1bf8a566ac"
+    },
+    "settings.customstatus.saveComplete": {
+      "value": "Профиль своего статуса сохранён.",
+      "baseTargetHash": "11b9eaf0a1f58a4effc862b98642946ce471aeabe5df38e5ca36a0c5b7983c0f",
+      "sourceHash": "9a0a047effe737a7801645487acb2666187a6081ab7a0a5e720a4efe7a60f8e9"
+    },
+    "settings.lastfm.status.notConfigured": {
+      "value": "Не настроено — добавьте ключ и секрет API в настройках.",
+      "baseTargetHash": "9e31eea07f0d89d0e66e1cbaa50bbaf6c1da4ef764ad31d47a0121763d224e6b",
+      "sourceHash": "0123955c8c4f23583d92c564f3468083f02ec8f4b342425e2f2d341df502f20e"
+    },
+    "settings.lastfm.status.notAuthorized": {
+      "value": "Не авторизовано — получите ключ сеанса в настройках.",
+      "baseTargetHash": "fadbfcbc115af73a764d46b9eb1bbb26167d8d32ce60ae8526c6b11b48bd89ec",
+      "sourceHash": "0314c28664a2486d14092b3d3e727ab3d249b3c677dd23b53384e9680c69a79e"
+    },
+    "settings.lastfm.status.sessionExpired": {
+      "value": "Срок действия сеанса истёк — пройдите авторизацию повторно для подключения.",
+      "baseTargetHash": "557e106fb7fc1dce420090e97707cc741f1ccdc36a7f903e0db47746283cb23a",
+      "sourceHash": "6d57254c8c89e23a25f87225b71a9c2bb87cad545e1e3c811708efa3e84d32ad"
+    },
+    "settings.lastfm.apiBuiltinPlaceholder": {
+      "value": "Используется встроенный ключ",
+      "baseTargetHash": "0dd45d44082ae2a66fadea5429f70ab2c18517c7a1b378e119bad403cc5e6cc0",
+      "sourceHash": "608bfa076878ddc5567138b8c7b9b1c45282cc6e3db6ca1415423c5d862605c6"
+    },
+    "settings.lastfm.sessionTitle": {
+      "value": "Ключ сеанса",
+      "baseTargetHash": "2132327319c82efa1a1104c277e6cea6a7c0316d6bb2aca02af4eba198b0ab1c",
+      "sourceHash": "36c985e0450eb3964bd204a9ee48a14b147206dd26389e4001b13ec346655a37"
+    },
+    "settings.lastfm.session.expired": {
+      "value": "Срок действия сеанса истёк",
+      "baseTargetHash": "e5df07e03cd6355687bc4bb8375388ca4d8fe32397f828c125919fbadcf78566",
+      "sourceHash": "a411fb35d1d2f243f3f16e476a9e8496d5f37f3be005604fd0c0d8762f5ad5bc"
+    },
+    "settings.lastfm.session.hint": {
+      "value": "Откроется вкладка Last.fm для подтверждения. После подтверждения подключение завершится автоматически.",
+      "baseTargetHash": "370de8cf6117852b01446a053a6a215c74cf62619f86f28b481abc76c165a0ad",
+      "sourceHash": "fbefcb8eddaac73b29b370ab4f127ef80a88a5edcf5a110bb5019e82123645c8"
+    },
+    "settings.lastfm.sessionBtn": {
+      "value": "Получить ключ сеанса",
+      "baseTargetHash": "e93db99cd9cf2801c650499bff2212fed29bbf5391b86ea5690fe741342a9708",
+      "sourceHash": "99c495dd9fd55e9e310b88a5f5d195a08f3b7f8e73e9918be1a1396795eb2789"
+    },
+    "settings.lastfm.sessionBtnAgain": {
+      "value": "Авторизоваться повторно",
+      "baseTargetHash": "95f013e18f0c0824574aca891c4e596f7ec5c7c7ec8578a7d0a3b0abe6dd9a40",
+      "sourceHash": "a56ebeec1f8d89c0cd6a4b2dfb40cffeba2a81161e852b4cb6751c888c88dc8f"
+    },
+    "settings.lastfm.status.waiting": {
+      "value": "Ожидание вашего подтверждения на Last.fm...",
+      "baseTargetHash": "9955746e2a4cb2be5d2ffbdca992810d8d090b6c0df3fe45270f4a901cc17115",
+      "sourceHash": "7c21833e16bc980a8a33a29a5ef874e7b93ac3205662a3f260dc6a70244c5699"
+    },
+    "settings.lastfm.auth.success": {
+      "value": "Ключ сеанса Last.fm получен — скробблинг готов к работе.",
+      "baseTargetHash": "2d0964f55ed7888784ed0d6cc83041e60aea7a3e348662963e9d5bd63598e386",
+      "sourceHash": "9c055f639b164160c6c25b46f065f64b6f15d002a3b548361c8bced7376ef6f3"
+    },
+    "lastfm.tutorial.toggle": {
+      "value": "Этот переключатель включает и отключает скробблинг. Если аккаунт ещё не авторизован, при включении автоматически откроется окно настроек.",
+      "baseTargetHash": "472e879d7fcb107ecda53063f197061a44a67adcc130e25ef81c1e04b03a4f00",
+      "sourceHash": "f816735a5e92f7987ab127b3c1564e12b56f771c0204d8fc8f2ec291547f42bc"
+    },
+    "lastfm.tutorial.allowList": {
+      "value": "В Last.fm отправляются данные о прослушивании только с разрешённых сайтов из этого списка. Перетащите сайт сюда или нажмите кнопку с плюсом в его строке; ненужные сайты удалите.",
+      "baseTargetHash": "76b575bbc5f523ea9332d0decb666e24719876ea1695a163769ffe6c46a35e98",
+      "sourceHash": "30565c3e25b85b61b9a2d1560b56f4629f74e32300fdadb4dc4427d491bc9433"
+    },
+    "settings.backgroundImage.toggle": {
+      "value": "Показать или скрыть параметры",
+      "baseTargetHash": "eba0da117db82300decb3511ccee502d6718ead27ee5a0764fefd008cb03d202",
+      "sourceHash": "edd7053ed7d9fe6b255b2825420ec73890a90a7c9531a30002d90d718df9aecd"
+    },
+    "settings.backgroundImage.positionX": {
+      "value": "Положение",
+      "baseTargetHash": "a3828764bc17d2d40b81a04115b8a5b94b306090081edc2e906af0e4231d25de",
+      "sourceHash": "0797b40798da122e196766293140489ebc2036451184c663e1ac4e615bfd9ab8"
+    },
+    "settings.restart": {
+      "value": "Перезапустить расширение",
+      "baseTargetHash": "6815374a7c3b0df89a2cba4772c71a1a6a15c8855a6f22ae0c94c3ec22c2017c",
+      "sourceHash": "3b38d16849612f977d47e204e1b2cdfb7d830f84302d4913181d9ffa87e51f24"
+    },
+    "settings.factory": {
+      "value": "Сбросить до заводских настроек (по умолчанию)",
+      "baseTargetHash": "58b9076b5a2ed79059caca753efb75e980f0c9691ef25051fb34b7e1f0e0e0c9",
+      "sourceHash": "8af4ca746d85a1a45b3cfe17edd9ec6f9febf321670c1d2d59310e6e46147bdd"
+    },
+    "settings.factory_confirm": {
+      "value": "Настройки расширения будут сброшены. Подтвердить?",
+      "baseTargetHash": "332c51a30cbf4237f1391253444395df0a5f286c53373d461c957d293d6ba9b1",
+      "sourceHash": "702917bf96d91205a60320c4c60f2877520e84537a9016aa11dc581a51f12f63"
+    },
+    "settings.normalization.cleanTitle": {
+      "value": "Очищать только название",
+      "baseTargetHash": "d6f033e0414109d6757c5df243a8c5c8dfbc42502ef59ca88438eece129759d3",
+      "sourceHash": "b901fd03ca7b55247ec6c89d55d527b039135f566be350785e0909b53eeb9988"
+    },
+    "settings.normalization.stripDashPrefix": {
+      "value": "Удалять префикс перед тире",
+      "baseTargetHash": "62214a0229b5e58b1ca6668ec582acdf9a155f0e08783c4d8ee004187447ac5b",
+      "sourceHash": "f5ee516be68becb27f33f842527cc19e7011da80ea9838211afd5c85dba9c340"
+    },
+    "settings.normalization.tip.disable": {
+      "value": "Отправляет название и имя исполнителя без изменений.",
+      "baseTargetHash": "ae73324522fb8237aea9d818a8092e411281eda9713a31beea5f602a1025e0d6",
+      "sourceHash": "57ca741b77b7892b2b20cb4fd8b83933305e37701e6cb30d229161b254551a29"
+    },
+    "settings.selectorParserManager": {
+      "value": "Открыть менеджер парсеров на основе селекторов",
+      "baseTargetHash": "bb60474ce87abc024e798ab45e8c9c84c2f1b1feb12e7b84d26362dae7ab321b",
+      "sourceHash": "b2cac756a49e01d5b3582c9ede3fc265c71adc54b65db8e47fdc573955980db0"
+    },
+    "backup.restore": {
+      "value": "Импортировать резервную копию",
+      "baseTargetHash": "81051e60bdcc6156db9cf2ed455a39fc82562436472d4e6819f0e39bdf44ec2d",
+      "sourceHash": "e36bc9ec3dc531a64eee20ee65e0b7de990bc7cb2f0915f3fced4c91817a469f"
+    },
+    "backup.syncBtn": {
+      "value": "Синхронизировать историю между приложением и расширением",
+      "baseTargetHash": "3438a6f4f89ddb18612526d82d39427758f6c19bbd3e41bc581966ff6d645eb7",
+      "sourceHash": "18aaf30fac8c186c886ba217da4a6629ddd1e532bb87b65f35cb20f36bd2f013"
+    },
+    "backup.synced": {
+      "value": "Синхронизировано записей: {count}",
+      "baseTargetHash": "1791ff89729c2c96319e93a661ecc37379428195ec080d9b2a8c1e9cfacb3d33",
+      "sourceHash": "75f65ebaec4a004046eb1b0a05075a36fa7be9a95bea2995a0545f7df5d82a1f"
+    },
+    "colorPicker.gradient": {
+      "value": "Создать градиент",
+      "baseTargetHash": "1e7b79508f430be215033317976de39ada7ce9e7685d7084ce7bcb4ad5524f07",
+      "sourceHash": "96a3a4c4f70c3a59552f596f240cdab37344563df3cd59f1af02fc1012199d16"
+    },
+    "colorPicker.degree": {
+      "value": "Угол",
+      "baseTargetHash": "c6a0bcd0d93b9574e5e7385d2bb9e5e29b44301d2ed8263084804f6b0e1059af",
+      "sourceHash": "df8ece0dac89d324186706b00759acc3ee57d1bd3274723785c90ce185e3560a"
+    },
+    "setup.connectionMode.webAndApp": {
+      "value": "Браузер и настольное приложение",
+      "baseTargetHash": "943ddbd5347b2b8e4ea5d1d70b3b3f03fac80b142ebbc6dc748eef3952752e95",
+      "sourceHash": "3e5f059622ba9b81872785eeb153fb40d584c9b9b93decc860f819b37cb9cb73"
+    },
+    "setup.list.title": {
+      "value": "Библиотека активностей",
+      "baseTargetHash": "dde8fc0823fcaeb00eac3f70bd6567dfc5082d6c6812fc2807170ec897df3a1b",
+      "sourceHash": "b7a48fdf22f12b0540d9aacc520b3b24681b2da7fe728731fb16436e7e76e151"
+    },
+    "setup.permission.message": {
+      "value": "Этому расширению требуется разрешение на доступ ко всем сайтам в браузере, чтобы определять, каким сайтом вы пользуетесь, и отображать это в вашем профиле Discord.",
+      "baseTargetHash": "7af29660f52cbcd3ae47424588265c00fea584683d04c94aa5fc8bed1e5033ce",
+      "sourceHash": "ddee1d5e46d09aefde7c69373e1a2adc1317a6f91bf7bec7a5af81b7208bafe6"
+    },
+    "onboarding.progress": {
+      "value": "Шаг {current} из {total}",
+      "baseTargetHash": "26ad3d812d6e89f4cecd784be73941e2920f6ec1d505eb449e79601e00f19ec9",
+      "sourceHash": "f24c5ba10cda8e56105feac441c399a3c28b06303bc6aa6fbb7b3ad869afd9f3"
+    },
+    "onboarding.finishError": {
+      "value": "Не удалось сохранить настройки. Попробуйте ещё раз.",
+      "baseTargetHash": "1476dea3ce287aaf3b4b23100dd2f0c08d0315ba6a0c80c3d6d042f7f9a75ef2",
+      "sourceHash": "2156e5e76d097dd86b5f70d07417bc075e8ffe367285d564e10cddbeca0bdccf"
+    },
+    "onboarding.step.welcome": {
+      "value": "Добро пожаловать",
+      "baseTargetHash": "fc96916b00fd8a4990250080cd0627a9ffe523e7eeb752dfd2e35bda3f27a7b7",
+      "sourceHash": "76c4dd430fac99eef08cb2d3a4e1a1d791203fcfe46b9213f1421a146181dda5"
+    },
+    "onboarding.step.language": {
+      "value": "Язык",
+      "baseTargetHash": "45d49ad31df96594430113be3f00f7bb996bc78e2fed062b527c7bb96b258cb4",
+      "sourceHash": "21591a83272f32d93f8aafd8f20fca82c3820dcef62d77f5eb8529bab39a0cb2"
+    },
+    "onboarding.step.hostPermission": {
+      "value": "Доступ к сайтам",
+      "baseTargetHash": "a99bdd0608481727308d49fceb32ae8af42a7bed1ccb68d211fd21f27ce4def9",
+      "sourceHash": "5ddb42cf9c4023b52488444afe36383dc5020ba33ea9bb50b90318bd96f62486"
+    },
+    "onboarding.step.userScripts": {
+      "value": "Пользовательские скрипты",
+      "baseTargetHash": "edc7fa1c5507c8fb2781974e1ff14362d4541a6cf44e986b69ef493aa256acab",
+      "sourceHash": "bf043255503a759a7c5c5f5ed76d4f8360ca67fdff8fad1b9ebc98d9e6f2e3b3"
+    },
+    "onboarding.step.runtime": {
+      "value": "Подключение",
+      "baseTargetHash": "c8173636648942317272ed92b8bfeee30ffd4c2af3a759d2b2fe1389351cb012",
+      "sourceHash": "9c978eaea1d7250555a6e4af4ff73e81a8659846be242f0acb4791654c227a75"
+    },
+    "onboarding.step.activities": {
+      "value": "Активности",
+      "baseTargetHash": "de2d8ba4c3688c61ad25eef10e633fe17adec54c10a5099da4b8a2455ba75830",
+      "sourceHash": "7c857c5c6dd28097554c72989e8b4b2b97ef8a194dbbcd57d0f6b127bb020670"
+    },
+    "onboarding.step.done": {
+      "value": "Готово",
+      "baseTargetHash": "579031b2be9b8212ad9e3ead457b6ea1e6ea1a3c2dfba32c31dc21754b7dad7e",
+      "sourceHash": "2d042ccf95cc18c925973a55d7fa9277b07c2ea690b5365e5c41984bf76e7dfc"
+    },
+    "onboarding.welcome.headline": {
+      "value": "Ваша активность в браузере — теперь в Discord.",
+      "baseTargetHash": "28f2df233d487d93d9891c01ab62aa973b2057bb9edea83cce2c97014a754d79",
+      "sourceHash": "69f9e5c5a0fa97bd92fec0b7df926a2b3c58dbf1dcb48ecc27f2c3532489ffa1"
+    },
+    "onboarding.welcome.body": {
+      "value": "Показывайте в Discord, что вы смотрите и слушаете, прямо из браузера.",
+      "baseTargetHash": "933004c254c341a978da449d3c3380304532793c6912849b14062f802b911eb0",
+      "sourceHash": "671426fe10898e2f7b275da76bb95d195e135f1f5aad60afe573cfd2b614eff1"
+    },
+    "onboarding.welcome.getStarted": {
+      "value": "Начать",
+      "baseTargetHash": "3c4389d129e44dfc7755e9227eda1bee355f1093cb6bd4c3914196199a44f65f",
+      "sourceHash": "04eca948fdb046f07dbddc9ce56cb2fb364a784df12a8e7c133bcc7e53393811"
+    },
+    "onboarding.language.title": {
+      "value": "Выберите язык",
+      "baseTargetHash": "db34cf328f236f34853cd6b9702767f0cb0212108ef29ddfde9dd17c1e13557f",
+      "sourceHash": "06eb59077dcba9346d5e569c1cf35bccd3254bb030358a59740e9a2cf5a0bc1e"
+    },
+    "onboarding.language.body": {
+      "value": "Выберите язык интерфейса Web Presence.",
+      "baseTargetHash": "aebe1c9db13663eaf84808898cd5279de2af042af5542a2dc524357062d2817e",
+      "sourceHash": "7a2eea8c4e2acc15c8f05d29137eb8977d64b97032179433c8bc971af3b5c93b"
+    },
+    "onboarding.language.loading": {
+      "value": "Загрузка языков...",
+      "baseTargetHash": "5f04c36e5deaebc182b73872975326472f2110be1b7bd5af88751b2de98f152e",
+      "sourceHash": "7beb4809688198f5db446c58753e3c4e1c51decbfe9296246c26b8b6e8c1412d"
+    },
+    "onboarding.language.loadFailed": {
+      "value": "Не удалось загрузить языки.",
+      "baseTargetHash": "da84e9ecd6449a95b98dba4e9b25e3058078f0ed31812ccc020426887a700291",
+      "sourceHash": "4bd9465101e6b1bf87350bc7e24215ef025584fb1b0190651ead81fd655df78f"
+    },
+    "onboarding.hostPermission.title": {
+      "value": "Разрешите доступ к сайтам",
+      "baseTargetHash": "555e5681aa0c450304a64dbed3bc5ec3096eadd835f63b66aa997ac09baa5851",
+      "sourceHash": "97e32e2c2404494faab436f3937d985e7375159680673eeea69b1764edef5477"
+    },
+    "onboarding.permission.granted": {
+      "value": "Разрешение предоставлено",
+      "baseTargetHash": "54298e3d84ba8b154ca707a641950441c648df2a0ce135b1540b69d4826a58ec",
+      "sourceHash": "359961985aed35c59e1ce5c055cc3cd2206d0603166ed4f0457ec830a9d05184"
+    },
+    "onboarding.hostPermission.hint": {
+      "value": "Этот шаг необходим для продолжения.",
+      "baseTargetHash": "ba2d0b58ce93726023df11945fccc995e263a96c171c12154ac6185a70feda67",
+      "sourceHash": "8de0de4cd480b023c91716046f7f7ffbf3dc18032ab31116bb3080760c3ea31e"
+    },
+    "onboarding.runtime.title": {
+      "value": "Как вы используете Discord?",
+      "baseTargetHash": "0b5c34be272f8587b1e684b52b7b5a029332ab55d0a7a225803d5de984c6e884",
+      "sourceHash": "f751d281223d60cb90ad9e9e9e02410993a5159b2e42756e7178beae8d5d5fc7"
+    },
+    "onboarding.runtime.body": {
+      "value": "Выберите, где должна отображаться ваша активность.",
+      "baseTargetHash": "e2d96fb7c4fbb5d2aaa7321294fc6ec75e16cbec2776786141d503afe08bbf96",
+      "sourceHash": "eee7d9225a76033e9612622e1478886368f8678e6331fb7938e05424e3651236"
+    },
+    "onboarding.runtime.webOnly.title": {
+      "value": "Только браузер",
+      "baseTargetHash": "12e6d14d4b909b0665d26cec68c7210a9de84e64b3a44bdc524e9ca35f59ca26",
+      "sourceHash": "afeffdc96104ad8786b32074b23e41d72b4d41e7b610b0bc3867377185382c28"
+    },
+    "onboarding.runtime.webOnly.badge": {
+      "value": "Без приложения",
+      "baseTargetHash": "84feed9541b40274950b8c32997f4dfc892ee06c92faf9ca8ecff6c99a4e7816",
+      "sourceHash": "aaac3124a21d8cb5540ab12a0d7ca376f1e3fbf9dc5f47949a3a362652c42812"
+    },
+    "onboarding.runtime.webOnly.desc": {
+      "value": "Оставьте Discord Web открытым в браузере. Приложение Bridge не требуется.",
+      "baseTargetHash": "1f1632613f45a2e8635332b40c1f2e5cd7145f0e5d8d2f425270f54411bd1d8f",
+      "sourceHash": "4297cfb64c01e580f56855ad8eca2ce28feb6496a5e8238a0e9d09eaee044521"
+    },
+    "onboarding.runtime.desktop.title": {
+      "value": "Подключение через Bridge",
+      "baseTargetHash": "576981a7d4710bb5eefe0be62ef3383dab913d9d5f5032c04b24b0fdb7d23378",
+      "sourceHash": "c368a8b97047813d44741ffd5784ee028fe37b44f5ba2126ef478b8f1b95035c"
+    },
+    "onboarding.runtime.desktop.badge": {
+      "value": "Рекомендуется",
+      "baseTargetHash": "6481f6f85bdcd7b8363f1fa8cfe4adfded6c0b57f684d89f665f0bd042f85a80",
+      "sourceHash": "469a1e08513003e7c27939fccfd5579948bd61b6430b288f7901774ec46d3b6c"
+    },
+    "onboarding.runtime.desktop.desc": {
+      "value": "Поддерживает веб-версию и настольное приложение Discord. Требуется приложение Bridge.",
+      "baseTargetHash": "06f72d8e251517218846a3b3749e31cac746c0d87db90c3162a57bd0914b6780",
+      "sourceHash": "b3465aaa7a1e989ab551a518034c12fffb9d59af458cab24567193661860a818"
+    },
+    "onboarding.activities.title": {
+      "value": "Выберите активности",
+      "baseTargetHash": "ed89ef3363a5239a96712f265504acf936099d4b0fd3c2e420b95f5bbf16f673",
+      "sourceHash": "8e21584e89fcb1feb9d2c96685066656f4139a93c94d0b5782807e1674c479c2"
+    },
+    "onboarding.activities.body": {
+      "value": "Выберите сайты, которыми вы пользуетесь чаще всего. Web Presence определит, что воспроизводится, и отобразит это в Discord.",
+      "baseTargetHash": "faac6ff8c08d7dc42b576ed12f581d44300247223408fc6ef31ba74ea3af4604",
+      "sourceHash": "77a116ee6504202935ee59d567ebffe266691fa3a6eedb3c3cdd97475723c61a"
+    },
+    "onboarding.activities.popular": {
+      "value": "Популярные",
+      "baseTargetHash": "d36ab437392b3e0dd9f1adeba6d36367213a28a631cb9dd651d668f83f94ae00",
+      "sourceHash": "b680fba220165b379ed00ec3e76846827d321cbbd651dc36a94e744e4d827723"
+    },
+    "onboarding.activities.loading": {
+      "value": "Загрузка активностей...",
+      "baseTargetHash": "d4c32a4f42237450e2625a85228b54eb4fc0413913c625a6ac8d5c16402a1b47",
+      "sourceHash": "ba9e137693609cd19d4eeec1285c56f4143fd33a34aaf568e6c18bb68ec674aa"
+    },
+    "onboarding.activities.empty": {
+      "value": "Сейчас нет доступных активностей.",
+      "baseTargetHash": "bfdf906239240fbe639536c007803ecdec8ad66bccac1ff8d5cb8b61c2dc0b9c",
+      "sourceHash": "9026db3b4d46a1ceb4ec74fc05b7b0e6a78e42c221f075a9f2a5408a2633d1fb"
+    },
+    "onboarding.activities.retry": {
+      "value": "Попробовать снова",
+      "baseTargetHash": "df37b47a03ddb6e4a261b8cb0f40bb88015f01f4a7213c7329da3a0fa09ee4b4",
+      "sourceHash": "88f26dee0fe512ab0b15c3b274eb2434ebfed21a0e2ef08270a5731cbcd52de3"
+    },
+    "onboarding.activities.loadFailed": {
+      "value": "Не удалось загрузить активности.",
+      "baseTargetHash": "e2c24e45268e07560e3a7eeaaa862428fba1d72a5719166eb86b1b7193c533e2",
+      "sourceHash": "caa3de0ae3b0e9d1bf3ff421f2cc1969c493a7f41e4acc27470aa79bc9c8399d"
+    },
+    "onboarding.activities.installed": {
+      "value": "Установлено",
+      "baseTargetHash": "ae2c110154855609528d7daee78fd983671ea163c621b4e871be09cf65ec4d68",
+      "sourceHash": "2f38901d4b31ac9d030d85f64cc99b2b45274fd6802ab9472875bc93be5a29a5"
+    },
+    "onboarding.activities.install": {
+      "value": "Установить выбранное ({count})",
+      "baseTargetHash": "2df73a7c4294c7916ac22c63296dc7d72b75dd61a50ced5f435ad7f714d0af14",
+      "sourceHash": "76d516c1f1e18897b8b3d719281006e9108fbd7540baeb4d7e0db3b7571ef731"
+    },
+    "onboarding.activities.installing": {
+      "value": "Установка: {current} из {total}...",
+      "baseTargetHash": "65cf04b27e9c465d8f5e162795a552ab652b0035326425a03388a73e38cdbccb",
+      "sourceHash": "eddbaa7adb9fe0236ccedfd3f37aa2a12e58dfbdc200aea141cb35d221cdbc82"
+    },
+    "onboarding.activities.selected": {
+      "value": "Выбрано: {count}",
+      "baseTargetHash": "9d7cf0cc48c32d37000c55e07595a0cb0b2d1263cc714f537241ad3cf09b82f4",
+      "sourceHash": "3c4327c70e1e064551183cd3d3d1ceb82d54023c20d71dfe3ab3b64794896a24"
+    },
+    "onboarding.activities.installedSummary": {
+      "value": "Установлено: {count}",
+      "baseTargetHash": "7dc4386a181e1bd1108972b27ac30195a0fc32a5a5bcf9f543710021dc7a8642",
+      "sourceHash": "501034138bd4a564ae9d3f96172621b1fd5430da95c70ef00bcad969c60f7dbb"
+    },
+    "onboarding.activities.failedSummary": {
+      "value": "Не удалось установить: {count}. Повторите попытку или продолжите без них.",
+      "baseTargetHash": "777d3358b433bb1b376df016790e313506c928b9bf2d10b73fa9c4ccbaa80cc9",
+      "sourceHash": "9e81779fe23a6f6a769bd7918b14a81182c7b8d07caf873af6d6d34211fa99e7"
+    },
+    "onboarding.activities.noneSelected": {
+      "value": "Выберите хотя бы одну активность или пока пропустите этот шаг.",
+      "baseTargetHash": "da2f9b85f05b47f36cc90d678b38e1257fa5c34381406600d306ce5812b926ab",
+      "sourceHash": "9fd9307b119016a91538ab00f5cf6f89acbc7a76d268119ad6befdd21528aaed"
+    },
+    "onboarding.activities.retryFailed": {
+      "value": "Повторить неудачные установки ({count})",
+      "baseTargetHash": "20e8ac023d3070ef040279fb66748332dc1042c35f87c38fa5e2c538958d959e",
+      "sourceHash": "7974b1815d2ad489b9357b10d7add43c00f6b36fab7cbd6cd0f975593a2d0bc1"
+    },
+    "onboarding.done.title": {
+      "value": "Всё готово",
+      "baseTargetHash": "5fbab26e121376c540fceda9fa51a8e516bdf6bddd2109e93e6408055d1e1782",
+      "sourceHash": "ecffb9f554f9fbca5f3c6e1bc5aa260140ae9eab4bb9d9e3f3795d9d678f2e25"
+    },
+    "onboarding.done.body": {
+      "value": "Web Presence готов к работе. Начните пользоваться браузером, и ваша активность появится в Discord.",
+      "baseTargetHash": "65804ab87af48578c0b9259318cf1dcad740d8e9b1fe251fd3c248ca8608b767",
+      "sourceHash": "38215b3a85fdddf491f1ed80b984ae144daa9fd8ea4906ce8ad8f4403e0f8f35"
+    },
+    "onboarding.done.connection": {
+      "value": "Подключение",
+      "baseTargetHash": "014620a0fceb932eac680e876c3cfc2ad99aaacbe1b70dd62c5228a4420d446c",
+      "sourceHash": "1f6d38df241884cb31c2d33fd6b702ffd34e9e709346bfc704417707c6ecfde8"
+    },
+    "onboarding.done.activities": {
+      "value": "Активности",
+      "baseTargetHash": "5ecc251599338d15474159d7ecb8f1f2a056be9a335729b61ccf860190c97090",
+      "sourceHash": "faaa6909c3396d3953b60acc56c91140a6fb41c098bd802a39d9a48e8ad29a56"
+    },
+    "onboarding.done.none": {
+      "value": "Пока нет",
+      "baseTargetHash": "60963c4ccffab1134fe3ac3896b023fff24f4a476927bcbf95913cf482c8604b",
+      "sourceHash": "c0df23fb7c06e5fb60df1d6b079d63d5f95b18b90df66bbb0d5ce0672a6ea400"
+    },
+    "onboarding.done.disabled": {
+      "value": "Не включено",
+      "baseTargetHash": "77f0a901e535662743a6b0c80aaf383a9ad7e2e1944331d110421a3c5d0fcc3d",
+      "sourceHash": "270a376047c9970c6d2dea7b2e6195caec428d0755d07611441091203af9ad19"
+    },
+    "onboarding.done.count": {
+      "value": "Установлено: {count}",
+      "baseTargetHash": "873763461add4a37ec0c9734e1ebd5ec69e89bdc49f957c0e96dda6fde70a601",
+      "sourceHash": "598fcf147e5d625a9be423dc191bdf58238bf857cb483540849d93228c0e80db"
+    },
+    "onboarding.done.partial": {
+      "value": "Некоторые активности не удалось установить. Вы сможете добавить их позже из библиотеки активностей.",
+      "baseTargetHash": "f81c54587911e20dbd80d935160cf5db026bc0a0201651f65354f6ce86e6e713",
+      "sourceHash": "6ae08ed6f5d9fbb2a2ac35a0a206fe0d4ff2cbc3ab51f13914371a71196541f3"
+    },
+    "onboarding.done.manage": {
+      "value": "Открыть библиотеку активностей",
+      "baseTargetHash": "806f27fe8c46e89f35055a234a09eab0f0fc686073a8d49f5ccea3517b55eaf4",
+      "sourceHash": "599c30ffd6287b3e96e93b085e2db7a8105115b7bf8e2b66373c65bdfc9db93b"
+    },
+    "onboarding.done.start": {
+      "value": "Начать пользоваться Web Presence",
+      "baseTargetHash": "dadf12d513d724b4002d08798d9092861398833c57f2f8e3fd90bc7209490220",
+      "sourceHash": "8bd194e654836281f36bbb1443b727bc775d56c21cc82468a3d6d023f6e67aae"
+    },
+    "popupMessage.deleteHistory.one": {
+      "value": "Удалить запись из истории ({count})?",
+      "baseTargetHash": "d4b817ad70c41cc7a8e4d94d64658b8fcf9506fe6ba54ffbcaeae19f4ff85c5c",
+      "sourceHash": "4770b230012d96cf96ce76348bf8d6c8343e91ff8dfda2d931295f3b22ed7712"
+    },
+    "popupMessage.deleteHistory.other": {
+      "value": "Удалить записи из истории ({count})?",
+      "baseTargetHash": "490bfd594dcd320c57793b70d25649230026f39d85880290a0dc4cf93971119a",
+      "sourceHash": "396f83bc8123519365d98d9939d2d2b409b519b6d99ab668fb6c14793cf6a8e9"
+    },
+    "filter.header.entries": {
+      "value": "Записей: {count}",
+      "baseTargetHash": "6446c78f11739c763f8dc44bb186a73842890b0490def00a3a41230f185f19c1",
+      "sourceHash": "91e983316a510eba7b4acd1f6d1484d53651caaeb02abcf0d1b1463b921eba61"
+    },
+    "filter.notFoundTab": {
+      "value": "Фильтры типа «{tab}» не найдены",
+      "baseTargetHash": "3449b85050bfffb4d119c6bba9146c74e3e818f6709e9412e184c3b97fce6509",
+      "sourceHash": "c5ca53f7998135bcf0cbab49b09b7b34cdf4e1006445efe64f43a42ab85ad675"
+    },
+    "filter.warn.removedSelectedSites": {
+      "value": "Некоторые выбранные сайты больше не существуют и будут удалены из списка при сохранении ({count}). Продолжить?",
+      "baseTargetHash": "f533dfefcc8c677be2ca976a7c1db57a4ee99d136969d04e7dffa8906108f7f7",
+      "sourceHash": "f3b4c4c77910e09f30a894fbb62f6d2c3c79c1dff5bbf3e23f5447181de3256e"
+    },
+    "filter.warn.emptyReplace": {
+      "value": "В режиме замены укажите значения для замены во всех записях",
+      "baseTargetHash": "8f2faacbf2d08841b2da04b3fd0cc538e49fc24ee2d4f37e6eb9b64e2845600e",
+      "sourceHash": "5d10244df84f4150f575c4bc58337eaa328597f4b34c24f76fdca98181dd9443"
+    },
+    "filter.confirm.delete": {
+      "value": "Удалить этот фильтр?",
+      "baseTargetHash": "2ae75981fe2f9eefac5e7c38da6599e20af5becf1c73ee0d3ceecd9d1aca1e7f",
+      "sourceHash": "0b5819c1124ac9d7096176d639d1ebe9bba0e3ec55729d04f10e063d7ad23303"
+    },
+    "filter.confirm.restore": {
+      "value": "Восстановить исходные данные активности в истории?",
+      "baseTargetHash": "b963606e4c9e552b411b416f5aeb6cfa32df44136cf2c2e7945a1d505669a37d",
+      "sourceHash": "d37640911fe6376249ba6f1abfb285fedeb12a5240ece0531018dcbb189b3d8a"
+    },
+    "filter.fetching.empty": {
+      "value": "Активность не найдена",
+      "baseTargetHash": "6796dc6c6a6e78a3887b0220d111df29a8b71a29c7f1baf06a4751f8cd628bf2",
+      "sourceHash": "f7be1d9b6128ece05438d3a6a0b2db8f674e6bbc62bea97cb1f5df02a5c86feb"
+    },
+    "filter.blockCurrent.empty": {
+      "value": "Недавняя активность не найдена",
+      "baseTargetHash": "9a70e9a28c4900c9435e89c671be2b79be206313c3e83be9de4a9d616571cd57",
+      "sourceHash": "2a00b89498504c3bdfb14dc4bfbd03e2f86d48be62ef678ce2301c9534dc48f9"
+    },
+    "userparser.header.title": {
+      "value": "Web Presence - Менеджер парсеров на основе селекторов",
+      "baseTargetHash": "bb3ee3ad2bc2c5a55eaea2e0a628ace404eac107b579e0d97321195f2e492861",
+      "sourceHash": "91e82784c7abfea7f4051899228b9a00f766965711823d7f66373917d3ab6128"
+    },
+    "userparser.header.description": {
+      "value": "Создавайте активности с помощью CSS-селекторов!",
+      "baseTargetHash": "e90dbd01b4023b3aab0d5df1c9e839799f5615ef33fd15c60b50b06563df6f2b",
+      "sourceHash": "34c54d57dc3dc8d7e9f71a0b1d354ca385b97aaf3240faebb9011709b16b00fa"
+    },
+    "userscript.tutorial.scriptHeader": {
+      "value": "Отображает название скрипта, ссылку на соответствующий сайт (при нажатии на значок) и состояние скрипта (активен или неактивен).",
+      "baseTargetHash": "7f151d7f526c321183283e8fae0ce4c3f4da885bb728e2543e26ecef9bdb7610",
+      "sourceHash": "0b0450608ec7dacb0d05ad4e1c6bb2c6340217eff5278ba5352f9f3f6640501b"
+    },
+    "userscript.tutorial.btnContribute": {
+      "value": "Позволяет отправить написанный или обновлённый вами скрипт в репозиторий GitHub в виде запроса на слияние (Pull Request).",
+      "baseTargetHash": "0ac9ca67b5d2938918bb4bb11836a31faae3454a8bcadaaf067d78d324acfb06",
+      "sourceHash": "dea873d5a411d253d62442c38c431beedde0cf5dff5a6f8bf4ea242f6f72e9d9"
+    },
+    "userscript.tutorial.btnGithubSettings": {
+      "value": "Позволяет отключить или обновить подключение к GitHub.",
+      "baseTargetHash": "e2077a8f8aec0485fe1f05b8f0ca3dba4689c10a530dd3c4ca916b029d5f8fbd",
+      "sourceHash": "d3b6d72bc18b9697728504331d36205b3a265774d74ff77610bd468c57059566"
+    },
+    "userscript.editor.urlPatterns.exampleDesc": {
+      "value": "соответствует URL, начинающимся с «home»",
+      "baseTargetHash": "9be30c6923c345d72f7768327eece68280b3e0dc91ec67fd3c9cf08365bd85c3",
+      "sourceHash": "6653b71317e1efaa595a665a341046f847d7f67937379d559523ebffbf390754"
+    },
+    "userscript.editor.activityInfoEncryption.label": {
+      "value": "Шифровать сведения об активности (вклад в GitHub)",
+      "baseTargetHash": "194d305a038381b2a28465ff006bdcbdc17145f63e511c2b51d41fd31ed198a1",
+      "sourceHash": "d499117ab43e34aa3b13b3d4dd5ca1fc528804d8b2fe21fce744726c21fc41ac"
+    },
+    "userscript.editor.activityInfoEncryption.help": {
+      "value": "Если вы создаёте эту активность для сторонней контентной платформы, включите эту настройку, чтобы снизить риск её удаления с GitHub по независящим от нас причинам.",
+      "baseTargetHash": "d167965545905aec69e3a08c87ebe7316bcc37b27f52b7c6904535ee4b1c3a23",
+      "sourceHash": "928d5162ad2e6e3838639ce160217e08069cd6847530240a76d7a7f51b3477e6"
+    },
+    "userscript.editor.activityInfoEncryption.residual": {
+      "value": "Зашифрованные сведения об активности: текст названия остался в строках: {lines}.",
+      "baseTargetHash": "afb00f4cfd54cfbffecc1c900dbc91ec40a1c2a7cc14778d85585d4bc8aa0cd0",
+      "sourceHash": "c028d20c2f6e1892656d6469ca931ea49483725bd18ad1d17b53c5a26f3aba55"
+    },
+    "userscript.useSettingEditor.label": {
+      "value": "Метка",
+      "baseTargetHash": "a9cc3821824d19c808db7a6fc4bb551de7bbe50c15ccc2b1064bf9f96f88f573",
+      "sourceHash": "e84f7b5faf86435e123dbcf406d5922c3d05c75a594f17fba0f849e42caa44ce"
+    },
+    "userscript.useSettingEditor.placeholder.label": {
+      "value": "Моя метка",
+      "baseTargetHash": "1a06f9ef23c9488ce86202ba15c858bdf67b4dfdd56affe6468e41a3b7a2ad1a",
+      "sourceHash": "bed8cf7d0e08ab739f17a624f398a71fae88d825d9d289f3a593696b407be17b"
+    },
+    "userscript.useSettingEditor.success": {
+      "value": "Изменения внесены! Нажмите «Сохранить скрипт», чтобы сохранить новые настройки.",
+      "baseTargetHash": "13fccfb2e388c35dac540416ee40e9365a4ea104aba4b3c672d472f82650e63c",
+      "sourceHash": "1dfec504112a584ff75772196038b35f99aadbcb31f4f006af75221f3031f298"
+    },
+    "userscript.codeEditor.help": {
+      "value": "Показать обязательные переменные и вспомогательные функции",
+      "baseTargetHash": "c6e6f56959501d4b8061756da2c41f386fe3ebc2e36c401a68094e0224043065",
+      "sourceHash": "a0a5522da9c284653af3ed3c1c550f809b3dc3c131cd28a2abfe448476741905"
+    },
+    "userscript.codeEditor.executionWorld.label": {
+      "value": "Контекст выполнения:",
+      "baseTargetHash": "77f987afbcd7f4ce4cca6b52d6a14385aa7ed200a9d49e23e3ead975fac8ac3f",
+      "sourceHash": "4ca9458f90dae0c2dba2d224005a9908cb917aaec4262e6a984255bac18c17bf"
+    },
+    "userscript.codeEditor.castSupport.note": {
+      "value": "Любое значение, приводимое к true и указывающее на активное воспроизведение; используется для поддержки Cast (необязательно)",
+      "baseTargetHash": "3e93ab20b6ea2972ba7834b62ba5af00d9de31f9787d6fda37740cb74e73478d",
+      "sourceHash": "fb107c3daa8ca04e95a0eb934fa882f8cf3494d4aacfc393f5a3daa8f58d8e3e"
+    },
+    "userscript.codeEditor.memo.label": {
+      "value": "Memo:",
+      "baseTargetHash": "aa3d79e6ff0b588e7da83c2bebd270d832ef9432a70256cbe45de6f2fc85eae3",
+      "sourceHash": "307f09c3a1bd5916fe09d94f6fd6edce4e152387fa74dd5d69bb7b0f61ad7422"
+    },
+    "userscript.codeEditor.openedTabs.label": {
+      "value": "Открытые вкладки:",
+      "baseTargetHash": "5ab13211d924b5a36cae63a1e1503063bd7ccc20827279f30c7775f6d6d15d6f",
+      "sourceHash": "94c7362d08c621c31e83f82382af4cb3c5f9c4e5412beacafd9981893a6e4a9d"
+    },
+    "userscript.codeEditor.openedTabs.alsoRegisterNote": {
+      "value": "Запускает этот скрипт во вкладке, открытой при нажатии на элемент, соответствующий одному из указанных CSS-селекторов (один селектор или список). Работает и с элементами, добавленными позже. Возвращает функцию для удаления этих селекторов.",
+      "baseTargetHash": "fc596d760c8f89b368c559e58798129adff6305f353e3af94a5a8c5bec056b9a",
+      "sourceHash": "1882ad2aca42e65e596994ea7c7d715b03b291839ea31304402c98eaf8207fe7"
+    },
+    "userscript.codeEditor.openedTabs.redirectNote": {
+      "value": "Возвращает true только во вкладке, открытой зарегистрированным нажатием. Пока эта вкладка открыта, открывшая её вкладка перестаёт отправлять активность.",
+      "baseTargetHash": "6b36427b8d918b82e084b2a57eba96aaff193e87cdf8f8b0df6bb58fff5b1e2f",
+      "sourceHash": "7785191e747ac3a61768411c11b1930462763ccbfb467b418d476e18bbf937e1"
+    },
+    "userscript.codeEditor.openedTabs.openerDataNote": {
+      "value": "Считывает активность вкладки, открывшей текущую. Возвращает null в других вкладках и при отсутствии активности в открывшей вкладке.",
+      "baseTargetHash": "d01336351b7010ab12a51d901f21687e0c29677d2fe43b80ed772a5c367bdecf",
+      "sourceHash": "eafa5d054a91fb91306802a4a86c6b229e4819b59367420c058a5ed12c101bca"
+    },
+    "userscript.codeEditor.openedTabs.oneTimeOnlyNote": {
+      "value": "Логический параметр getOpenerData. При значении true первый результат, отличный от null, сохраняется для текущей страницы, а последующие вызовы возвращают его без повторного запроса к открывшей вкладке.",
+      "baseTargetHash": "872ea68cea6f165c33cb52222036bd5d2c0b5f1c3c72033b76cd312d9beaf632",
+      "sourceHash": "ff6dc4f02c03bcdc433c2faefad4a19a89e148532ba9f86e052cf6f548609ca7"
+    },
+    "userscript.codeEditor.status.errors": {
+      "value": "Ошибок: {count}",
+      "baseTargetHash": "b0c74de86d64b065c083aebea4fafd78949590276415580f32a980182e5869dd",
+      "sourceHash": "b73c432e9f7b2aa1f67efc2b0a6f489d4c1dd0647accd329f1cce853346f6d19"
+    },
+    "userscript.codeEditor.status.warnings": {
+      "value": "Предупреждений: {count}",
+      "baseTargetHash": "e86dfaeeb72af8c32c4127ab8b45d8dcd94bd168c7030593e68903333ea304f1",
+      "sourceHash": "fa9bccc7180db5479b9c0c34582705b0d9fac95c1d31dff39bfd60d9a247d28b"
+    },
+    "userscript.status.inactive": {
+      "value": "● Неактивен",
+      "baseTargetHash": "b1ea31508a66a92d3a6d4f129d7a8e7efb94d6086e805c800e4ae8acf521f21b",
+      "sourceHash": "3f364d6296f94c74f674c8841e703df83ab4b3757a818c9147a6e708c5f72b0f"
+    },
+    "userscript.export.status.success": {
+      "value": "Успешно",
+      "baseTargetHash": "5af309b1d66655cb5719b111d8855b8959fde55596a46fd1be681730d53c3293",
+      "sourceHash": "b2a0b4e0a7a3d628cf25fb23dfd4d1cb6cd3fbb2f264e84534daadaedd50b22f"
+    },
+    "userscript.apiWarn.whyText": {
+      "value": "Без этого разрешения вы не сможете создавать собственные пользовательские скрипты для сайтов или пользоваться библиотекой активностей.",
+      "baseTargetHash": "c4693c302a6d6f635cad670270510e69c3639696ff8618095d3f75cacca83e22",
+      "sourceHash": "b5e37d8fa7b90e757ac61e1261d6d4b6f28d2ee96123aa81a432c3997f62bed9"
+    },
+    "userscript.contribute.status.alreadyUpToDate": {
+      "value": "Этот скрипт в репозитории уже актуален. Нет изменений для отправки.",
+      "baseTargetHash": "db5012c3bfb23a18f919ca8e49231391874f138e0aa7afe8c83c7232a15cf07b",
+      "sourceHash": "c9dc7a04fac324d004b89f2bfd23c39e907e5b7d771d25a562d1614fe2bde5b3"
+    },
+    "userscript.contribute.confirm.submit": {
+      "value": "Отправить запрос на слияние",
+      "baseTargetHash": "f4767d017a49e454129f164be96375e61bd86f9c669f64c3685c41e18a158d08",
+      "sourceHash": "3a58990b35bb502f5fcafb3dac2f4dc592bd4aeb151493fc6953c55c20a65bd8"
+    },
+    "userscript.tabs.details": {
+      "value": "Подробности",
+      "baseTargetHash": "3351741b4e9735ce785a3459a4c5cfd921342252cd7cfd7240a620bec5029ccf",
+      "sourceHash": "3aae08196e559be3be03a421f66482f554740d81eeff3a571ab05f404731e573"
+    },
+    "userscript.translations.help": {
+      "value": "Выберите целевой язык и переведите каждый ключ с английского.",
+      "baseTargetHash": "c359ead07350aac1036a9e98f033578e8ac8b219fae142fe9094112f9573eeea",
+      "sourceHash": "cd698edbe1435d0dafb6a01cc588f7392a186174712e5789129f80c20b624219"
+    },
+    "userscript.translations.unusedHint": {
+      "value": "В коде не найдено буквального вызова t(\"key\") с этим ключом. Динамически формируемые ключи обнаружить невозможно.",
+      "baseTargetHash": "4e93803fa03e861c324d2216990c355c23b1263d4bdaaeb61bd5b907d8f09801",
+      "sourceHash": "39d1b1a8c04d2e49f3eb1970ad707182128b482a093a113c3c2442fa203edff8"
+    },
+    "userscript.translations.pruneBody": {
+      "value": "Эти ключи не используются ни в одном буквальном вызове t() и будут удалены из всех языков: {keys}. Динамически формируемые ключи, например t(variable), обнаружить невозможно.",
+      "baseTargetHash": "b5118a7f1df4749ea69c1c6a73c0eafc98863c935d65d29de2e221ada67c2478",
+      "sourceHash": "5aea71577b1aca5461e1d3aeb7603cfdc1765758bd018e1f13fcd5b46237311a"
+    },
+    "selector.editor.title.desc": {
+      "value": "Название текущей активности. (Обязательно)",
+      "baseTargetHash": "b75ba32c344b49c7316743b5860523928acaaf701dc68a900c578c087ebac174",
+      "sourceHash": "311cb187f01f4394e14f1425c1eb8dee614385fcc27ee25f6bafc3ec2462f54e"
+    },
+    "selector.editor.timePassed.desc": {
+      "value": "Время воспроизведения текущей активности.",
+      "baseTargetHash": "d0552ed3be8ca2c139a84dbe9fc13e1da370929c453d9091bea597cbfe23c712",
+      "sourceHash": "d9d268fdf6871691cfe8a68d6897dec16e76c8154ad13a7561f8b665810f3961"
+    },
+    "selector.editor.duration.desc": {
+      "value": "Общая длительность текущей активности.",
+      "baseTargetHash": "8f96e242e063962297f06d9067af02ad09157eaba4df94156ae6f4f550a14fc2",
+      "sourceHash": "687fad547a6ef9de05febb2648743c55b36d595e47a25150486ee285e5b82576"
+    },
+    "selector.editor.image.desc": {
+      "value": "Изображение, связанное с текущей активностью.",
+      "baseTargetHash": "550da723be9cd681fec1e3a8c3625fa0f0bb3b5ab9089dcb96294c8d0938773c",
+      "sourceHash": "b8754dcf0fd20b49fb3a97ac733ada96dd387fee2255daca14e50f0d2381e5aa"
+    },
+    "selector.editor.link.desc": {
+      "value": "Ссылка на текущую активность.",
+      "baseTargetHash": "83ce450be0060368aa5dc1e10cc3e1152e8930d92e141153f1c97d62919cbeb0",
+      "sourceHash": "5cbb4b4e27d6657bc7e1b124ac8217ba45f8c403877b36d738efa2d4e06f58f1"
+    },
+    "selector.editor.source.desc": {
+      "value": "Источник активности (например, альбом, плейлист или канал)",
+      "baseTargetHash": "8dba7b43600be6d908065622f0f628d40e3e2418dd57273de61c9f40c8dd728a",
+      "sourceHash": "cf6628fe090f8f09207aa7ea3f092414907babf27e4f85d8f30a536ee57cd6dd"
+    },
+    "selector.tip.intro": {
+      "value": "Поля, которые можно заполнить для этого сайта. К любому селектору можно добавить флаги, чтобы уточнить извлекаемые данные.",
+      "baseTargetHash": "a01ce1a1cfbbe9a8721299e789ad1ce469dbfadcb2f01b2c3c24f3fa9af3fcad",
+      "sourceHash": "21aec4cd925c07a3a3010a28aa56b2f4e30c111ce5ebfff13e1df18eb8f2f789"
+    },
+    "selector.tip.fieldsTitle": {
+      "value": "Поля",
+      "baseTargetHash": "99d00c8aa1131ba34adbd601a45f25d714440330bdd9540bc94fb780543e0a6f",
+      "sourceHash": "89a1fb1c04f7ef31d545e31e1bfb453c0d98ea142400082f5a97bacd5af9d35a"
+    },
+    "selector.tip.flagsTitle": {
+      "value": "Флаги селекторов",
+      "baseTargetHash": "6239b26fc31d63f2e505731fb1c602ef3ab7568ee4a1f93d7b7f363557d8bb59",
+      "sourceHash": "6ac9a351d34ccd37d4bca1e2a130743ca7a467e6ba3858836ccfc7ad9dac0b97"
+    },
+    "selector.tip.badge.required": {
+      "value": "Обязательно",
+      "baseTargetHash": "60d5b903f354a86a1c3b59a9beb813af13040e54b6f2f726f613b7350190a425",
+      "sourceHash": "1913da0228779a1bec68c57d2735951a42fc189884b4052e9697f9a3781f19fe"
+    },
+    "selector.tip.type.select": {
+      "value": "Меню",
+      "baseTargetHash": "b8a2872ca407ca68993a9668e3f1e7e9fdfc1c179d8d5f39db2fa185e9c23e11",
+      "sourceHash": "ccf48888ef8388d796e45bf1556d7865eef18b78ef357ee4d0c87702afcf9fe5"
+    },
+    "selector.tip.flag.ignore": {
+      "value": "Исключает из текста элементы, соответствующие этому селектору.",
+      "baseTargetHash": "2b0253641facc5579adba79703a6b81e2ca66b7e70b1e93c2dfcbc60e2922f29",
+      "sourceHash": "09b006930b3b4667d6a0a9a000507e1f8346c36ef6bf86f4efb73b92e737c820"
+    },
+    "selector.tip.flag.only": {
+      "value": "Считывает первый дочерний элемент, соответствующий этому селектору.",
+      "baseTargetHash": "062aefcdd7f180454605073e03705e1671145b5f4583a362582353a588aaacea",
+      "sourceHash": "d84c9f7c64fd99f1f13a1f9e26fe592cb878ff7905fa23e4bac90cd84001a771"
+    },
+    "selector.tip.flag.strip": {
+      "value": "Удаляет из результата совпавший текст или совпадение с регулярным выражением.",
+      "baseTargetHash": "eb0541c72e9c7ec7a5a0474cd6041602ddab712b0adfe70ff0ba0b71761e9f0d",
+      "sourceHash": "95acd58ab12e275c9b32d5cec8cceb6450c1132f0049dd3a50b3728052d8e1ab"
+    },
+    "selector.tip.flag.parent": {
+      "value": "Поднимается на N уровней родительских элементов. Если число не указано, используется один уровень.",
+      "baseTargetHash": "7e035e6e38603784488934370e2bca851f68257d76c3d108f581d19e047f3f7e",
+      "sourceHash": "46e89549a4196c1509b75b3b3ff1a3492e89708a0824736d15d7a13b4714a9d7"
+    },
+    "selector.tip.flag.closest": {
+      "value": "Переходит к ближайшему подходящему предку.",
+      "baseTargetHash": "058896a4dafdf2d0381bc50d022281071353543e4910843c6995ab74d47ca120",
+      "sourceHash": "3a37b195917c9350c9578f27249cb993663e1baafa73cf429ce494cb39fe56b5"
+    },
+    "selector.tip.flag.attr": {
+      "value": "Считывает указанный атрибут вместо текста элемента.",
+      "baseTargetHash": "709e8a4468e07c99292b3668c583badd93ea3e3306c8a2dff90db61d7b740eeb",
+      "sourceHash": "57a1bd56f630ab8bb13f862476098ab8d66b8774ec5158306bff402ece47621e"
+    },
+    "selector.editor.warn.invalidFields": {
+      "value": "Недопустимые или не найденные селекторы:",
+      "baseTargetHash": "e25e2920e53af574c27d6db48c5717cab3301c54fb5a4bae87a77f3fe294d2cf",
+      "sourceHash": "4f7c1c9c2d847a644062ce2ce2f9f2e562911ee01d442d33e2bf5581a6f55dd0"
+    },
+    "selector.warn.flutter": {
+      "value": "Страницы Flutter не поддерживаются. Flutter отрисовывает содержимое на canvas, без DOM-элементов.",
+      "baseTargetHash": "e297bc2bc131c7dba0278cfac5f23d5ce223d607312d30a4dfaebdab430ea2d6",
+      "sourceHash": "f76403e6f7b9e4dd019e44ed60f948c5b93a1fa09915be385093c7908ddabbed"
+    },
+    "selector.select.reliable.high": {
+      "value": "Очень надёжный",
+      "baseTargetHash": "54d1069ccbde6c3255c7cbe6302e6dfe7a92bb7b24afe6cdb25b228bd4ead404",
+      "sourceHash": "54e503379decf3f9d739259382670fcef30d571b6d4e93c7b32cfa7cbac520b1"
+    },
+    "library.subtitle": {
+      "value": "Откройте для себя новые активности!",
+      "baseTargetHash": "c099d9a954e2e441e4ed4fee7f8d2f397b5bcf65559387e4fb42d6dcbf19d85f",
+      "sourceHash": "e4076a1ef4e0a0557a193e78ab1f36b618cf2ecf561203428eb19f5469b111d7"
+    },
+    "library.repo.scriptCount": {
+      "value": "сайты",
+      "baseTargetHash": "08ad4d6824e5d8d9d6efd11705f1c477ad68fedf5f52ad05e26372964a51d097",
+      "sourceHash": "6a70015d2730a5fbbee5838ef531dd46fd9cbb28825c8b7c11819116641f3cdd"
+    },
+    "library.status.updatesFound": {
+      "value": "Найдено обновлений: {count}.",
+      "baseTargetHash": "696506e750ffacad5104916c84bb7b39885d3b6b308fccec5115b9919c74e652",
+      "sourceHash": "24348f23022a6c4fc7365de15614a654e8ee8de75ecb44dd3451ee2d15c51386"
+    },
+    "library.listView": {
+      "value": "В виде списка",
+      "baseTargetHash": "8adff931bd732590287e9ebc1d2edc16f419d8dad8648c920b3277963dbdb06f",
+      "sourceHash": "ec7323692d671932aa1c11d55ee4802e8eca77546051c602627d5ea7b4b9f11c"
+    },
+    "popup.bridgeNotFound": {
+      "value": "Приложение Bridge для Web Presence не найдено. Запустите настольное приложение.",
+      "baseTargetHash": "f81fcd72b74654b510ced08d5d834b1775352b7ffe728492fb196e48da564eda",
+      "sourceHash": "1ad42d02c01763e265f8eb486b00f53588cd821ae1df40a5a46e0cf51faf5c2c"
+    },
+    "popup.discordNotConnected": {
+      "value": "Web Presence работает, но Discord не подключён. Откройте вкладку Discord или запустите настольное приложение Discord.",
+      "baseTargetHash": "405b174f5f6655edd8e914af2d233efc43c1c7a2379803be7b4b6e9bd450d89a",
+      "sourceHash": "04683f5e3708a53bcaeae136195ceb1fe92c1aea0d403ce6e24699b7a890c919"
+    },
+    "popup.bridgeDisconnectedWebOnly": {
+      "value": "Активен режим «Только браузер». Откройте вкладку Discord.",
+      "baseTargetHash": "534ace93348582d6c8bcc0bebf797dbbbd0da64ff84a3d0ebe5f7ff5e6f0033c",
+      "sourceHash": "5c8bbc0fb282cb97b684d22d9236aa2530f8eec80bc2a010cc6274e3cb0e64be"
+    },
+    "popup.pauseRPCAlert": {
+      "value": "Web Presence сейчас отключён. Нажмите кнопку питания, чтобы снова включить его.",
+      "baseTargetHash": "318cfef916c820bb5a6dbcfb035e36b5f845e6d661cbcbe8e3b16ab04c03c27d",
+      "sourceHash": "2cdc4d0d44d3804fc4d3f00048d4257bca53d88b5e8c58fbf2d81d408dc88714"
+    },
+    "popup.pauseRPCActive": {
+      "value": "Включить Web Presence",
+      "baseTargetHash": "e3f5a414057898c05fa7251df1080d7da23740dce943c4ca5c64f6131086ab8f",
+      "sourceHash": "fcc9e18b402714300799871eca1e1dd968c08481a3f34c0c5a1598403ff169ad"
+    },
+    "popup.pauseRPCDisable": {
+      "value": "Отключить Web Presence",
+      "baseTargetHash": "3cc53e0708e000ae1530db7f48260ff358ad5e3f32f78c188dfb81e07ad97bbb",
+      "sourceHash": "b77c5d3b4a9f01c70f8518e23bfec84c7717d9034810101f078196faa6abcb78"
+    },
+    "settings.rpcCommunication.disableHeading": {
+      "value": "Отключить Web Presence?",
+      "baseTargetHash": "10377ed6422ba68fa994136adc4773a375b9e4602662c4adc1c70484e064569e",
+      "sourceHash": "bc74fc6aae7e336b4462c26039fa464a5db16ee1f20efc2712588216f42c7a7a"
+    },
+    "settings.rpcCommunication.disableBody": {
+      "value": "Обновление активности в Discord прекратится.",
+      "baseTargetHash": "c06dabdd69a55c8f976dc6d402e33da18d72a283e5dc229fe61e7d995aa3d795",
+      "sourceHash": "c8e609b414c7c0555726fb64a84753b09fd468952a66f44de27a5d64faa3943d"
+    },
+    "settings.historyRecording": {
+      "value": "История активности",
+      "baseTargetHash": "a95a1848d2ab9ffc55cbf6fdb73a9940e6095db07131e795e61f30d8852d872d",
+      "sourceHash": "b284e74dcac020a8c306321ae877c87f345a9a9265cdfbe434e5da0ab28dbd04"
+    },
+    "settings.historyRecording.disableHeading": {
+      "value": "Отключить историю активности?",
+      "baseTargetHash": "38f0a457e4eacda3a10f9a89fef93edd6735db99248094e5d5a876ef4b7ecb5e",
+      "sourceHash": "92a362c399057ee4174226365ee0e3fef915c31e2cb1d584126dea797ecae85a"
+    },
+    "settings.historyRecording.disableBody": {
+      "value": "Новые активности больше не будут добавляться в историю.",
+      "baseTargetHash": "8c8771f9a47345ef67ca393a3e8fbb56af039804d5286a42f7ef3f3f8bf4beca",
+      "sourceHash": "156c8a6aed9ca3bf25d890afeb649df66195803f47d0a534826955decd9408c4"
+    },
+    "common.enabled": {
+      "value": "Включено",
+      "baseTargetHash": "93a38294e9eefc97e80275e21359c494a14135b94a566cc34aeabadeeafc4552",
+      "sourceHash": "cde1efc3927b0f927db31ced7bc6a1b73cd6a681ba8be60c89c60ad371e716d6"
+    },
+    "common.disabled": {
+      "value": "Отключено",
+      "baseTargetHash": "d629454574a41896c1feb4d6cf891889f97918df47fdc784676aeb341348da2d",
+      "sourceHash": "f2027e533c85097ab2b7628c4136163f0f477f5f5b2db3d0583581b06cdf1d01"
+    },
+    "translationEditor.desc": {
+      "value": "Переводите языковые файлы и вносите вклад в локализацию.",
+      "baseTargetHash": "e8c1b30063b6ed217961dcc9211d1d13ab4efbb09de84f879fc35f16afbb2b6d",
+      "sourceHash": "8443f2ef901eb4f59367b0ad13b2b1bb3dfa7500269ab71b88b6be6a56ef6557"
+    },
+    "translationEditor.nextUntranslated": {
+      "value": "Следующий непереведённый ключ",
+      "baseTargetHash": "40ca38f455771e860f827170d4f62766981506ddc4490c8764a1e422bb435905",
+      "sourceHash": "ef7a294f3c469cdd2871313bc31ad0eab8b7a15c052796032338702254a44476"
+    },
+    "translationEditor.submitModal.connect": {
+      "value": "Сначала подключите GitHub в разделе «Менеджер пользовательских скриптов» > «Внести вклад в репозиторий».",
+      "baseTargetHash": "d1281abacc8895b884910747fcb6a0bb3c3a7171b2e612a59f51e143437c0539",
+      "sourceHash": "bc227426e18a004729d17b3d351ce7e865b1ce6efdf0e5b482d77916029562b6"
+    },
+    "translationEditor.submitModal.success": {
+      "value": "Запрос на слияние {status}: {url}",
+      "baseTargetHash": "f62306c3b3cccfd0a9a78491fb859eba289d3091b7e9539858e142aaf05a60a0",
+      "sourceHash": "c453325cc92f91bd2ba08e04effad4fce86e0212952bece198d02ea531979db4"
+    },
+    "translationEditor.submitModal.notPublished": {
+      "value": "Отправка переводов для этого языка отключена настройкой сопровождающего проекта (published:false) в languages.json.",
+      "baseTargetHash": "6ea79435df2e5121d4b976087ba830316dcd343453787e9388a659c2f50c333d",
+      "sourceHash": "705ddbae919ca1b33d4b565ac49c108a98e122f7dfbc819c5ddc417e3225f490"
+    },
+    "translationEditor.qa.plural": {
+      "value": "{key}: отсутствует соответствующая форма множественного числа",
+      "baseTargetHash": "5e951a5b4f8aa6978ba2e9c2267c6be1157cd559a6d27727ddc862342daba8bb",
+      "sourceHash": "c381c2334c7ea4b4a8b36cc739737b85c9eeb80fc46c11e44a9269e952f3249b"
+    },
+    "translationEditor.stillCorrect": {
+      "value": "Перевод по-прежнему верен",
+      "baseTargetHash": "4930f9140655ccc2e90dc574e7452fa168b6f4fc26bf1142db779462e7c0a4cb",
+      "sourceHash": "804bce4260c19a0ab79769b08d1bf977be5a93651cbda5bc3f72f3b5a51aca80"
+    },
+    "translationEditor.discussion.replyingTo": {
+      "value": "Ответ пользователю {author}",
+      "baseTargetHash": "480579a1db874c20aaac8354c5e729f27def1cc30bb08440e5e3d5df01bb51fe",
+      "sourceHash": "206cef9a115e1289cbe4d18f9d7dae6a7908704343b9d1d93b91d75e21dfadeb"
+    },
+    "translationEditor.discussion.preview.empty": {
+      "value": "Нечего предпросматривать. Сначала введите текст в формате Markdown.",
+      "baseTargetHash": "81a4bfd73a92cb97e48a6b1039791267dd3ce91ba590a3eb3059b42ac524a6ac",
+      "sourceHash": "e3c67065e68445bc3d33f092f7274b743390f35eb08cf19d5f8dd3fc92a3dd0c"
+    }
+  }
+}
