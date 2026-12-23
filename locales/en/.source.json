@@ -1,9 +1,9 @@
 {
   "repo": "KanashiiDev/web-presence",
   "branch": "main",
-  "commit": "9668aaacd49a0648d3aa4c54d484c61401558558",
+  "commit": "cbdfe266e42bc37b3c7bc698cac3031ff25fe458",
   "blobs": {
-    "extension": "733c458798640dd7862cc14384fbcab2f4b5c551",
+    "extension": "b230e253a2acb764a1883519173d6c40d9dfb536",
     "server": "37662e05d74d633272b94ee6e472a0a27e5b7933",
     "shared": "c6ad8ec024fb71d944c5342d35c0c0f1af865495"
   }

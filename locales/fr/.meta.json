@@ -4,16 +4,16 @@
   "lang": "fr",
   "source": {
     "repo": "KanashiiDev/web-presence",
-    "commit": "9668aaacd49a0648d3aa4c54d484c61401558558",
+    "commit": "cbdfe266e42bc37b3c7bc698cac3031ff25fe458",
     "blobs": {
-      "extension": "733c458798640dd7862cc14384fbcab2f4b5c551",
+      "extension": "b230e253a2acb764a1883519173d6c40d9dfb536",
       "server": "37662e05d74d633272b94ee6e472a0a27e5b7933",
       "shared": "c6ad8ec024fb71d944c5342d35c0c0f1af865495"
     }
   },
   "namespaces": {
     "extension": {
-      "targetBlobSha": "fdccc39b6151fecf1d818cd2dc01806ac1a2c565",
+      "targetBlobSha": "4be2139ef252bb5a9cbc9a1405860ebf8d5c1e1f",
       "keys": {
         "backup.export": {
           "sourceHash": "4b996e887a0b1f06c4cda9284373fbd9a6456832e24011cc79ae5af40274955e"
@@ -512,12 +512,6 @@
         },
         "library.script.unknown": {
           "sourceHash": "8ddcc36daee294ac90b023ffc997b529a344420e297c996d0a930d48e2a593ad"
-        },
-        "library.setup.body": {
-          "sourceHash": "942be76e6b3e5af65d55e1d308df8e72dc961a5d8ef9812191eb4fc2fa875f61"
-        },
-        "library.setup.header": {
-          "sourceHash": "2492f4d2a80ca8d5ecffe2c3d58404d967d22b9abab4ff2d42c22b5d9fa4f436"
         },
         "library.status.addingRepo": {
           "sourceHash": "ee4e725270bc1373c66d397b3145917c3ac09cea4fa921519d508f6d4fe2f9f7"
@@ -1320,35 +1314,11 @@
         "settings.title": {
           "sourceHash": "2240ec99fcd3a8f247769986a95a917e0c9f4b81d8f22feb0e38e521bbd008bd"
         },
-        "setup.companion.header": {
-          "sourceHash": "b58442f7070b459885150515ba988c7ad55a82a121d17bd8e07224e3e6681fbc"
-        },
-        "setup.companion.installed": {
-          "sourceHash": "90e2850feba4fcc7c76e12cf55b046d78761d43659a7899b769c8ff61d46368c"
-        },
-        "setup.companion.message": {
-          "sourceHash": "36c10390cde2e8fdb524dfbe7faaa903f7cbf7e2a1c28b2d3dfba76757e1cea0"
-        },
-        "setup.companion.provider": {
-          "sourceHash": "4e6564b0436f7da6776c67dd37c3f1e5d5fb76f16d00cb3034b36a16912eb7a6"
-        },
-        "setup.companion.provider.link": {
-          "sourceHash": "69b5a5980ef3ec01e5fdebc019d185f55ca46dbccf5aecb1d434f699ff843988"
-        },
-        "setup.connectionMode.header": {
-          "sourceHash": "44dbfd6ea77333055b7202c3c8a2cbf53e90830668e8e96bfb9cca68fde2bee0"
-        },
-        "setup.connectionMode.message": {
-          "sourceHash": "a8a9de1dfb25639ba000393ae5f67b544e75bae8dc2ea2ed251a0e8e3035633d"
-        },
         "setup.connectionMode.webAndApp": {
           "sourceHash": "3e5f059622ba9b81872785eeb153fb40d584c9b9b93decc860f819b37cb9cb73"
         },
         "setup.connectionMode.webOnly": {
           "sourceHash": "2afd27c013fdfc8d61f981ecfa407cdd2f0c05c8ddba41f1c0ea57551c0b2da9"
-        },
-        "setup.connectionMode.webOnlyNotice": {
-          "sourceHash": "cd2abf91da370366da9aa576ec97d63615ba547ab3e2c1a27b5c496f482d1b75"
         },
         "setup.list.message": {
           "sourceHash": "d01d89d87f4e5a655a765015d209d87674399257b081c544c3e6f77b23a6ef15"
@@ -1376,12 +1346,6 @@
         },
         "setup.reload.notice": {
           "sourceHash": "84a0832c1001e726e140f72a333dbcc3589a37aace0a393c3de6678e709f4422"
-        },
-        "setup.restartingNoticeManual": {
-          "sourceHash": "edacfa6dea271d0545fbc147b461fc3fc7137b974f0ac4b2317fb5f021662c06"
-        },
-        "setup.restartingNoticePage": {
-          "sourceHash": "1be253cb3ed89827a0b78e5638e8823f14e7f7c7cf7be3e8e964dd53cbf18068"
         },
         "sourceFilter.notFound": {
           "sourceHash": "2b3f70345cc223c2fa7d8a1384059f832c9eb02e7d5c7b5f458455ea213fa32e"
@@ -2114,12 +2078,6 @@
         },
         "userscript.apiWarn.fixTitle": {
           "sourceHash": "71a7151c9a1b3ad58264b72f23b707e448fdca2ec360cdb091394759971d04a0"
-        },
-        "userscript.apiWarn.intro": {
-          "sourceHash": "9ec84bb4f74d1b1cd3ff114ef8c5113382afe7e1d7c7e99e13a6ad7aa52d8c9b"
-        },
-        "userscript.apiWarn.introApi": {
-          "sourceHash": "2fcbdca8d394a3140cdb29c815911b18f0130fb2e7f5927f3fb1e72774a85186"
         },
         "userscript.apiWarn.title": {
           "sourceHash": "ad120885b98e20cca7f06dc2305e270cb39a4fc628d22ab1e93594899d0feb20"
