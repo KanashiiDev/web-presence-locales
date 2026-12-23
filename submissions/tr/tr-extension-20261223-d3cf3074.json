@@ -1,0 +1,1152 @@
+{
+  "schemaVersion": 1,
+  "id": "tr-extension-20261223-d3cf3074",
+  "lang": "tr",
+  "ns": "extension",
+  "baseCommit": "75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30",
+  "source": {
+    "commit": "cbdfe266e42bc37b3c7bc698cac3031ff25fe458"
+  },
+  "changes": {
+    "button.back": {
+      "value": "Geri",
+      "baseTargetHash": "df9987a0ff84c580435be323ae9b4f53b784d549f95b08b110fd1e8ce742023c",
+      "sourceHash": "98aafba68e7e83525daf098678a4a53b3b9d2e05816245110b40c120bb3e0101"
+    },
+    "button.open_library": {
+      "value": "Etkinlik Kütüphanesini Aç",
+      "baseTargetHash": "3301e7df81b5cf80aaedc4be4417570bfa22476dd8ed188d844ab061dd72c0be",
+      "sourceHash": "f71776198504eb93c6da2ff380a29da7fd2b4f00128a9569a57c0e8400c12f87"
+    },
+    "button.open_script_manager": {
+      "value": "Betik Yöneticisini Aç",
+      "baseTargetHash": "6df9f57b31254627f93fef448e1900c2140cdd0e95d724c377c5bcf7dc343473",
+      "sourceHash": "0b249a0bd6c94f525fc4f066f2fddca5aecb797863f4d8a787fcac5f640bace7"
+    },
+    "common.disabled": {
+      "value": "Devre Dışı",
+      "baseTargetHash": "10f4e1fa01a624f92f3d67ed469c3ffc04d3b2420022f6eb6e1c68f3abb20590",
+      "sourceHash": "f2027e533c85097ab2b7628c4136163f0f477f5f5b2db3d0583581b06cdf1d01"
+    },
+    "common.enabled": {
+      "value": "Etkin",
+      "baseTargetHash": "3b3602c8f64c1dc0c34dc5045d29f1ba2578e1a213ba322d4048182b01635d8a",
+      "sourceHash": "cde1efc3927b0f927db31ced7bc6a1b73cd6a681ba8be60c89c60ad371e716d6"
+    },
+    "debug.clearTabId": {
+      "value": "Sekme Kimliğini Temizle",
+      "baseTargetHash": "82cff6d3ca09783edc824c78bc3d0d5c4d60bfcacfaca5f8c3a3416de0e4eaf2",
+      "sourceHash": "bbd4d28c094494bb88b4d1ebc72a975f7644c2fcd520936c14524d6e18489e3f"
+    },
+    "filter.artist.new": {
+      "value": "Yeni Sanatçı",
+      "baseTargetHash": "e6b1566ac7391af7bc3be1b108db689394f302445de40780114003ef6bc77cff",
+      "sourceHash": "323f4fe750e2822b4eeef03b834c8129babf660a7fa1a821ab4ef0a39530c2dd"
+    },
+    "filter.artist.original": {
+      "value": "Özgün Sanatçı",
+      "baseTargetHash": "695aaa9fd7045d4298d4098f7c7de9305d580f0f3aae3fa3952fdadf1c55bbc2",
+      "sourceHash": "dbc3cd4eb69ce35e8eaa16644ea5f60ad5eede0a4c3697c46b3b43ca987ee1a9"
+    },
+    "filter.blockCurrent.empty": {
+      "value": "Yakın zamanda gerçekleşen etkinlik bulunamadı",
+      "baseTargetHash": "b75259d4b225db7bda3d81abcee39baf41751b73c979c0f47a1ebb86cb193942",
+      "sourceHash": "2a00b89498504c3bdfb14dc4bfbd03e2f86d48be62ef678ce2301c9534dc48f9"
+    },
+    "filter.confirm.restore": {
+      "value": "Özgün etkinlik verilerini geçmişe geri yüklemek istiyor musunuz?",
+      "baseTargetHash": "a2915fc167868dce91edb98c91d8e6297e6bf01b6299d0fc2432b9db1f64b69c",
+      "sourceHash": "d37640911fe6376249ba6f1abfb285fedeb12a5240ece0531018dcbb189b3d8a"
+    },
+    "filter.title.original": {
+      "value": "Özgün Başlık",
+      "baseTargetHash": "580a67ad1ca5e75450fc6c2b77f1c2c9f685a900d65fe87838a75fb1a59c01fc",
+      "sourceHash": "89429d893ede15c473a332ca58502b7c15db842cb4914a22a5a1603dc66d1f0f"
+    },
+    "filters.tutorial.getActivityInfo": {
+      "value": "Mevcut medya etkinliği filtre alanlarını otomatik olarak doldurur.",
+      "baseTargetHash": "fc90972ab8c0ceb4b685d314926196d2c3d1f24e7b28cf0fee5dbd1c70c35c9b",
+      "sourceHash": "17b295ed32d57d475ec9f5f4b0809e2e3db666e54a98f656d769f34668d53c29"
+    },
+    "filters.tutorial.modeReplace": {
+      "value": "Değiştir modu: Medyayı gönderilmeden önce düzenlemenizi sağlar.",
+      "baseTargetHash": "618ed901a2609c24d1328fa07795fe8bead14802e28715aa318709a6fa249785",
+      "sourceHash": "01cd2a85541a6df8cab414f95a21a8adea2efa0385bf9feb7e921643ed80cc74"
+    },
+    "history.clearAll": {
+      "value": "Tümünü Sil",
+      "baseTargetHash": "a6ef9fa4358500836e9abdc9857dc318b5a16a49de7674eac2fb624862884a66",
+      "sourceHash": "3fa81844b1cbed9619fffc2f44a34ce34964f8a104aa70af325d29833a59c67b"
+    },
+    "history.confirm.delete": {
+      "value": "Geçerli filtrelenmiş listedeki {count} kaydı silmek istediğinizden emin misiniz?",
+      "baseTargetHash": "cfdaba4c2e735d3e3aaba29e259f2dc7e051b7e9904620a90daaee77b86e0eef",
+      "sourceHash": "1b36409da814e8ca1012f9c007a86c5c7bf2748252cacc15c717a01d6a6b0bb2"
+    },
+    "history.confirm.deleteAll": {
+      "value": "Geçmişteki {count} kaydın tamamını silmek istediğinizden emin misiniz?",
+      "baseTargetHash": "87941072595fc4ab10b570cc0abe12c1e787613a9a1ba1343466ea3ed065115e",
+      "sourceHash": "a8542a68aceb8f58b67ca7d1db38f22c68956024e334192e4358c22b759e8e4f"
+    },
+    "history.deleteSelected": {
+      "value": "Seçili {count} kaydı sil",
+      "baseTargetHash": "291c82018925639c21814056cb227b7c35cedd888330ecfa5dee82ce4acba823",
+      "sourceHash": "7c95a1647984d74eb15f1b0ffcb0463d274dff484c657e61c191421ebaf93317"
+    },
+    "lastfm.tutorial.activate": {
+      "value": "Her şey hazır: Bir kez yetkilendirin, bir siteye izin verin ve anahtarı açık bırakın. O sitede çalınan her parça otomatik olarak Last.fm’e kaydedilir.",
+      "baseTargetHash": "3f8f3aaf1ee365842d24f87b9ae2366d1398c5ea1327b3689162af7337a36a93",
+      "sourceHash": "cc2806fd53ddb596112f40eaee16781e36e5c6280d3016b3dcb613e377bd0568"
+    },
+    "lastfm.tutorial.allowList": {
+      "value": "Yalnızca bu listede izin verilen siteler Last.fm’e dinleme kaydı gönderir. İzin vermek için siteyi buraya sürükleyin veya satırındaki artı düğmesini kullanın; istemediklerinizi kaldırın.",
+      "baseTargetHash": "672990a52b8b1643b8e616991c51cb8086264596b0687aba47266a44e21f94b5",
+      "sourceHash": "30565c3e25b85b61b9a2d1560b56f4629f74e32300fdadb4dc4427d491bc9433"
+    },
+    "lastfm.tutorial.intro": {
+      "value": "Last.fm bölümüne hoş geldiniz. Desteklenen sitelerde dinlediğiniz müzik Last.fm profilinize kaydedilir. Bu kısa kılavuz kurulumda size yol gösterir.",
+      "baseTargetHash": "8b75861fda6a366fa09722dd0c2401b5611486859353b4aa83403e446f739559",
+      "sourceHash": "3f160b2493c36b7625a7e80cac0e6fda42acc0c3e27e1179b0de134b72ee3010"
+    },
+    "lastfm.tutorial.settingsBtn": {
+      "value": "Bağlantı ayarlarını buradan açın. Yerleşik API bilgileri otomatik olarak kullanılır; dilerseniz kendi Last.fm API anahtarınızı ve gizli anahtarınızı girebilirsiniz.",
+      "baseTargetHash": "3fa884ab6bdcd88fdcad4d0699096616ec5f86fd88bf3f425e9e0b80e15e4a31",
+      "sourceHash": "3fd8a02e0237df8be0942bc6bfbb7c07f65e4fbbaa77a82ddd05accb75c693b7"
+    },
+    "lastfm.tutorial.sourceList": {
+      "value": "Müzik oynatıldığı algılanan siteler burada listelenir. Dinleme kaydı için yalnızca dinleme modundaki (müzik) siteler sunulur.",
+      "baseTargetHash": "983ca08757e0f0cddecaa5263e64d64a830b8f4c3929dcb3173ba0c4c429c708",
+      "sourceHash": "a5340bd695da900589152165c4ebe54f92ba7286a437c596271a6f99de371343"
+    },
+    "lastfm.tutorial.status": {
+      "value": "Bu satır bağlantı durumunu gösterir: Bağlandı, dinleme kaydının hazır olduğu anlamına gelir. Yetkilendirilmedi yazıyorsa yukarıdaki düğmeyle hesabınızı bağlayın.",
+      "baseTargetHash": "07f52a6e6b85871c7c5c3c4f7aa2bbb6e850d8dc261aadf17c1c7d7f471b4c61",
+      "sourceHash": "733268bcd1f1339322b78d2730b5ff11444997d86f34df47d3f48d3ce2efbc33"
+    },
+    "lastfm.tutorial.toggle": {
+      "value": "Bu anahtar dinleme kaydını açar veya kapatır. Hesabınız henüz yetkilendirilmemişse etkinleştirdiğinizde ayarlar penceresi otomatik olarak açılır.",
+      "baseTargetHash": "fb1f41935a0390f5601f6381daaead5a81392f39d38953c7100b88610e00d437",
+      "sourceHash": "f816735a5e92f7987ab127b3c1564e12b56f771c0204d8fc8f2ec291547f42bc"
+    },
+    "library.addRepo.hint": {
+      "value": "Depo kök dizini, generate-index.js tarafından otomatik olarak oluşturulan index.json.gz ve hash.json dosyalarını içermelidir. Başlamak için örnek depoya ve kurulum kılavuzuna bakın.",
+      "baseTargetHash": "e803009759eaccb144776ced3b5e5876d53510f8cbebdc99ee8203ab70585f05",
+      "sourceHash": "e6e584519fb87d24f272bd8ebebdb09faa22ea314b8977401b05a33dcac8fe83"
+    },
+    "library.newScriptNotification": {
+      "value": "Yeni Etkinlik Bildirimi",
+      "baseTargetHash": "477ffdc148c3905d8f8a9916638125eb8cabf642db11f3f66d44aa24691a080e",
+      "sourceHash": "56a119fde734dec1a0f9c3b9889f52f850f285cdd1adcc3128a74a57c30ded4d"
+    },
+    "library.subtitle": {
+      "value": "Etkinlikleri keşfedin!",
+      "baseTargetHash": "a61b38df6b81a1693282bad4a8662832d7ca93888837243fab12a3c005f336d2",
+      "sourceHash": "e4076a1ef4e0a0557a193e78ab1f36b618cf2ecf561203428eb19f5469b111d7"
+    },
+    "library.title": {
+      "value": "Web Presence - Etkinlik Kütüphanesi",
+      "baseTargetHash": "8e7e5a921c55de1d8f39700c65e53490e880ebfb50ed4b99f9369516d72b606d",
+      "sourceHash": "6d9521b318713fe83a4d07ae62677a43fd6624f2f860582bc2f52a2708c241ba"
+    },
+    "onboarding.activities.body": {
+      "value": "En sık kullandığınız siteleri seçin. Web Presence oynatılan içeriği algılayıp Discord'da paylaşacaktır.",
+      "baseTargetHash": "faac6ff8c08d7dc42b576ed12f581d44300247223408fc6ef31ba74ea3af4604",
+      "sourceHash": "77a116ee6504202935ee59d567ebffe266691fa3a6eedb3c3cdd97475723c61a"
+    },
+    "onboarding.activities.empty": {
+      "value": "Şu anda kullanılabilir etkinlik yok.",
+      "baseTargetHash": "bfdf906239240fbe639536c007803ecdec8ad66bccac1ff8d5cb8b61c2dc0b9c",
+      "sourceHash": "9026db3b4d46a1ceb4ec74fc05b7b0e6a78e42c221f075a9f2a5408a2633d1fb"
+    },
+    "onboarding.activities.failedSummary": {
+      "value": "{count} etkinlik kurulamadı. Tekrar deneyin veya bunlar olmadan devam edin.",
+      "baseTargetHash": "777d3358b433bb1b376df016790e313506c928b9bf2d10b73fa9c4ccbaa80cc9",
+      "sourceHash": "9e81779fe23a6f6a769bd7918b14a81182c7b8d07caf873af6d6d34211fa99e7"
+    },
+    "onboarding.activities.install": {
+      "value": "Seçili {count} etkinliği kur",
+      "baseTargetHash": "2df73a7c4294c7916ac22c63296dc7d72b75dd61a50ced5f435ad7f714d0af14",
+      "sourceHash": "76d516c1f1e18897b8b3d719281006e9108fbd7540baeb4d7e0db3b7571ef731"
+    },
+    "onboarding.activities.installed": {
+      "value": "Kurulu",
+      "baseTargetHash": "ae2c110154855609528d7daee78fd983671ea163c621b4e871be09cf65ec4d68",
+      "sourceHash": "2f38901d4b31ac9d030d85f64cc99b2b45274fd6802ab9472875bc93be5a29a5"
+    },
+    "onboarding.activities.installedSummary": {
+      "value": "{count} etkinlik kuruldu",
+      "baseTargetHash": "7dc4386a181e1bd1108972b27ac30195a0fc32a5a5bcf9f543710021dc7a8642",
+      "sourceHash": "501034138bd4a564ae9d3f96172621b1fd5430da95c70ef00bcad969c60f7dbb"
+    },
+    "onboarding.activities.installing": {
+      "value": "{total} etkinlikten {current}. etkinlik kuruluyor...",
+      "baseTargetHash": "65cf04b27e9c465d8f5e162795a552ab652b0035326425a03388a73e38cdbccb",
+      "sourceHash": "eddbaa7adb9fe0236ccedfd3f37aa2a12e58dfbdc200aea141cb35d221cdbc82"
+    },
+    "onboarding.activities.loadFailed": {
+      "value": "Etkinlikler yüklenemedi.",
+      "baseTargetHash": "e2c24e45268e07560e3a7eeaaa862428fba1d72a5719166eb86b1b7193c533e2",
+      "sourceHash": "caa3de0ae3b0e9d1bf3ff421f2cc1969c493a7f41e4acc27470aa79bc9c8399d"
+    },
+    "onboarding.activities.loading": {
+      "value": "Etkinlikler yükleniyor...",
+      "baseTargetHash": "d4c32a4f42237450e2625a85228b54eb4fc0413913c625a6ac8d5c16402a1b47",
+      "sourceHash": "ba9e137693609cd19d4eeec1285c56f4143fd33a34aaf568e6c18bb68ec674aa"
+    },
+    "onboarding.activities.noneSelected": {
+      "value": "En az bir etkinlik seçin veya şimdilik atlayın.",
+      "baseTargetHash": "da2f9b85f05b47f36cc90d678b38e1257fa5c34381406600d306ce5812b926ab",
+      "sourceHash": "9fd9307b119016a91538ab00f5cf6f89acbc7a76d268119ad6befdd21528aaed"
+    },
+    "onboarding.activities.popular": {
+      "value": "Popüler",
+      "baseTargetHash": "d36ab437392b3e0dd9f1adeba6d36367213a28a631cb9dd651d668f83f94ae00",
+      "sourceHash": "b680fba220165b379ed00ec3e76846827d321cbbd651dc36a94e744e4d827723"
+    },
+    "onboarding.activities.retry": {
+      "value": "Tekrar deneyin",
+      "baseTargetHash": "df37b47a03ddb6e4a261b8cb0f40bb88015f01f4a7213c7329da3a0fa09ee4b4",
+      "sourceHash": "88f26dee0fe512ab0b15c3b274eb2434ebfed21a0e2ef08270a5731cbcd52de3"
+    },
+    "onboarding.activities.retryFailed": {
+      "value": "Başarısız olan {count} kurulumu yeniden dene",
+      "baseTargetHash": "20e8ac023d3070ef040279fb66748332dc1042c35f87c38fa5e2c538958d959e",
+      "sourceHash": "7974b1815d2ad489b9357b10d7add43c00f6b36fab7cbd6cd0f975593a2d0bc1"
+    },
+    "onboarding.activities.selected": {
+      "value": "{count} seçili",
+      "baseTargetHash": "9d7cf0cc48c32d37000c55e07595a0cb0b2d1263cc714f537241ad3cf09b82f4",
+      "sourceHash": "3c4327c70e1e064551183cd3d3d1ceb82d54023c20d71dfe3ab3b64794896a24"
+    },
+    "onboarding.activities.title": {
+      "value": "Etkinliklerinizi seçin",
+      "baseTargetHash": "ed89ef3363a5239a96712f265504acf936099d4b0fd3c2e420b95f5bbf16f673",
+      "sourceHash": "8e21584e89fcb1feb9d2c96685066656f4139a93c94d0b5782807e1674c479c2"
+    },
+    "onboarding.done.activities": {
+      "value": "Etkinlikler",
+      "baseTargetHash": "5ecc251599338d15474159d7ecb8f1f2a056be9a335729b61ccf860190c97090",
+      "sourceHash": "faaa6909c3396d3953b60acc56c91140a6fb41c098bd802a39d9a48e8ad29a56"
+    },
+    "onboarding.done.body": {
+      "value": "Web Presence hazır. Gezinmeye başlayın; etkinliğiniz Discord'da görünecektir.",
+      "baseTargetHash": "65804ab87af48578c0b9259318cf1dcad740d8e9b1fe251fd3c248ca8608b767",
+      "sourceHash": "38215b3a85fdddf491f1ed80b984ae144daa9fd8ea4906ce8ad8f4403e0f8f35"
+    },
+    "onboarding.done.connection": {
+      "value": "Bağlantı",
+      "baseTargetHash": "014620a0fceb932eac680e876c3cfc2ad99aaacbe1b70dd62c5228a4420d446c",
+      "sourceHash": "1f6d38df241884cb31c2d33fd6b702ffd34e9e709346bfc704417707c6ecfde8"
+    },
+    "onboarding.done.count": {
+      "value": "{count} etkinlik kuruldu",
+      "baseTargetHash": "873763461add4a37ec0c9734e1ebd5ec69e89bdc49f957c0e96dda6fde70a601",
+      "sourceHash": "598fcf147e5d625a9be423dc191bdf58238bf857cb483540849d93228c0e80db"
+    },
+    "onboarding.done.disabled": {
+      "value": "Etkinleştirilmedi",
+      "baseTargetHash": "77f0a901e535662743a6b0c80aaf383a9ad7e2e1944331d110421a3c5d0fcc3d",
+      "sourceHash": "270a376047c9970c6d2dea7b2e6195caec428d0755d07611441091203af9ad19"
+    },
+    "onboarding.done.manage": {
+      "value": "Etkinlik Kütüphanesini Aç",
+      "baseTargetHash": "806f27fe8c46e89f35055a234a09eab0f0fc686073a8d49f5ccea3517b55eaf4",
+      "sourceHash": "599c30ffd6287b3e96e93b085e2db7a8105115b7bf8e2b66373c65bdfc9db93b"
+    },
+    "onboarding.done.none": {
+      "value": "Henüz yok",
+      "baseTargetHash": "60963c4ccffab1134fe3ac3896b023fff24f4a476927bcbf95913cf482c8604b",
+      "sourceHash": "c0df23fb7c06e5fb60df1d6b079d63d5f95b18b90df66bbb0d5ce0672a6ea400"
+    },
+    "onboarding.done.partial": {
+      "value": "Bazı etkinlikler kurulamadı. Bunları daha sonra Etkinlik Kütüphanesi'nden ekleyebilirsiniz.",
+      "baseTargetHash": "f81c54587911e20dbd80d935160cf5db026bc0a0201651f65354f6ce86e6e713",
+      "sourceHash": "6ae08ed6f5d9fbb2a2ac35a0a206fe0d4ff2cbc3ab51f13914371a71196541f3"
+    },
+    "onboarding.done.start": {
+      "value": "Web Presence'ı Kullanmaya Başla",
+      "baseTargetHash": "dadf12d513d724b4002d08798d9092861398833c57f2f8e3fd90bc7209490220",
+      "sourceHash": "8bd194e654836281f36bbb1443b727bc775d56c21cc82468a3d6d023f6e67aae"
+    },
+    "onboarding.done.title": {
+      "value": "Her şey hazır",
+      "baseTargetHash": "5fbab26e121376c540fceda9fa51a8e516bdf6bddd2109e93e6408055d1e1782",
+      "sourceHash": "ecffb9f554f9fbca5f3c6e1bc5aa260140ae9eab4bb9d9e3f3795d9d678f2e25"
+    },
+    "onboarding.finishError": {
+      "value": "Kurulum kaydedilemedi. Lütfen tekrar deneyin.",
+      "baseTargetHash": "1476dea3ce287aaf3b4b23100dd2f0c08d0315ba6a0c80c3d6d042f7f9a75ef2",
+      "sourceHash": "2156e5e76d097dd86b5f70d07417bc075e8ffe367285d564e10cddbeca0bdccf"
+    },
+    "onboarding.hostPermission.hint": {
+      "value": "Devam etmek için bu adım zorunludur.",
+      "baseTargetHash": "ba2d0b58ce93726023df11945fccc995e263a96c171c12154ac6185a70feda67",
+      "sourceHash": "8de0de4cd480b023c91716046f7f7ffbf3dc18032ab31116bb3080760c3ea31e"
+    },
+    "onboarding.hostPermission.title": {
+      "value": "Web sitelerine erişim izni verin",
+      "baseTargetHash": "555e5681aa0c450304a64dbed3bc5ec3096eadd835f63b66aa997ac09baa5851",
+      "sourceHash": "97e32e2c2404494faab436f3937d985e7375159680673eeea69b1764edef5477"
+    },
+    "onboarding.language.body": {
+      "value": "Web Presence'ta kullanmak istediğiniz dili seçin.",
+      "baseTargetHash": "aebe1c9db13663eaf84808898cd5279de2af042af5542a2dc524357062d2817e",
+      "sourceHash": "7a2eea8c4e2acc15c8f05d29137eb8977d64b97032179433c8bc971af3b5c93b"
+    },
+    "onboarding.language.loadFailed": {
+      "value": "Diller yüklenemedi.",
+      "baseTargetHash": "da84e9ecd6449a95b98dba4e9b25e3058078f0ed31812ccc020426887a700291",
+      "sourceHash": "4bd9465101e6b1bf87350bc7e24215ef025584fb1b0190651ead81fd655df78f"
+    },
+    "onboarding.language.loading": {
+      "value": "Diller yükleniyor...",
+      "baseTargetHash": "5f04c36e5deaebc182b73872975326472f2110be1b7bd5af88751b2de98f152e",
+      "sourceHash": "7beb4809688198f5db446c58753e3c4e1c51decbfe9296246c26b8b6e8c1412d"
+    },
+    "onboarding.language.title": {
+      "value": "Dilinizi seçin",
+      "baseTargetHash": "db34cf328f236f34853cd6b9702767f0cb0212108ef29ddfde9dd17c1e13557f",
+      "sourceHash": "06eb59077dcba9346d5e569c1cf35bccd3254bb030358a59740e9a2cf5a0bc1e"
+    },
+    "onboarding.permission.granted": {
+      "value": "İzin verildi",
+      "baseTargetHash": "54298e3d84ba8b154ca707a641950441c648df2a0ce135b1540b69d4826a58ec",
+      "sourceHash": "359961985aed35c59e1ce5c055cc3cd2206d0603166ed4f0457ec830a9d05184"
+    },
+    "onboarding.progress": {
+      "value": "{total} adımdan {current}. adım",
+      "baseTargetHash": "26ad3d812d6e89f4cecd784be73941e2920f6ec1d505eb449e79601e00f19ec9",
+      "sourceHash": "f24c5ba10cda8e56105feac441c399a3c28b06303bc6aa6fbb7b3ad869afd9f3"
+    },
+    "onboarding.runtime.body": {
+      "value": "Etkinliğinizin nerede görüneceğini seçin.",
+      "baseTargetHash": "e2d96fb7c4fbb5d2aaa7321294fc6ec75e16cbec2776786141d503afe08bbf96",
+      "sourceHash": "eee7d9225a76033e9612622e1478886368f8678e6331fb7938e05424e3651236"
+    },
+    "onboarding.runtime.desktop.badge": {
+      "value": "Önerilen",
+      "baseTargetHash": "6481f6f85bdcd7b8363f1fa8cfe4adfded6c0b57f684d89f665f0bd042f85a80",
+      "sourceHash": "469a1e08513003e7c27939fccfd5579948bd61b6430b288f7901774ec46d3b6c"
+    },
+    "onboarding.runtime.desktop.desc": {
+      "value": "Discord'un web ve masaüstü sürümlerini destekler. Köprü uygulaması gerektirir.",
+      "baseTargetHash": "06f72d8e251517218846a3b3749e31cac746c0d87db90c3162a57bd0914b6780",
+      "sourceHash": "b3465aaa7a1e989ab551a518034c12fffb9d59af458cab24567193661860a818"
+    },
+    "onboarding.runtime.desktop.title": {
+      "value": "Masaüstü Köprüsü",
+      "baseTargetHash": "576981a7d4710bb5eefe0be62ef3383dab913d9d5f5032c04b24b0fdb7d23378",
+      "sourceHash": "c368a8b97047813d44741ffd5784ee028fe37b44f5ba2126ef478b8f1b95035c"
+    },
+    "onboarding.runtime.title": {
+      "value": "Discord'u nasıl kullanıyorsunuz?",
+      "baseTargetHash": "0b5c34be272f8587b1e684b52b7b5a029332ab55d0a7a225803d5de984c6e884",
+      "sourceHash": "f751d281223d60cb90ad9e9e9e02410993a5159b2e42756e7178beae8d5d5fc7"
+    },
+    "onboarding.runtime.webOnly.badge": {
+      "value": "Uygulama gerekmez",
+      "baseTargetHash": "84feed9541b40274950b8c32997f4dfc892ee06c92faf9ca8ecff6c99a4e7816",
+      "sourceHash": "aaac3124a21d8cb5540ab12a0d7ca376f1e3fbf9dc5f47949a3a362652c42812"
+    },
+    "onboarding.runtime.webOnly.desc": {
+      "value": "Discord Web'i tarayıcınızda açık tutun. Köprü uygulaması gerekmez.",
+      "baseTargetHash": "1f1632613f45a2e8635332b40c1f2e5cd7145f0e5d8d2f425270f54411bd1d8f",
+      "sourceHash": "4297cfb64c01e580f56855ad8eca2ce28feb6496a5e8238a0e9d09eaee044521"
+    },
+    "onboarding.runtime.webOnly.title": {
+      "value": "Yalnızca Tarayıcı",
+      "baseTargetHash": "12e6d14d4b909b0665d26cec68c7210a9de84e64b3a44bdc524e9ca35f59ca26",
+      "sourceHash": "afeffdc96104ad8786b32074b23e41d72b4d41e7b610b0bc3867377185382c28"
+    },
+    "onboarding.step.activities": {
+      "value": "Etkinlikler",
+      "baseTargetHash": "de2d8ba4c3688c61ad25eef10e633fe17adec54c10a5099da4b8a2455ba75830",
+      "sourceHash": "7c857c5c6dd28097554c72989e8b4b2b97ef8a194dbbcd57d0f6b127bb020670"
+    },
+    "onboarding.step.done": {
+      "value": "Hazır",
+      "baseTargetHash": "579031b2be9b8212ad9e3ead457b6ea1e6ea1a3c2dfba32c31dc21754b7dad7e",
+      "sourceHash": "2d042ccf95cc18c925973a55d7fa9277b07c2ea690b5365e5c41984bf76e7dfc"
+    },
+    "onboarding.step.hostPermission": {
+      "value": "Web Sitesi Erişimi",
+      "baseTargetHash": "a99bdd0608481727308d49fceb32ae8af42a7bed1ccb68d211fd21f27ce4def9",
+      "sourceHash": "5ddb42cf9c4023b52488444afe36383dc5020ba33ea9bb50b90318bd96f62486"
+    },
+    "onboarding.step.language": {
+      "value": "Dil",
+      "baseTargetHash": "45d49ad31df96594430113be3f00f7bb996bc78e2fed062b527c7bb96b258cb4",
+      "sourceHash": "21591a83272f32d93f8aafd8f20fca82c3820dcef62d77f5eb8529bab39a0cb2"
+    },
+    "onboarding.step.runtime": {
+      "value": "Bağlantı",
+      "baseTargetHash": "c8173636648942317272ed92b8bfeee30ffd4c2af3a759d2b2fe1389351cb012",
+      "sourceHash": "9c978eaea1d7250555a6e4af4ff73e81a8659846be242f0acb4791654c227a75"
+    },
+    "onboarding.step.userScripts": {
+      "value": "Kullanıcı Betikleri",
+      "baseTargetHash": "edc7fa1c5507c8fb2781974e1ff14362d4541a6cf44e986b69ef493aa256acab",
+      "sourceHash": "bf043255503a759a7c5c5f5ed76d4f8360ca67fdff8fad1b9ebc98d9e6f2e3b3"
+    },
+    "onboarding.step.welcome": {
+      "value": "Hoş Geldiniz",
+      "baseTargetHash": "fc96916b00fd8a4990250080cd0627a9ffe523e7eeb752dfd2e35bda3f27a7b7",
+      "sourceHash": "76c4dd430fac99eef08cb2d3a4e1a1d791203fcfe46b9213f1421a146181dda5"
+    },
+    "onboarding.welcome.body": {
+      "value": "Tarayıcınızda izlediğiniz ve dinlediğiniz içerikleri doğrudan Discord'da gösterin.",
+      "baseTargetHash": "933004c254c341a978da449d3c3380304532793c6912849b14062f802b911eb0",
+      "sourceHash": "671426fe10898e2f7b275da76bb95d195e135f1f5aad60afe573cfd2b614eff1"
+    },
+    "onboarding.welcome.getStarted": {
+      "value": "Başlayın",
+      "baseTargetHash": "3c4389d129e44dfc7755e9227eda1bee355f1093cb6bd4c3914196199a44f65f",
+      "sourceHash": "04eca948fdb046f07dbddc9ce56cb2fb364a784df12a8e7c133bcc7e53393811"
+    },
+    "onboarding.welcome.headline": {
+      "value": "Web etkinliğiniz artık Discord'da.",
+      "baseTargetHash": "28f2df233d487d93d9891c01ab62aa973b2057bb9edea83cce2c97014a754d79",
+      "sourceHash": "69f9e5c5a0fa97bd92fec0b7df926a2b3c58dbf1dcb48ecc27f2c3532489ffa1"
+    },
+    "parserOptions.customButton1": {
+      "value": "Özel Düğme 1'i Etkinleştir",
+      "baseTargetHash": "d1d2f2ffabc7269a095e03f4e91a85fdf6c9fc661a6ccd9fc5cf01547605b427",
+      "sourceHash": "c8f5dd6b1cfeef81e5630252711b36f02db8d05b6df8b50ee10eb13954fe8aed"
+    },
+    "parserOptions.customButton1Link": {
+      "value": "Düğme 1 Linki",
+      "baseTargetHash": "ea2a4831e89ca14ffbb089d7e3e32dd374c19caadb742fd5e1571475ace6d485",
+      "sourceHash": "d0bd352e751ae9bbad08e118e659b90149505c513a1feeaea07ce883edfc5cc2"
+    },
+    "parserOptions.customButton1Text": {
+      "value": "Düğme 1 Metni",
+      "baseTargetHash": "1c1c0eda30ca1f72aa075737d08f4a7417878961778ba3d39a5540166736f0d1",
+      "sourceHash": "e9012c3e250d243be40bc09dd0e1eeb011d525a441832b0e46a150c32f874cd3"
+    },
+    "parserOptions.customButton2": {
+      "value": "Özel Düğme 2'yi Etkinleştir",
+      "baseTargetHash": "ad0ca707c942637b9aa03b7b0c49b1b4ad85c6ee40f47df8ea42518e4ec98f0c",
+      "sourceHash": "3ab96442d8170aba568d6a87dfdd2e489cbf0850b433696e70eaa196f029330f"
+    },
+    "parserOptions.customButton2Link": {
+      "value": "Düğme 2 Linki",
+      "baseTargetHash": "e9e2defc6939a60465ec47083dd920215297504ea110116ec0a86e5e8ee770da",
+      "sourceHash": "a6a148d62d0091331bd36e1065351e5893ee7f14cc537dc8f0bc414b249cf0f8"
+    },
+    "parserOptions.customButton2Text": {
+      "value": "Düğme 2 Metni",
+      "baseTargetHash": "1d038e5c06ba2a8590a2ef2f21ace2892732471147398d70539cee94fd81bc70",
+      "sourceHash": "1808a1818ae7a932d51477e6567bc4797e22aa1de2a4fcbfcea54a947f4ce47e"
+    },
+    "parserOptions.showButtons": {
+      "value": "Düğmeları Göster",
+      "baseTargetHash": "48ffde1ee12c4492e1581d4a5382fcdea48934896749db2da120ba88ee68832a",
+      "sourceHash": "67ce066387df68c91f0bd62ce0e7352e328cc11c7ebb473db021c0c10d7e5701"
+    },
+    "popup.bridgeDisconnectedWebOnly": {
+      "value": "Yalnızca tarayıcı modu etkin. Lütfen bir Discord sekmesi açın.",
+      "baseTargetHash": "f73a1cdb6584a34c0419967ffa68b8f72bddebd308bdbc190a235f8bae907003",
+      "sourceHash": "5c8bbc0fb282cb97b684d22d9236aa2530f8eec80bc2a010cc6274e3cb0e64be"
+    },
+    "popup.customStatusActive": {
+      "value": "Özel durum etkin. Diğer etkinlikler gösterilmiyor. Ayarları açmak için tıklayın.",
+      "baseTargetHash": "c6cc096e0bfff203fa0f22bcb4cb82d76cc2636c16a498f4d630e9189d0855b7",
+      "sourceHash": "72be1b5230b47fa41873d18f479cc6f50d652c6656228191ec9bc16516a80f1e"
+    },
+    "popup.loadFailed": {
+      "value": "Açılır pencere yüklenemedi.",
+      "baseTargetHash": "02362b4f22d55f3be461e831d179cc21da44298f1db3ba10e76b7e5a945d0b34",
+      "sourceHash": "ec27d6f240ed4238fe8a221907b78449c2ca9b6e597d7d0bd4e70d64d07ac1eb"
+    },
+    "popup.pauseRPCActive": {
+      "value": "Web Presence'ı Etkinleştir",
+      "baseTargetHash": "e3f5a414057898c05fa7251df1080d7da23740dce943c4ca5c64f6131086ab8f",
+      "sourceHash": "fcc9e18b402714300799871eca1e1dd968c08481a3f34c0c5a1598403ff169ad"
+    },
+    "popup.pauseRPCAlert": {
+      "value": "Web Presence şu anda kapalı. Yeniden açmak için güç düğmesine tıklayın.",
+      "baseTargetHash": "318cfef916c820bb5a6dbcfb035e36b5f845e6d661cbcbe8e3b16ab04c03c27d",
+      "sourceHash": "2cdc4d0d44d3804fc4d3f00048d4257bca53d88b5e8c58fbf2d81d408dc88714"
+    },
+    "popup.pauseRPCDisable": {
+      "value": "Web Presence'ı Devre Dışı Bırak",
+      "baseTargetHash": "3cc53e0708e000ae1530db7f48260ff358ad5e3f32f78c188dfb81e07ad97bbb",
+      "sourceHash": "b77c5d3b4a9f01c70f8518e23bfec84c7717d9034810101f078196faa6abcb78"
+    },
+    "popupMessage.activity.block.ActionSuccess": {
+      "value": "Etkinlik başarıyla engellendi!",
+      "baseTargetHash": "a49929ee234b43665cb8e47b90f054f143a0ed04829e71fc6f5745ed9cc9f1cc",
+      "sourceHash": "54b7d333995b9a25e06afb5f23f22d1e5f21aa24b551bbd4afe1a0bb09137ea0"
+    },
+    "popupMessage.activity.unblock.ActionSuccess": {
+      "value": "Etkinlik engeli başarıyla kaldırıldı!",
+      "baseTargetHash": "abc470ed94253a48fb9d4d7b0805b3703e4b6ac064c514b6594a294c752cc707",
+      "sourceHash": "f5f1ad4cc3da10d2b2927c68c71dbf0f9902f24c2ca83a7bc9cc3c1860c8079a"
+    },
+    "popupMessage.alreadyInFilters": {
+      "value": "Bu etkinlik zaten filtrelerde mevcut",
+      "baseTargetHash": "efd971ede592ba81de8dd1258815f34f2ebb857b8178f1131b33120360de298a",
+      "sourceHash": "15ccfc6df8230a4d0e4d83268bd38a921dda063f714f93754db5448cd4734c21"
+    },
+    "selector.editor.domain.desc": {
+      "value": "Etkinliknin çalışacağı alan adı",
+      "baseTargetHash": "3cddb7be3832c24bb9a3c9132a7759597aaca7a5e58e1ab1397889d18c187d0f",
+      "sourceHash": "72370749a023b4d96dab841471f87587bdf3adacb9c79241fe8da72c0fc65346"
+    },
+    "selector.editor.duration.desc": {
+      "value": "Mevcut etkinliğin toplam süresi.",
+      "baseTargetHash": "292f540e431547ae905067041d377903b713b27437aa6645754992c533baeeee",
+      "sourceHash": "687fad547a6ef9de05febb2648743c55b36d595e47a25150486ee285e5b82576"
+    },
+    "selector.editor.name.desc": {
+      "value": "Bu sitenin web sitesi listesinde gösterilecek adı",
+      "baseTargetHash": "d6e96e60004a78d858b701024f3d0c72c9c989938b70e750afa5224b76a0122e",
+      "sourceHash": "04257f5df24472de8a2b4ffb4833343129cef3f6e6483bb32c6f44990b28a35e"
+    },
+    "selector.editor.source.desc": {
+      "value": "Etkinliknin kaynağı (örn. albüm, çalma listesi veya kanal)",
+      "baseTargetHash": "4efb481f077b2d1571ff5da3be3c89bff346bb4769049740384a816a96eaeda2",
+      "sourceHash": "cf6628fe090f8f09207aa7ea3f092414907babf27e4f85d8f30a536ee57cd6dd"
+    },
+    "selector.editor.source.isPlaying": {
+      "value": "Oynatma durumu",
+      "baseTargetHash": "e6b4aed0e2494cc8a3b010701e018cbb270c5fae5648197b4d9760b5baab72bd",
+      "sourceHash": "00613b4bb87476ccdbee981f95b282c7dbfbf5c650b44ed71249b824b8b44995"
+    },
+    "selector.editor.timePassed.desc": {
+      "value": "Mevcut etkinliğin oynatma süresi.",
+      "baseTargetHash": "504ca36847609cc036d48bd3965f877cf1466b012489b21623d6fedd28a591ad",
+      "sourceHash": "d9d268fdf6871691cfe8a68d6897dec16e76c8154ad13a7561f8b665810f3961"
+    },
+    "selector.editor.title.desc": {
+      "value": "Mevcut etkinliğin başlığı. (Zorunlu)",
+      "baseTargetHash": "dd8ebefd58791da2ae64a66720847fb1974aa72d3a5b58c99398d038b03c3418",
+      "sourceHash": "311cb187f01f4394e14f1425c1eb8dee614385fcc27ee25f6bafc3ec2462f54e"
+    },
+    "selector.preview.open": {
+      "value": "{source} üzerinde aç",
+      "baseTargetHash": "335551ea60ac5bc531f8909722087fca910e89d4eecac15195ada18e8730a8a7",
+      "sourceHash": "3dd1d3954a1593d99e73f26865b2f99b75d5bb726007f61495f8e879a86ec413"
+    },
+    "selector.tip.badge.required": {
+      "value": "Zorunlu",
+      "baseTargetHash": "60d5b903f354a86a1c3b59a9beb813af13040e54b6f2f726f613b7350190a425",
+      "sourceHash": "1913da0228779a1bec68c57d2735951a42fc189884b4052e9697f9a3781f19fe"
+    },
+    "selector.tip.fieldsTitle": {
+      "value": "Alanlar",
+      "baseTargetHash": "99d00c8aa1131ba34adbd601a45f25d714440330bdd9540bc94fb780543e0a6f",
+      "sourceHash": "89a1fb1c04f7ef31d545e31e1bfb453c0d98ea142400082f5a97bacd5af9d35a"
+    },
+    "selector.tip.flag.attr": {
+      "value": "Öğenin metni yerine bu özniteliği okur.",
+      "baseTargetHash": "709e8a4468e07c99292b3668c583badd93ea3e3306c8a2dff90db61d7b740eeb",
+      "sourceHash": "57a1bd56f630ab8bb13f862476098ab8d66b8774ec5158306bff402ece47621e"
+    },
+    "selector.tip.flag.closest": {
+      "value": "Eşleşen en yakın üst öğeye gider.",
+      "baseTargetHash": "058896a4dafdf2d0381bc50d022281071353543e4910843c6995ab74d47ca120",
+      "sourceHash": "3a37b195917c9350c9578f27249cb993663e1baafa73cf429ce494cb39fe56b5"
+    },
+    "selector.tip.flag.ignore": {
+      "value": "Bu seçiciyle eşleşen öğeleri metinden kaldırır.",
+      "baseTargetHash": "2b0253641facc5579adba79703a6b81e2ca66b7e70b1e93c2dfcbc60e2922f29",
+      "sourceHash": "09b006930b3b4667d6a0a9a000507e1f8346c36ef6bf86f4efb73b92e737c820"
+    },
+    "selector.tip.flag.only": {
+      "value": "Bu seçiciyle eşleşen ilk alt öğeyi okur.",
+      "baseTargetHash": "062aefcdd7f180454605073e03705e1671145b5f4583a362582353a588aaacea",
+      "sourceHash": "d84c9f7c64fd99f1f13a1f9e26fe592cb878ff7905fa23e4bac90cd84001a771"
+    },
+    "selector.tip.flag.parent": {
+      "value": "N üst öğe düzeyi yukarı çıkar. Sayı belirtilmezse 1 düzey kullanır.",
+      "baseTargetHash": "7e035e6e38603784488934370e2bca851f68257d76c3d108f581d19e047f3f7e",
+      "sourceHash": "46e89549a4196c1509b75b3b3ff1a3492e89708a0824736d15d7a13b4714a9d7"
+    },
+    "selector.tip.flag.strip": {
+      "value": "Eşleşen metni veya düzenli ifadeyi sonuçtan kaldırır.",
+      "baseTargetHash": "eb0541c72e9c7ec7a5a0474cd6041602ddab712b0adfe70ff0ba0b71761e9f0d",
+      "sourceHash": "95acd58ab12e275c9b32d5cec8cceb6450c1132f0049dd3a50b3728052d8e1ab"
+    },
+    "selector.tip.flagsTitle": {
+      "value": "Seçici bayrakları",
+      "baseTargetHash": "6239b26fc31d63f2e505731fb1c602ef3ab7568ee4a1f93d7b7f363557d8bb59",
+      "sourceHash": "6ac9a351d34ccd37d4bca1e2a130743ca7a467e6ba3858836ccfc7ad9dac0b97"
+    },
+    "selector.tip.intro": {
+      "value": "Bu site için doldurabileceğiniz alanlar. Okunan içeriği özelleştirmek için herhangi bir seçiciye seçici bayrakları eklenebilir.",
+      "baseTargetHash": "a01ce1a1cfbbe9a8721299e789ad1ce469dbfadcb2f01b2c3c24f3fa9af3fcad",
+      "sourceHash": "21aec4cd925c07a3a3010a28aa56b2f4e30c111ce5ebfff13e1df18eb8f2f789"
+    },
+    "selector.tip.type.select": {
+      "value": "Menü",
+      "baseTargetHash": "b8a2872ca407ca68993a9668e3f1e7e9fdfc1c179d8d5f39db2fa185e9c23e11",
+      "sourceHash": "ccf48888ef8388d796e45bf1556d7865eef18b78ef357ee4d0c87702afcf9fe5"
+    },
+    "selector.warn.flutter": {
+      "value": "Flutter sayfası desteklenmiyor. Flutter, içeriği canvas üzerinde oluşturur; DOM öğeleri bulunmaz.",
+      "baseTargetHash": "dc9cf023669cab790612930e2cc91ef61831dfde37a40becc0fd78625c307b71",
+      "sourceHash": "f76403e6f7b9e4dd019e44ed60f948c5b93a1fa09915be385093c7908ddabbed"
+    },
+    "settings.color.accentButtonColor": {
+      "value": "Aktif Düğme Metin Rengi",
+      "baseTargetHash": "7e051b236bfae39d80f0f91034f27c4f52ca2cc91359317c752aa87138097e94",
+      "sourceHash": "56e577e6d185006ea20e774fbd0c2a40e97be5085d8f7f9168c3aad692ecda99"
+    },
+    "settings.customstatus.buttonIndex": {
+      "value": "Düğme",
+      "baseTargetHash": "2fe93e36b89521f60ac5a866c51944fcfee4ef3df43776277f3c04c4393ba2ec",
+      "sourceHash": "a3b7de5fa782bd808f924148b6b2e5882661efba4e79152750255d28aecebd7f"
+    },
+    "settings.customstatus.buttonText": {
+      "value": "Düğme metni",
+      "baseTargetHash": "12585b166f32dd9eda6f0064077a76454281823fbdcb9347c970ee8a867be770",
+      "sourceHash": "f04d614e2b63e4fb4935fc0894756d6cb3e3f3e7a0b475299bbc900bffae9874"
+    },
+    "settings.customstatus.buttonUrl": {
+      "value": "Düğme URL'si",
+      "baseTargetHash": "5b29bdb062bf1f7bc5a3c3f473a082c41a569241c40899431ce949d76328d9ee",
+      "sourceHash": "590d6c568391ccab23a33d3f5a1c0d3bc17f3afafa6ee9939ba18139e3dd1c74"
+    },
+    "settings.customstatus.buttonsTitle": {
+      "value": "Düğmelar",
+      "baseTargetHash": "c4230f7e0a6ea9b09c37db0eea7ff0ef7073951e621240a641bb5838ea24f087",
+      "sourceHash": "e28142ccaa24426c70d198e0657bf764605458d52aa1e3da5b9e2c31051ca7fe"
+    },
+    "settings.customstatus.desc": {
+      "value": "Discord etkinliksini kendi özel durumunuzla değiştirin!",
+      "baseTargetHash": "3645f848d96f698e3574cd6012d6987ea700d17d1691e22dd12a229e3bf21efb",
+      "sourceHash": "2047be93d8a2f26578ee97501563e1a1a38be9249d13bafffa2f0400696bf1af"
+    },
+    "settings.customstatus.largeImageLabel": {
+      "value": "Büyük Görsel URL'si",
+      "baseTargetHash": "4a0b05edf84729710a7807811d2e7576a93ae2222d68edc9fe5c413151cc2aa9",
+      "sourceHash": "4124c8de89f9502f9ef91734a33e2008c74698db94a83b3d3099e2fb56047a49"
+    },
+    "settings.customstatus.nameLabel": {
+      "value": "Etkinlik Adı",
+      "baseTargetHash": "ce49d064d43a83043b24a4cb3a4f568b028f0b5fcdada336562de5602d46f29b",
+      "sourceHash": "5f92ef32e51697bdcb5a930a40ab3534833757fa91106a85756f226772c54e7f"
+    },
+    "settings.customstatus.typeLabel": {
+      "value": "Etkinlik Türü",
+      "baseTargetHash": "0526d5434471b8dbacba5ed4b308fc4c2561b4cb31d53b5ec22076dbb4866260",
+      "sourceHash": "2f3430bf7760bae14f7f52d28fe3457c470831f8d1df5d405ef61208580d0ff9"
+    },
+    "settings.customstatus.warnNameRequired": {
+      "value": "Etkinlik adı boş olamaz.",
+      "baseTargetHash": "a178b7a4335713824f754725d53292f3ccb826822a353f60a5356142fb746976",
+      "sourceHash": "97600acbe5205c0a89e66dc95c0221966571a5c1f755e1455bfba7b1b8aeacf0"
+    },
+    "settings.historyRecording": {
+      "value": "Etkinlik Geçmişi",
+      "baseTargetHash": "a95a1848d2ab9ffc55cbf6fdb73a9940e6095db07131e795e61f30d8852d872d",
+      "sourceHash": "b284e74dcac020a8c306321ae877c87f345a9a9265cdfbe434e5da0ab28dbd04"
+    },
+    "settings.historyRecording.disableBody": {
+      "value": "Yeni etkinlikler artık geçmişinize eklenmeyecek.",
+      "baseTargetHash": "8c8771f9a47345ef67ca393a3e8fbb56af039804d5286a42f7ef3f3f8bf4beca",
+      "sourceHash": "156c8a6aed9ca3bf25d890afeb649df66195803f47d0a534826955decd9408c4"
+    },
+    "settings.historyRecording.disableHeading": {
+      "value": "Etkinlik geçmişi kapatılsın mı?",
+      "baseTargetHash": "38f0a457e4eacda3a10f9a89fef93edd6735db99248094e5d5a876ef4b7ecb5e",
+      "sourceHash": "92a362c399057ee4174226365ee0e3fef915c31e2cb1d584126dea797ecae85a"
+    },
+    "settings.lastfm.apiSecretLabel": {
+      "value": "API Gizli Anahtarı",
+      "baseTargetHash": "f41f6eb6c8bc2ffe2d8523b58c0f679ec58dd17403965dfeb0a56f1ac0579ee5",
+      "sourceHash": "ed0bf24b8124a9bde286f1773a947cc3cea0d0d75ab258eeaf1dc0ee5fa04da9"
+    },
+    "settings.lastfm.apiSecretPlaceholder": {
+      "value": "Last.fm API gizli anahtarı",
+      "baseTargetHash": "844200ec806c4b8ad5b2b254671d7fca81f243a0adf6166a91a5efef51b989c2",
+      "sourceHash": "ca6f3875464867002470eda9580d1ad1165a500383cae1d6ec6a86be57bb6927"
+    },
+    "settings.lastfm.auth.success": {
+      "value": "Last.fm oturum anahtarı alındı. Dinleme kaydı hazır.",
+      "baseTargetHash": "45156665ce8edb6ba5f36a3445f9c6b877cdfa4a93878924f45122e661eddc30",
+      "sourceHash": "9c055f639b164160c6c25b46f065f64b6f15d002a3b548361c8bced7376ef6f3"
+    },
+    "settings.lastfm.desc": {
+      "value": "Dinlediğiniz parçaları Last.fm profilinize kaydedin!",
+      "baseTargetHash": "8c2fc8337ace3426251f2953bb751729c94794443c49bbbb17efc31046728859",
+      "sourceHash": "1d0a3b1cec078b2fff23a61cf7424a0910627acea18b4cfed23b503b968ae5fc"
+    },
+    "settings.lastfm.enabled": {
+      "value": "Dinleme kaydını etkinleştir",
+      "baseTargetHash": "fccada7319cfb73494d5ff006f6198765393a900ecd889425adc78853ebf2f6b",
+      "sourceHash": "15d369733e5c631888083c6330439b1aaa3a967e5de64e1bc1c6cc4cae39134c"
+    },
+    "settings.lastfm.keysHint.builtin": {
+      "value": "Yerleşik API anahtarıyla dinleme kaydı ek ayar gerektirmeden çalışır.",
+      "baseTargetHash": "af1202630ecfcc81575feeccd01ab54b8a6cdb4f048eef8da69d47c077d39de2",
+      "sourceHash": "ff949eff8bcd407f2841ed378d052a4b7f8135ab4237d1ea9462e0d52018f4de"
+    },
+    "settings.lastfm.keysHint.manage": {
+      "value": "Kendi API anahtarlarınızı kullanmak isterseniz Last.fm API hesapları sayfasında bir API hesabı oluşturun.",
+      "baseTargetHash": "088ee7371f18a7449fd199c019a9ede8f85fd1e454336fca5c5cf4451a4a03a2",
+      "sourceHash": "e0d6ef5128cd91d36912c04e07203896227c74695bb3743b5939f95689c68d0f"
+    },
+    "settings.lastfm.session.expired": {
+      "value": "Oturumun süresi doldu",
+      "baseTargetHash": "e5df07e03cd6355687bc4bb8375388ca4d8fe32397f828c125919fbadcf78566",
+      "sourceHash": "a411fb35d1d2f243f3f16e476a9e8496d5f37f3be005604fd0c0d8762f5ad5bc"
+    },
+    "settings.lastfm.sessionBtn": {
+      "value": "Oturum Anahtarı Al",
+      "baseTargetHash": "2cfee51c77f22d7a1b542c98c709db05af2d8025cd72270b80664e6e620b07e2",
+      "sourceHash": "99c495dd9fd55e9e310b88a5f5d195a08f3b7f8e73e9918be1a1396795eb2789"
+    },
+    "settings.lastfm.sessionTitle": {
+      "value": "Oturum Anahtarı",
+      "baseTargetHash": "456316aba75a581fdb2a06ec669310a47faefa4b779c8c036b67e1b980bfd6cb",
+      "sourceHash": "36c985e0450eb3964bd204a9ee48a14b147206dd26389e4001b13ec346655a37"
+    },
+    "settings.lastfm.sitesTitle": {
+      "value": "Etkinlik Siteleri",
+      "baseTargetHash": "d5e49033374b45aec74aa9de06c2d6719d375ce3d2b2cb17d7c29eef48b26c45",
+      "sourceHash": "36f8027c69815ab1c6533266b005c800b71b3ee8b6947df970489ed664d3f100"
+    },
+    "settings.lastfm.sourcesEmpty": {
+      "value": "Dinleme modunda etkinlik sitesi bulunamadı.",
+      "baseTargetHash": "9e04e1e0ccce95c7c26d68f692569e9036530e46b8e30b632378dce164af889d",
+      "sourceHash": "55013af349a09115fd002395d547039fa2d7f2bcf23a4484d1b3c080a39e256f"
+    },
+    "settings.lastfm.status.notAuthorized": {
+      "value": "Yetkilendirilmedi. Ayarlardan oturum anahtarı alın.",
+      "baseTargetHash": "54dceb066685456ca7c4fcbfb04a9ff3a7d1a239bdedd5756a1ec1c3cfc2d2f1",
+      "sourceHash": "0314c28664a2486d14092b3d3e727ab3d249b3c677dd23b53384e9680c69a79e"
+    },
+    "settings.lastfm.status.notConfigured": {
+      "value": "Yapılandırılmadı. Ayarlardan API anahtarınızı ve gizli anahtarınızı ekleyin.",
+      "baseTargetHash": "cd68a2cb21ed1a318a27a9787b3c0882faa3b933e126e174807d168dd94ecd22",
+      "sourceHash": "0123955c8c4f23583d92c564f3468083f02ec8f4b342425e2f2d341df502f20e"
+    },
+    "settings.lastfm.status.ready": {
+      "value": "Bağlandı. Çalınan parçalar Last.fm’e kaydedilecek.",
+      "baseTargetHash": "99b5521573222378821275dc717042b8561247aa5237ae69bbb77b3fd017a4e2",
+      "sourceHash": "579ba55dd89f9cd901d3b0a1178df319d1a4bd27e0cf8ea23abc686f76aae4b6"
+    },
+    "settings.lastfm.status.sessionExpired": {
+      "value": "Oturumun süresi doldu. Yeniden bağlanmak için tekrar yetkilendirin.",
+      "baseTargetHash": "557e106fb7fc1dce420090e97707cc741f1ccdc36a7f903e0db47746283cb23a",
+      "sourceHash": "6d57254c8c89e23a25f87225b71a9c2bb87cad545e1e3c811708efa3e84d32ad"
+    },
+    "settings.lastfm.warn.keysRequired": {
+      "value": "Önce Last.fm API anahtarınızı ve gizli anahtarınızı kaydedin.",
+      "baseTargetHash": "96b8b285cbbf39a83aee3322299a20fa37329bcdb0d9d9c1c3dbc16b0cdaf539",
+      "sourceHash": "ffadf08b928390fcc599b3aa7f4a529c31fee43e0c379ad2a74392d8a95293e9"
+    },
+    "settings.normalization.tip.stripDashPrefix": {
+      "value": "Sanatçıyla eşleşip eşleşmediğine bakmadan başlıktaki ilk tireden önce gelen her şeyi kaldırır.",
+      "baseTargetHash": "b03d67737ae80a3a788df2b5f4bbc994ad27abf57a390637ac3e554eef182a34",
+      "sourceHash": "892a3ec244daa3d4144ea131ed39677dd5366471dce04c6ee6622dfc89d683e9"
+    },
+    "settings.priority.empty": {
+      "value": "Henüz etkinlik sitesi algılanmadı. Önce desteklenen bir site açın.",
+      "baseTargetHash": "50a14c323e1ab9b8b4dab4310608db250dac38d442193d38451a0b218d63c87b",
+      "sourceHash": "f4e4b44b47b35e977405dc9de89c621e874e72af16cb41f06b81a8b2a23894a5"
+    },
+    "settings.priority.noResults": {
+      "value": "Etkinlik sitesi bulunamadı.",
+      "baseTargetHash": "d2bacf31925c92205e00c8d4202c3a8cabd6fbbb44bb4a7d911c2cba335e02cb",
+      "sourceHash": "4597dca5c215e0ab02241527748c476f14ef4a3f0a55b05606bcd8091809f225"
+    },
+    "settings.priority.search": {
+      "value": "Etkinlik sitesi ara...",
+      "baseTargetHash": "005c0df9382eb927515752db510f2636a8a45efdcc395b281a93bf6a04c15ea9",
+      "sourceHash": "970d438cdab943ed5c65fff8099dd8bcc144de4dbcfa11f7b7ee0808f7b4152f"
+    },
+    "settings.priority.sitesTitle": {
+      "value": "Etkinlik Siteleri",
+      "baseTargetHash": "6fbf0e4e5838fb34f08b0e27e0a5d4f87c6e53684bcaa65af70a73c947cf258a",
+      "sourceHash": "7bc59c061384df0915933d80daa809462b9ecf15b967e597e710ccc254b161ae"
+    },
+    "settings.priority.title": {
+      "value": "Etkinlik Önceliği",
+      "baseTargetHash": "d918a283ae6cf7d0fb3e5b1b6a113e73ee84ca9dee6fc7cd0897a2a5a61bc4b5",
+      "sourceHash": "7ade786f1750764abbcd2dab17e684242b183ed54c8d2bd5e20af6640ba551fb"
+    },
+    "settings.rpcCommunication.disableBody": {
+      "value": "Discord etkinlik güncellemeleri durdurulacak.",
+      "baseTargetHash": "c06dabdd69a55c8f976dc6d402e33da18d72a283e5dc229fe61e7d995aa3d795",
+      "sourceHash": "c8e609b414c7c0555726fb64a84753b09fd468952a66f44de27a5d64faa3943d"
+    },
+    "settings.rpcCommunication.disableHeading": {
+      "value": "Web Presence kapatılsın mı?",
+      "baseTargetHash": "10377ed6422ba68fa994136adc4773a375b9e4602662c4adc1c70484e064569e",
+      "sourceHash": "bc74fc6aae7e336b4462c26039fa464a5db16ee1f20efc2712588216f42c7a7a"
+    },
+    "setup.list.message": {
+      "value": "Lütfen en az bir etkinlik ekleyin.",
+      "baseTargetHash": "ef3a19e7079ce4dc49a3128c57d6759ba9c0a7a215ae292e49a287aabe280cab",
+      "sourceHash": "d01d89d87f4e5a655a765015d209d87674399257b081c544c3e6f77b23a6ef15"
+    },
+    "setup.list.title": {
+      "value": "Etkinlik Kütüphanesi",
+      "baseTargetHash": "627ab9829616f706feba4226029b4ad6329835fea5195c53cb8ceaeee0109b31",
+      "sourceHash": "b7a48fdf22f12b0540d9aacc520b3b24681b2da7fe728731fb16436e7e76e151"
+    },
+    "translationEditor.conflictTitle": {
+      "value": "{count} anahtar için çakışan açık pull request var. En eski PR önceliklidir; diğer PR’lar aşağıda listelenir.",
+      "baseTargetHash": "189eaca7be3d098c27de1aa4ba9737621504f4ca2ed7fe345c130f3ccb1a1bd4",
+      "sourceHash": "c4bab7353d76ebc5bb680e1b801ade33f1eb616a868f0b4a9361cf3b2b85278b"
+    },
+    "translationEditor.copySource.failed": {
+      "value": "Kaynak metin kopyalanamadı",
+      "baseTargetHash": "ce3efc72c6d038e62b5488552107665c71186670141091ff41044dee4b7bb74b",
+      "sourceHash": "27f895f487bb2e83ca15d17c18e5aa0e98dbea54c64cceb3bece4866669d0cee"
+    },
+    "translationEditor.desc": {
+      "value": "Dil dosyalarını çevirin ve çevirilere katkıda bulunun.",
+      "baseTargetHash": "2dfc067d0dd991aaa37c8c6bdee25c5546bb0df09b2026d7842c922fa8fe73ec",
+      "sourceHash": "8443f2ef901eb4f59367b0ad13b2b1bb3dfa7500269ab71b88b6be6a56ef6557"
+    },
+    "translationEditor.error.unsupportedHashVersion": {
+      "value": "Desteklenmeyen meta veri karma sürümü: {version}. Dil deposunun yeni biçime geçirilmesi gerekiyor.",
+      "baseTargetHash": "32b2eb7ab7efd202228c16eb7ee25fe7f7b9cbdfb48dd304a019844c30ebb625",
+      "sourceHash": "148fe9fd6bda1e2c5562d6509aeefb008ac5377de3a67e04c919415230357a9b"
+    },
+    "translationEditor.nextUntranslated": {
+      "value": "Sonraki Çevrilmemiş Anahtar",
+      "baseTargetHash": "3e1714f293ba3365a7e2a98156e6f3bd912d5812ff00868fbf389450b9529bf8",
+      "sourceHash": "ef7a294f3c469cdd2871313bc31ad0eab8b7a15c052796032338702254a44476"
+    },
+    "translationEditor.progress": {
+      "value": "{translated} / {total} çevrildi (%{percent})",
+      "baseTargetHash": "3ed4680d135d9790424d5102aabc4e6dcd096ef4865bc51a4e7853ee74c3865d",
+      "sourceHash": "c4a0b8f8f3150653282e59329b3bea0fee416a1cd27f9a9140e1405e789825cb"
+    },
+    "translationEditor.stillCorrect": {
+      "value": "Hâlâ doğru",
+      "baseTargetHash": "4930f9140655ccc2e90dc574e7452fa168b6f4fc26bf1142db779462e7c0a4cb",
+      "sourceHash": "804bce4260c19a0ab79769b08d1bf977be5a93651cbda5bc3f72f3b5a51aca80"
+    },
+    "translationEditor.submitModal.connect": {
+      "value": "Önce Kullanıcı Betiği Yöneticisi > Depoya Katkıda Bulun bölümünden GitHub’a bağlanın.",
+      "baseTargetHash": "91c2446bae8622c5f49610b8d7acc545c5a9e17ccdf4d2a13d560af95bf187dd",
+      "sourceHash": "bc227426e18a004729d17b3d351ce7e865b1ce6efdf0e5b482d77916029562b6"
+    },
+    "tutorial.step1": {
+      "value": "Bir web sitesine tıklayarak ayarları açabilirsiniz.",
+      "baseTargetHash": "5b37e45edf908c246eeafc7b8a274a358db96a90692ac093fbcb28dd826320db",
+      "sourceHash": "808c41e4262a266c0b9dbcc6ae7e4a8b4450fa35e6d8fb5a5894334f12e376ac"
+    },
+    "tutorial.step2": {
+      "value": "Web sitesinin yanındaki anahtara tıklayarak etkinleştirme/devre dışı bırakma yapabilirsiniz.",
+      "baseTargetHash": "0681bbef54df47a572652b28145ae324895e2494cd70bf9508997eb86764ae51",
+      "sourceHash": "b340d396864db4252ac738874114951ba61c23380be603e54bb59d2e5dcd3589"
+    },
+    "tutorial.step3": {
+      "value": "\"Site Ekle\" düğmesine tıklayarak özel web sitelerinizi ekleyebilirsiniz.",
+      "baseTargetHash": "6157716007bf43e5f824b8814e355487881335da38c4333c35cb43de10cf045a",
+      "sourceHash": "c5760fca9a645d17e2aa883bd5372ff4981bb17eee22b5696b78f7eac0e97808"
+    },
+    "tutorial.step4": {
+      "value": "\"Betik Yöneticisini Aç\" düğmesine tıklayarak betiklerinizi yönetebilirsiniz.",
+      "baseTargetHash": "599f4a2aa45d2fc3e904c7692bf3fd94b6488de95352b60309bcfb2ed9415a81",
+      "sourceHash": "bbd41b7914a1f64e6ac3ad76becc463ad8ab2bee7320d17bf21a768ba8e64523"
+    },
+    "tutorial.step5": {
+      "value": "Ayarları \"Ayarlar\" düğmesine tıklayarak değiştirebilirsiniz.",
+      "baseTargetHash": "5640c77c5d61f3962e424324aec6b3724a9810628c9298bf0b288fd0cf3aff3c",
+      "sourceHash": "b1cb0e5db7021970ed5a0433a0c088929b20f0573ddeb02ee4935e39a4cbab62"
+    },
+    "tutorial.step6": {
+      "value": "\"Filtreleri Aç\" düğmesine tıklayarak başlık veya sanatçıyı engelleyebilir ya da düzenleyebilirsiniz.",
+      "baseTargetHash": "501f98c36d08d536b6b079caa0cb4f0999f010c1f8ecb25487e52b141884a837",
+      "sourceHash": "5072a1922160483191e7d7073e2154249ac54de7d4318a207736fcc811b8f2b6"
+    },
+    "tutorial.step7": {
+      "value": "\"Özel Durum\" düğmesine tıklayarak kendi Discord durumunuzu oluşturabilirsiniz.",
+      "baseTargetHash": "22a6bb1a80a7a0a6d21d3306ce9e69a2bc011b01d28ae163312bda5ff0456036",
+      "sourceHash": "f97d1581156cd9b30a7aa0a42c20a797c65ab3e9bb367473f2f3bb7ec72508ac"
+    },
+    "tutorial.step8": {
+      "value": "\"Paneli Aç\" düğmesine tıklayarak sunucu paneline erişebilirsiniz.",
+      "baseTargetHash": "cffb39405e889e2bac089087a3a9e5472278a44efd5a9b558f44989280dfe043",
+      "sourceHash": "c04e5f079ac27a3c2a166dd141466fd0ae63189c760eb6095563dcadb9b00b57"
+    },
+    "tutorial.step9": {
+      "value": "\"Etkinlik Kütüphanesini Aç\" düğmesine tıklayarak etkinlikleri kurabilirsiniz.",
+      "baseTargetHash": "f1fa328aa204f44564942b01c48e23f92fa0c5c75b134ade7ab8c1afdd7ffd4f",
+      "sourceHash": "54d7abfddf7e5d527c7c9ba5fb11fc1dd5864597c613a9c602a2531c0b79b13d"
+    },
+    "userparser.header.description": {
+      "value": "CSS Seçicileri kullanarak etkinlikler oluşturun!",
+      "baseTargetHash": "1fef57ec91bac3d7be5e349d23c38221c8fd3a790ee71b4fa941c628e65794aa",
+      "sourceHash": "34c54d57dc3dc8d7e9f71a0b1d354ca385b97aaf3240faebb9011709b16b00fa"
+    },
+    "userscript.apiWarn.whyText": {
+      "value": "Bu izin olmadan web siteleri için özel kullanıcı betikleri oluşturamaz veya etkinlik kütüphanesine erişemezsiniz.",
+      "baseTargetHash": "940c6757d1863945c2254b067ae9c21db6d5963e92262a133447ce367b10baff",
+      "sourceHash": "b5e37d8fa7b90e757ac61e1261d6d4b6f28d2ee96123aa81a432c3997f62bed9"
+    },
+    "userscript.codeEditor.clearActivity.label": {
+      "value": "Etkinlik Temizleme:",
+      "baseTargetHash": "e6ad67278905d4e7a6deb2005241a934cc836ad8f80710b10dd576173f6657bf",
+      "sourceHash": "8a1d709b39e3e834d3403268c07665908251c05ecfbd1561ca977b3422b74906"
+    },
+    "userscript.codeEditor.clearActivity.note": {
+      "value": "Etkinlikyi temizler ve mevcut çalıştırmayı sonlandırır; sonrasındaki kod çalıştırılmaz.",
+      "baseTargetHash": "108c2b6c1fe6f42072a5f324307dd1d8c13338db658b5342ce5b03b2952a9f81",
+      "sourceHash": "ce3be076cd9e3b4715507131035f5e5598f6073a45e683f270d113c46b687444"
+    },
+    "userscript.codeEditor.initCodeBlocks.note": {
+      "value": "Belge yüklenmeden önce (document_start) bir kez çalışır.",
+      "baseTargetHash": "5ce48b72c9c5414c579ab81638017485b7f5c2aaca16918c9e2c1892c97d3a6c",
+      "sourceHash": "f2e92915ebb8f13ed75292bf13bdf5333abe4663f381688a337a0f5f726bd4d8"
+    },
+    "userscript.codeEditor.openedTabs.alsoRegisterNote": {
+      "value": "Bu CSS seçicilerinden birine (tek bir seçici veya liste) tıklandığında açılan sekmede bu betiği çalıştırır. Sonradan eklenen öğeler de çalışır. Seçicileri tekrar kaldıran bir fonksiyon döndürür.",
+      "baseTargetHash": "fc596d760c8f89b368c559e58798129adff6305f353e3af94a5a8c5bec056b9a",
+      "sourceHash": "1882ad2aca42e65e596994ea7c7d715b03b291839ea31304402c98eaf8207fe7"
+    },
+    "userscript.codeEditor.openedTabs.label": {
+      "value": "Açılan Sekmeler:",
+      "baseTargetHash": "5ab13211d924b5a36cae63a1e1503063bd7ccc20827279f30c7775f6d6d15d6f",
+      "sourceHash": "94c7362d08c621c31e83f82382af4cb3c5f9c4e5412beacafd9981893a6e4a9d"
+    },
+    "userscript.codeEditor.openedTabs.oneTimeOnlyNote": {
+      "value": "getOpenerData için boolean seçeneği. true olduğunda null olmayan ilk sonuç geçerli sayfa için saklanır ve sonraki çağrılarda açan sekmeye tekrar sorulmadan döndürülür.",
+      "baseTargetHash": "872ea68cea6f165c33cb52222036bd5d2c0b5f1c3c72033b76cd312d9beaf632",
+      "sourceHash": "ff6dc4f02c03bcdc433c2faefad4a19a89e148532ba9f86e052cf6f548609ca7"
+    },
+    "userscript.codeEditor.openedTabs.openerDataNote": {
+      "value": "Bu sekmeyi açan sekmenin etkinliğini okur. Diğer sekmelerde veya açan sekmenin etkinliği yoksa null değerini döndürür.",
+      "baseTargetHash": "d01336351b7010ab12a51d901f21687e0c29677d2fe43b80ed772a5c367bdecf",
+      "sourceHash": "eafa5d054a91fb91306802a4a86c6b229e4819b59367420c058a5ed12c101bca"
+    },
+    "userscript.codeEditor.openedTabs.redirectNote": {
+      "value": "Yalnızca kayıtlı bir tıklamayla açılan sekmede true değerini alır. Bu sekme açıkken onu açan sekme etkinlik göndermeyi durdurur.",
+      "baseTargetHash": "6b36427b8d918b82e084b2a57eba96aaff193e87cdf8f8b0df6bb58fff5b1e2f",
+      "sourceHash": "7785191e747ac3a61768411c11b1930462763ccbfb467b418d476e18bbf937e1"
+    },
+    "userscript.codeEditor.wrapToggle": {
+      "value": "Satır Kaydırma",
+      "baseTargetHash": "f44e680f18b97e79aa028c8dc56f928efdbd1edccd018f109045c12e4f7173c9",
+      "sourceHash": "bba3b66ef850fe831604ab7623dfdcbc83db149b698e460375332534d17ac2d1"
+    },
+    "userscript.contribute.status.alreadyUpToDate": {
+      "value": "Bu betik depoda zaten güncel. Gönderilecek değişiklik yok.",
+      "baseTargetHash": "df293abf81b1baae0be7b716716200a7db1ef4541dbd09c3af9a05867aaa5024",
+      "sourceHash": "c9dc7a04fac324d004b89f2bfd23c39e907e5b7d771d25a562d1614fe2bde5b3"
+    },
+    "userscript.contribute.status.pushing": {
+      "value": "Betik gönderiliyor...",
+      "baseTargetHash": "e181ef5dc61c34f582fa8a1b8c5202c20095947886a0b868d3180e40c9688819",
+      "sourceHash": "b2ae3d4809424f141635c5d548710c88cea40acfe01d3a9ff9358289cace58cc"
+    },
+    "userscript.editor.activityInfoEncryption.help": {
+      "value": "Bu etkinliği üçüncü taraf bir içerik platformu için oluşturuyorsanız kontrolümüz dışındaki nedenlerle GitHub'dan kaldırılma riskini azaltmak için bu seçeneği etkinleştirin.",
+      "baseTargetHash": "d167965545905aec69e3a08c87ebe7316bcc37b27f52b7c6904535ee4b1c3a23",
+      "sourceHash": "928d5162ad2e6e3838639ce160217e08069cd6847530240a76d7a7f51b3477e6"
+    },
+    "userscript.editor.activityInfoEncryption.label": {
+      "value": "Etkinlik Bilgilerini Şifrele (GitHub Katkısı)",
+      "baseTargetHash": "194d305a038381b2a28465ff006bdcbdc17145f63e511c2b51d41fd31ed198a1",
+      "sourceHash": "d499117ab43e34aa3b13b3d4dd5ca1fc528804d8b2fe21fce744726c21fc41ac"
+    },
+    "userscript.editor.activityInfoEncryption.residual": {
+      "value": "Şifrelenmiş etkinlik bilgileri: ad metni şu satırlarda kalmış: {lines}.",
+      "baseTargetHash": "afb00f4cfd54cfbffecc1c900dbc91ec40a1c2a7cc14778d85585d4bc8aa0cd0",
+      "sourceHash": "c028d20c2f6e1892656d6469ca931ea49483725bd18ad1d17b53c5a26f3aba55"
+    },
+    "userscript.editor.activityMode.help": {
+      "value": "Etkinliknin Discord’da nasıl görüntüleneceğini seçin.",
+      "baseTargetHash": "60a7360ed9950d9e931cc1492a3b4cff8cb44fc7fa89b4aec331c089a7f78def",
+      "sourceHash": "51db88a24da29a872fa8d9014bd84aa02270bc0e740cc16ab14df23ea1874ea9"
+    },
+    "userscript.editor.activityMode.label": {
+      "value": "Etkinlik Modu",
+      "baseTargetHash": "663ee42b4f98283cef871d5e9163ddc992fb661c62faa0a65106e4b364392d5b",
+      "sourceHash": "2a49ac8aa17ccf4e8a3483b6bf4dcbd53b8bcc0465d3e13cdeb3c200a71dac03"
+    },
+    "userscript.editor.activityMode.note": {
+      "value": "Not: \"İzliyor\" modunu kullanıyorsanız, kaynak bölümü yalnızca etkinlik kapağının üzerine gelindiğinde görünür. Bu bir RPC sınırlamasıdır.",
+      "baseTargetHash": "5d11f2597cc007768ef62230ff9e42e14061139b9588a18de35e83f26fd8f3dd",
+      "sourceHash": "e342599c8b1dec93b827d87aeda50100f8cb4f99743cb9ab3be8b9fce3f80f66"
+    },
+    "userscript.editor.debugMode.help": {
+      "value": "Betik aktifken ilgili sayfanın geliştirici konsolunda her 5 saniyede bir etkinlik bilgilerini gösterir.",
+      "baseTargetHash": "9694d1f9ec99c1027c99e3ed71df59f83b4b2ba0e973c99d98ba6fb9a601793a",
+      "sourceHash": "a2d0f5e42f7b1ca378f9d86cffd33238ad4176251115299a407e72f656662b7e"
+    },
+    "userscript.editor.description.help": {
+      "value": "Betiğinizin ne yaptığının kısa bir açıklaması.",
+      "baseTargetHash": "673906d51d955ceed3cec5c43b04245b12ce6fbbf3ef7e0a7dfd6abc4418726e",
+      "sourceHash": "de8f5b157fb10a3ef60213d057c22a783043377f495eb6efe8e6a3b63f97c7fd"
+    },
+    "userscript.editor.status.saved": {
+      "value": "Betik başarıyla kaydedildi ve sisteme tanıtıldı.",
+      "baseTargetHash": "29ed3e0fdb1cdab11ccf7c18b0e598fcb6fdd2423a091ad70bf1e944e0f6c498",
+      "sourceHash": "35633e38fae38f1cd97bf9ff312d259125ee06f26889e0cf3a6b4bba9b9db974"
+    },
+    "userscript.editor.status.saving": {
+      "value": "Betik kaydediliyor...",
+      "baseTargetHash": "ae96086b7d5dab0916f6b9dd190e1f2d98f491b97a6800c0093769d0284b7252",
+      "sourceHash": "ad2c24c1cd865a9f380575f0596d024787a9d565f3ed7acd9eb7f3fadc5f38e5"
+    },
+    "userscript.editor.unsavedChanges.body": {
+      "value": "Betik düzenleyicisinde kaydedilmemiş değişiklikler var. Ne yapmak istersiniz?",
+      "baseTargetHash": "466c18bb81752f34cdd44a6183682c59ca5de9fd6b257aecfa3fd81fe5f9c444",
+      "sourceHash": "1de53cec83f86c90e37733e5cfed479632c52eed3e7abcf6168c1a1edd5b2491"
+    },
+    "userscript.editor.warn.lintErrors.body": {
+      "value": "Betikte {count} lint hatası var. Kaydetmek çalışma zamanında sorun çıkarabilir.",
+      "baseTargetHash": "883c66df57c4572f22b99868ef2c06ac8860ab6ddd6724e98368feae2235297f",
+      "sourceHash": "62f225a4b971b559b2ac904b0114b03775fcdc302fd662d393183f88913b8cc1"
+    },
+    "userscript.editor.warn.saveFailed.duplicate": {
+      "value": "Bu değerlere sahip bir betik zaten var. Lütfen farklı değerler deneyin.",
+      "baseTargetHash": "2a4329943d37253050489cfff0cbc4cecdd16d5e5eea703d4726511b4ce6702a",
+      "sourceHash": "68fee12bc202c20f84aa652078897659984b6a231780cea0c8738a331e35ccc4"
+    },
+    "userscript.export.status.success": {
+      "value": "Başarılı",
+      "baseTargetHash": "0ecd9bcc01c09cadeb3a27659219b96b30ff3d6f238b025bcfe97398709bb573",
+      "sourceHash": "b2a0b4e0a7a3d628cf25fb23dfd4d1cb6cd3fbb2f264e84534daadaedd50b22f"
+    },
+    "userscript.header.description": {
+      "value": "Kullanıcı betikleriyle daha gelişmiş etkinlikler oluşturun!",
+      "baseTargetHash": "898d0960d3892f1f06b4c4f370cf5a6c854e9acbe6e2c4940d83b9b2b3ca8ddd",
+      "sourceHash": "8c85f62eacafcdc1040aafcf250b295789b4b3d0c8f69d4068e9868ea8946bd5"
+    },
+    "userscript.iframeSelectors.error.missingFields": {
+      "value": "\"fields\" anahtarı zorunludur",
+      "baseTargetHash": "85f09b65fcb499b064e0a36a32f69a0bd113b5d2b5ec2541a0678b4331b38807",
+      "sourceHash": "9f351a1815faa096163267c14f82b418358e7a62a664a301a35e8aa4e714ee7d"
+    },
+    "userscript.iframeSelectors.help": {
+      "value": "Sitedeki iframe oynatıcılarından veri almak için kullanılır.",
+      "baseTargetHash": "86780c0a285931e1acbb85c659f568dfe10e37133b0e8dee9278601efadfb019",
+      "sourceHash": "d703354c7d656627f653abff4a8ef5e557d0590b003b486f4a497a78527c69fc"
+    },
+    "userscript.iframeSelectors.placeholder": {
+      "value": "// JSON biçiminde iframe seçici tanımı",
+      "baseTargetHash": "b36b381cd2e35f32d1463e97ccd43f783cceeb9eb20f03627f825f2a71b97ae9",
+      "sourceHash": "4311b8a019938e685fde5133db920288f66a074fe13ba3e3b200180fa153d55a"
+    },
+    "userscript.status.edited.title": {
+      "value": "Bu betik yerel olarak düzenlendi. Depo güncellemesi değişikliklerinizin üzerine yazabilir.",
+      "baseTargetHash": "e3c690f0f77f9b8ace532170ebc1a8fcda12c3f8c35e6500dc2eb70ce58a57fa",
+      "sourceHash": "3c0b1c7677093e7df79fc37c7f0180df9b638925e281b1481ce56b95c85c2a16"
+    },
+    "userscript.status.inactive": {
+      "value": "● Etkin Değil",
+      "baseTargetHash": "f03a334d09966fbaa3f4c8bbb03698c0fa9a0929cbee5e94739e3d7cc2e97c5d",
+      "sourceHash": "3f364d6296f94c74f674c8841e703df83ab4b3757a818c9147a6e708c5f72b0f"
+    },
+    "userscript.status.unregistered": {
+      "value": "● Kayıtlı Değil",
+      "baseTargetHash": "d81b2a923f0c23799d28bb700a5a865c05664a8e37648127b36b9e69df66dcfb",
+      "sourceHash": "8705cd24a3bde82eb02f2f9e9cd660820e29e794b3716b384f74712e6ea7ec89"
+    },
+    "userscript.translations.pruneBody": {
+      "value": "Bu anahtarlar sabit metin içeren hiçbir t() çağrısında kullanılmıyor ve tüm dillerden silinecek: {keys}. t(variable) gibi dinamik olarak oluşturulan anahtarlar tespit edilemez.",
+      "baseTargetHash": "1c6f4dd03b880ac5c8ab5194afb66764edd7715290c7c09e414702ae9949fee3",
+      "sourceHash": "5aea71577b1aca5461e1d3aeb7603cfdc1765758bd018e1f13fcd5b46237311a"
+    },
+    "userscript.translations.unusedHint": {
+      "value": "Kodda bu anahtarla eşleşen, sabit metin içeren t(\"key\") çağrısı bulunamadı. Dinamik olarak oluşturulan anahtarlar tespit edilemez.",
+      "baseTargetHash": "af25d05fb89ebbdedc9292cb0209b0320a07ecb8400b804ff2d9c469a139d499",
+      "sourceHash": "39d1b1a8c04d2e49f3eb1970ad707182128b482a093a113c3c2442fa203edff8"
+    },
+    "userscript.tutorial.btnContribute": {
+      "value": "Yazdığınız veya güncellediğiniz betiği GitHub deposuna katkı (Pull Request) olarak göndermenizi sağlar.",
+      "baseTargetHash": "f7b8fc0b8d99e0a6fd26459a7268d531621f83adfdee0a86f4fdc0eb42407330",
+      "sourceHash": "dea873d5a411d253d62442c38c431beedde0cf5dff5a6f8bf4ea242f6f72e9d9"
+    },
+    "userscript.tutorial.btnDelete": {
+      "value": "Betiği kalıcı olarak siler.",
+      "baseTargetHash": "eafe7fbe01e531a107af364041eccdd779ad29c3bcf39a6dadab2ecc880a2c26",
+      "sourceHash": "9354084b2323512e4ddc5fab520e49c2e3af08f5fe502353c51724885b5c7b0e"
+    },
+    "userscript.tutorial.btnExport": {
+      "value": "Bu betiği başkalarıyla paylaşmak veya yedeklemek için `.js` dosyası olarak indirir.",
+      "baseTargetHash": "940c59a1da0d81572ed5c8a4d38b688e0594ba0ffcfaebf989617189cbc84df5",
+      "sourceHash": "7b961a7392232ee9a61ae1707ed55bda20e5341aeb941ffbc8d8eb28c90a51b0"
+    },
+    "userscript.tutorial.btnExportAll": {
+      "value": "Mevcut tüm betiklerinizi tek bir toplu dosya olarak dışa aktarır.",
+      "baseTargetHash": "9b23a979870f649d5115c06c593c5b8c1f37f936a10c0ed6e6053098a78a3752",
+      "sourceHash": "17f70dfbce44bcf20eddb051272888d9a27f2ea9e503c65b6071db0e10652256"
+    },
+    "userscript.tutorial.btnGithubSettings": {
+      "value": "GitHub bağlantınızı kesebilir veya yenileyebilirsiniz.",
+      "baseTargetHash": "f5ed4fcd8383943cd114048cab59eea4e7329736eb7e54ae6eb32519bd40ad98",
+      "sourceHash": "d3b6d72bc18b9697728504331d36205b3a265774d74ff77610bd468c57059566"
+    },
+    "userscript.tutorial.btnImport": {
+      "value": "Dışarıdan `.js` formatındaki betik dosyalarını içeri aktarır.",
+      "baseTargetHash": "1f92864e8887eb194400f9d019272e76736697282e6245c14ef8fc816bc95e50",
+      "sourceHash": "3f1f4d0da9ec9e4adcf1dbd169dea15bdb5e5d0122a9a053c6a0fe5d78f2e81d"
+    },
+    "userscript.tutorial.btnNew": {
+      "value": "Sıfırdan yeni bir kullanıcı betiği oluşturmak için editörü açar.",
+      "baseTargetHash": "2961596590d2e0411184fec9033f385dc70a4ba752d0b61da8438e7d029f8a7b",
+      "sourceHash": "802a680aa1c5df7d869dddc1f02c29c5d29c02dab9dc3c23e2ec2046465d861d"
+    },
+    "userscript.tutorial.btnToggle": {
+      "value": "Betiği durdurmanıza veya yeniden başlatmanıza yarar.",
+      "baseTargetHash": "5e858219f4ffb191d53223cef1ed6583378452aa359192319cc46fb101088830",
+      "sourceHash": "308eaf5e03e451b97be64ad3fbd2b07b95fe29f8aa39c93b00c68ecfe72f48fd"
+    },
+    "userscript.tutorial.scriptHeader": {
+      "value": "Betiğin adını, simgeye tıklayarak ilgili web sitesine gitmenizi sağlayan bağlantıyı ve etkinlik durumunu (Etkin/Etkin Değil) gösterir.",
+      "baseTargetHash": "3473c49bd533d9674fc87033687eebf19ae436e3125bf9a3d86c9d86137c0043",
+      "sourceHash": "0b0450608ec7dacb0d05ad4e1c6bb2c6340217eff5278ba5352f9f3f6640501b"
+    },
+    "userscript.tutorial.scriptRow": {
+      "value": "Bir betiğe tıklamak onu sağdaki editörde açar.",
+      "baseTargetHash": "ce52d4e2422447eb0f0c316a998db1711d3402ab4d028223a82420057222fc24",
+      "sourceHash": "2ff0c05b25a88e2553681f83fef4ec2a32ea69bdc0011ada01387eef289b8046"
+    },
+    "userscript.unregister": {
+      "value": "Kaydı Kaldır",
+      "baseTargetHash": "8f8c0e039baf34f9b74ead66f1148b2868b241191a947212d0beb75abe1e7682",
+      "sourceHash": "b7ec250a7b05cb8fed499ded64d1603e5a3acf78ba57ae9462a17412de60c858"
+    },
+    "userscript.useSettingEditor.keyGeneratedHint": {
+      "value": "Anahtar İngilizce etiketten otomatik olarak oluşturulur. Düzenleyebilirsiniz.",
+      "baseTargetHash": "32e3f470b043911578788cfcd08224c351d667c9540e5c4361e47bf2ca35c64f",
+      "sourceHash": "4441b14d0b8760fd6478f8dfc6804c50c191813cbe6662089a227fc9a297e9a1"
+    },
+    "userscript.useSettingEditor.label": {
+      "value": "Etiket",
+      "baseTargetHash": "0c902f014559fb769e400cd9ecd87a27bd2db053b0394e7d5d04b979585216af",
+      "sourceHash": "e84f7b5faf86435e123dbcf406d5922c3d05c75a594f17fba0f849e42caa44ce"
+    },
+    "userscript.useSettingEditor.optionLabel": {
+      "value": "Etiket",
+      "baseTargetHash": "d60710e7ee4e7918693def993381d2ee20e06e60af14ab184227586cd14ecece",
+      "sourceHash": "211796d05f7fe42e03290231c54e776620b7b64249846a3402d7df18658b5f13"
+    },
+    "userscript.useSettingEditor.optionsHelp": {
+      "value": "Her seçenek için bir değer ve etiket gerekir. Düzenlenen etiketler otomatik olarak bir çeviri anahtarı alır.",
+      "baseTargetHash": "9db835a95e2268e27d16d37e63465160d066feb17dd159d280364911f388a29e",
+      "sourceHash": "ad3ee2f6e50eb0389c95d73979d558b12e205597b62632ceb51d8bf178605a8d"
+    },
+    "userscript.useSettingEditor.placeholder.englishLabel": {
+      "value": "İngilizce etiket (zorunlu)",
+      "baseTargetHash": "18c0f60aa7545e4d4b57d8148905d614eedcb5a728ec54463a05148184990bdd",
+      "sourceHash": "d18db2d7a1b09b062e25b6fd3351d2528514845d26551420d3e955fb3b101d53"
+    },
+    "userscript.useSettingEditor.success": {
+      "value": "Değişiklik başarıyla yapıldı! Yeni ayarları kaydetmek için lütfen \"Betiği Kaydet\" düğmesine tıklayın.",
+      "baseTargetHash": "2c317629684f8b05a7a76967ac2eba8cb3ecb78a73be760d6d023c8c989e2c00",
+      "sourceHash": "1dfec504112a584ff75772196038b35f99aadbcb31f4f006af75221f3031f298"
+    },
+    "userscript.useSettingEditor.warn.emptyLabel": {
+      "value": "Lütfen geçerli bir İngilizce etiket girin.",
+      "baseTargetHash": "06aff01b564f6f3ba45b177d04f8a7c8027482f01f1ebdfc86711fd646903895",
+      "sourceHash": "120e0370065f05bfc4d2c7a9afc0139ce48e6e4eccf0166ee23013ef2e1044fd"
+    },
+    "userscript.useSettingEditor.warn.emptyLabelorOptions": {
+      "value": "Seçim listesi seçeneklerinin değer veya etiket alanı boş.",
+      "baseTargetHash": "4d961ed3869889c05e5b134e7b4521ce9b838ad7048a6490fc0dfc2a15dbef3b",
+      "sourceHash": "cfb40af5ab282eec8ede4d8034ef772b2a78e747f7fb346d12a398120a248bd3"
+    }
+  }
+}
