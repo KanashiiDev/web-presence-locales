@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
   "validatorVersion": 1,
-  "snapshot": "51ec35638e23568f82af58717ea7a1ce0680e548",
+  "snapshot": "75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30",
   "source": {
     "repo": "KanashiiDev/web-presence",
-    "commit": "9668aaacd49a0648d3aa4c54d484c61401558558",
+    "commit": "cbdfe266e42bc37b3c7bc698cac3031ff25fe458",
     "mirrorOnly": false,
     "blobs": {
-      "extension": "733c458798640dd7862cc14384fbcab2f4b5c551",
+      "extension": "b230e253a2acb764a1883519173d6c40d9dfb536",
       "server": "37662e05d74d633272b94ee6e472a0a27e5b7933",
       "shared": "c6ad8ec024fb71d944c5342d35c0c0f1af865495"
     }
@@ -15,153 +15,153 @@
   "languages": {
     "de": {
       "label": "German",
-      "coverage": 0.9675090252707581,
+      "coverage": 0.921602787456446,
       "published": true,
       "files": {
         "extension": {
-          "sha": "15f04b3ecb0e7f5d1a5316e39c4248cd028ce965",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/de/extension.json"
+          "sha": "0d41b797c7efccc9213784fb18e197f0f91e6d49",
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/de/extension.json"
         },
         "server": {
           "sha": "3cc675b5431df732379f9a998d2e989eefcc7388",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/de/server.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/de/server.json"
         },
         "shared": {
           "sha": "64085b432190971ef1f2b6ee91a66efb57f8405c",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/de/shared.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/de/shared.json"
         }
       }
     },
     "es": {
       "label": "Spanish",
-      "coverage": 0.973826714801444,
+      "coverage": 0.9277003484320557,
       "published": true,
       "files": {
         "extension": {
-          "sha": "bc3011bdf8be2741337e874476ef82b43111240c",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/es/extension.json"
+          "sha": "17d81f548f2e998531b945b8449a0e94ea6b85cd",
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/es/extension.json"
         },
         "server": {
           "sha": "ebc6afe8759381bc59be0ba7ce2cf4ce0bd57a3c",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/es/server.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/es/server.json"
         },
         "shared": {
           "sha": "0c8cde2845f3944883346ddfed03425dec846515",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/es/shared.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/es/shared.json"
         }
       }
     },
     "fr": {
       "label": "French",
-      "coverage": 0.973826714801444,
+      "coverage": 0.9277003484320557,
       "published": true,
       "files": {
         "extension": {
-          "sha": "fdccc39b6151fecf1d818cd2dc01806ac1a2c565",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/fr/extension.json"
+          "sha": "4be2139ef252bb5a9cbc9a1405860ebf8d5c1e1f",
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/fr/extension.json"
         },
         "server": {
           "sha": "faed204b756eb3ff0d502a46f80dc4ffb65d9534",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/fr/server.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/fr/server.json"
         },
         "shared": {
           "sha": "957cfa41f2a62ee10b2da772d9e5f43782267291",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/fr/shared.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/fr/shared.json"
         }
       }
     },
     "it": {
       "label": "Italian",
-      "coverage": 0.973826714801444,
+      "coverage": 0.9277003484320557,
       "published": true,
       "files": {
         "extension": {
-          "sha": "881d018a08df015526cf132fe5bafe26e7693b9a",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/it/extension.json"
+          "sha": "726a45aa9a1b7a8e05414eeaed64378e448025f3",
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/it/extension.json"
         },
         "server": {
           "sha": "bc6dc97f1bfe5fc9a13ad0875fa4b0f1d6b8905f",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/it/server.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/it/server.json"
         },
         "shared": {
           "sha": "7ab5507acd62e645dcea7ed4da32a2753e164f81",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/it/shared.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/it/shared.json"
         }
       }
     },
     "pl": {
       "label": "Polish",
-      "coverage": 0.9675090252707581,
+      "coverage": 0.921602787456446,
       "published": true,
       "files": {
         "extension": {
-          "sha": "a87800e387a9002bd8521706fb10db9c9c2fa2b4",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/pl/extension.json"
+          "sha": "d6c48f187bb05d6d891822b84bda51066712ed88",
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/pl/extension.json"
         },
         "server": {
           "sha": "8a5df7eb030b23555c2539614d8a6700c60f9473",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/pl/server.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/pl/server.json"
         },
         "shared": {
           "sha": "799711cf78f3b16a1b9018281dbc2464684209f5",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/pl/shared.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/pl/shared.json"
         }
       }
     },
     "pt-br": {
       "label": "Brazilian Portuguese",
-      "coverage": 0.9611913357400722,
+      "coverage": 0.9155052264808362,
       "published": true,
       "files": {
         "extension": {
-          "sha": "ccb2363eaf3400138c8224fb0966f45994cd4e04",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/pt-br/extension.json"
+          "sha": "4ac5ddfd42ae8998a3532afbf04bbec3b62b552f",
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/pt-br/extension.json"
         },
         "server": {
           "sha": "0f7edc848f345d0c657764f764996ee196ea8cd6",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/pt-br/server.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/pt-br/server.json"
         },
         "shared": {
           "sha": "1a5e52111aa48829ea5c740c33ef27e8fe311219",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/pt-br/shared.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/pt-br/shared.json"
         }
       }
     },
     "ru": {
       "label": "Russian",
-      "coverage": 0.973826714801444,
+      "coverage": 0.9277003484320557,
       "published": true,
       "files": {
         "extension": {
-          "sha": "7a563b624520e992438bc155149ed98fe06ee28d",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/ru/extension.json"
+          "sha": "4d7ca9394c22ee5cb403fd95b1a0bc01f50974c8",
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/ru/extension.json"
         },
         "server": {
           "sha": "bbb2fc040c966d8019f72edb87fcdc7a02ea9b36",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/ru/server.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/ru/server.json"
         },
         "shared": {
           "sha": "dbdb63b986223c98c79015aac7a9f3f3949cfdb4",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/ru/shared.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/ru/shared.json"
         }
       }
     },
     "tr": {
       "label": "Turkish",
-      "coverage": 0.973826714801444,
+      "coverage": 0.9277003484320557,
       "published": true,
       "files": {
         "extension": {
-          "sha": "3f0c3882cb45d2cc6949a1dd153ee8bb3c3b1739",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/tr/extension.json"
+          "sha": "81c99cb41dafa9f14ba1c9ab2be8583eb80338b5",
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/tr/extension.json"
         },
         "server": {
           "sha": "825505fe1326798f02e839105eba8be2e919ee91",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/tr/server.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/tr/server.json"
         },
         "shared": {
           "sha": "f4f8ca30a8caaa5803275f63839cd6252a13bc5c",
-          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/51ec35638e23568f82af58717ea7a1ce0680e548/locales/tr/shared.json"
+          "url": "https://raw.githubusercontent.com/KanashiiDev/web-presence-locales/75efa806d8f4c12e8b7f6a1ece312ab29dd0ac30/locales/tr/shared.json"
         }
       }
     }
