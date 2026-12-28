@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "fr-extension-20261228-8d847c74",
+  "lang": "fr",
+  "ns": "extension",
+  "baseCommit": "1db38a713c2e0f65fa480677d02ba8b4256a7851",
+  "source": {
+    "commit": "4b5fc0b36d90c03c2b617cbd3625ee78d84d7429"
+  },
+  "changes": {
+    "stats.custom": {
+      "value": "Période personnalisée",
+      "baseTargetHash": "32019941eed591a40322dc223e64345a4d95105d0800eaa5342ca15429d4fab5",
+      "sourceHash": "4fb2f8e70e7b0f2d73b0b7e0ecd4cd963d6bedb90b661d874855095b428e98a2"
+    },
+    "settings.priority.add": {
+      "value": "Ajouter à la liste des priorités",
+      "baseTargetHash": "f6bb7e8b5c2d315f2fb50a7b42b9a14874600390fa27c0f2a90482fae882cbc0",
+      "sourceHash": "30a8b9cfb2ca0e7506fd22e3915e847a4a467ab2627a5203655fd2279b805dbc"
+    },
+    "settings.priority.remove": {
+      "value": "Retirer de la liste des priorités",
+      "baseTargetHash": "889880cf69013dc5565f3b5f42ea0448f7617728496cc240b65bdf3e412698d9",
+      "sourceHash": "00f19dfb5e41a7a5b0503f8184ebaa5bded9c8db7d7ee6e09969bf1bf8a566ac"
+    },
+    "settings.globalActivitySettings": {
+      "value": "Paramètres globaux des activités",
+      "baseTargetHash": "e608d0c32cd01fa836dbf0be0bc08dae537d38736569d1c3cd0dc396600b31c6",
+      "sourceHash": "8468597466d3eea05e2e26a3f0b7bb36159b952c3f984dba394546f7750d0262"
+    },
+    "settings.globalActivitySettings.toggle": {
+      "value": "Modifier les paramètres globaux des activités",
+      "baseTargetHash": "4356409a6c5a51d0d3f91b3a03d823d06881abaf6bf54cbb7889f94a028dd342",
+      "sourceHash": "6a1c5cb54dcc85797f5781b97884b9b719f9987e784d410806aa3732c334ac78"
+    },
+    "settings.globalActivitySettings.description": {
+      "value": "Ces paramètres s’appliquent à toutes les activités, sauf si des paramètres individuels les remplacent.",
+      "baseTargetHash": "560fd5bb2a1b82aa4e104f2e1e6fedb34bcdede2a59e8d4060ec8f498b9c87da",
+      "sourceHash": "51bb6415771475e776f63210393810fcaeb30f519ee08c1088445844923493a8"
+    },
+    "settings.selectorParserManager": {
+      "value": "Ouvrir le gestionnaire d’analyseurs à sélecteurs",
+      "baseTargetHash": "81dee648936b0bb1ecccba2ea22200d9bb305b376fab4832bcc4e48957ce1f41",
+      "sourceHash": "b2cac756a49e01d5b3582c9ede3fc265c71adc54b65db8e47fdc573955980db0"
+    },
+    "parserOptions.usingGlobalSettings": {
+      "value": "Utilisation des paramètres globaux",
+      "baseTargetHash": "e6c9e41f9ac836ca9567a4251a62fcb8eb38329aa8eafc141d7b040bc5fa4f2f",
+      "sourceHash": "a1b68895f411818537897ec116fa1c2a746971cdcdb916ac1997d09c5f2e3b12"
+    },
+    "parserOptions.notUsingGlobalSettings": {
+      "value": "Les paramètres globaux ne sont pas utilisés actuellement",
+      "baseTargetHash": "188b7528a1299c322eb98d799d8d56846b87f5f548b5f2bde011ee906a10f3dc",
+      "sourceHash": "4a0e54c395ebade4878ccc9d23c1de570d23219a559e003d34e4450d89cdace2"
+    },
+    "parserOptions.useGlobalSettings": {
+      "value": "Utiliser les paramètres globaux",
+      "baseTargetHash": "08eaea565e262d75aadc79e92a80e6c807d47fe6ee0c281ea30b12e67620a080",
+      "sourceHash": "ca87a74eb314bc3b299d1fef5b1567b1e70a0c29ffa20505873b49b445153c32"
+    },
+    "onboarding.step.platform": {
+      "value": "Plateforme",
+      "baseTargetHash": "9b175aed007a4c4a193f794e1946616b3ffbad8c56a9ad5328ceee8eec2fcee5",
+      "sourceHash": "32355b7f457b158a6f6e15f5be8d91609d69ac6232ebacd50f41e880c9dfd10c"
+    },
+    "onboarding.platform.title": {
+      "value": "Téléchargez l’application de bureau",
+      "baseTargetHash": "dbe640fbfae91024db31dc192e89101aef7691a97c2e87e77ff7caec1c2ca503",
+      "sourceHash": "f22689735a1ab9986e7d26432205a11aff622210be6edfed65d0e3654d33ea5f"
+    },
+    "onboarding.platform.body": {
+      "value": "Installez Web Presence sur votre ordinateur pour que votre activité puisse être détectée automatiquement et envoyée à Discord.",
+      "baseTargetHash": "4e7758250e986b75978b6ceb11b7b16b3bdb601cc4a77e80be9ecdfabb8a1325",
+      "sourceHash": "ad54818392c067025415c8b5adc1195b36b43b596b7e64f6738b418754d1ceff"
+    },
+    "userparser.header.title": {
+      "value": "Web Presence - Gestionnaire d’analyseurs à sélecteurs",
+      "baseTargetHash": "80a29f0de1cb9a689128932024cbb4f443d19ad5e08c280fd75cde67503c7c81",
+      "sourceHash": "91e82784c7abfea7f4051899228b9a00f766965711823d7f66373917d3ab6128"
+    },
+    "userparser.editor.editParser": {
+      "value": "Modifier l’analyseur",
+      "baseTargetHash": "938e2c306855964eb966d11db69ed9f3b36be23f58f1736bc48e96ffdde4d104",
+      "sourceHash": "1c2a29a147017fab714ad1dbef1ae8d77f17f5b8b6ddbc8783fa67d8c1f35ba6"
+    },
+    "userparser.editor.newParser": {
+      "value": "Nouvel analyseur",
+      "baseTargetHash": "1e35ba9a38d4caf0a3c05b5eefac8b4929690bd5d7190e33851dfadf57d13a19",
+      "sourceHash": "63b81c278f7fe7632ea7bdd2299e138b735708d058d78f197a736bf3b94c9c78"
+    },
+    "userparser.editor.parserName.label": {
+      "value": "Nom de l’analyseur :",
+      "baseTargetHash": "31b4f2801e00459d47b649f281fbc4fe2fab9e7444ddc16cfaac768135cdb5cb",
+      "sourceHash": "338c0a544e9bbcff2edc83966954c49bd5a117e229001b5536f0d499b6f6cd64"
+    },
+    "userparser.editor.domains.help": {
+      "value": "Entrez les domaines sur lesquels cet analyseur doit s’exécuter.",
+      "baseTargetHash": "5149e449c413a2d110cb975102d794b602f4c9014e5a4166ae8104da851b1ea7",
+      "sourceHash": "819e93d5f9db551b7d11df2cbf84ca2fd00abade02eed4a3da72f2101f92312b"
+    },
+    "userparser.import.title": {
+      "value": "Importation d’un analyseur",
+      "baseTargetHash": "caca8a77c921070e9300b9f4812a90771d95800d3f8612da9d1e90bb3980ef88",
+      "sourceHash": "f55a226b8eb4b19d74ebfab85f9f81917ca681289de9c2840abf3476570f889d"
+    },
+    "userparser.import.conflict": {
+      "value": "Analyseurs en conflit",
+      "baseTargetHash": "e5f383cfca7cbfdb56d82e4802e3f6db556c25f39f905568bc1ff46732821615",
+      "sourceHash": "7a621abbebc2779151b489d061da9077b11d202ac19f39dc12978470f05ac70c"
+    },
+    "userscript.tutorial.scriptHeader": {
+      "value": "Affiche le nom du script, un lien vers le site web concerné accessible en cliquant sur l’icône, et son état (Actif/Inactif).",
+      "baseTargetHash": "48654b796c135f2dddd68d0719fc3fe6d541dced60e8067f800634c39e47c26d",
+      "sourceHash": "0b0450608ec7dacb0d05ad4e1c6bb2c6340217eff5278ba5352f9f3f6640501b"
+    },
+    "selector.editor.warn.invalidFields": {
+      "value": "Sélecteurs non valides ou introuvables :",
+      "baseTargetHash": "7b8d52277088640fa4aa8b3763455a9e3976ddf047e55e612c172830636993c6",
+      "sourceHash": "4f7c1c9c2d847a644062ce2ce2f9f2e562911ee01d442d33e2bf5581a6f55dd0"
+    },
+    "library.newScriptNotification": {
+      "value": "Notification d’une nouvelle activité",
+      "baseTargetHash": "df5e18a355196fcd6e54639b7a8a0003ed1c9b3555984cb9fdf61de91224a857",
+      "sourceHash": "56a119fde734dec1a0f9c3b9889f52f850f285cdd1adcc3128a74a57c30ded4d"
+    },
+    "translationEditor.validation.placeholderNotInSource": {
+      "value": "{key} : le variable de substitution {name} n’existe pas dans la source",
+      "baseTargetHash": "99ba73dfe80e6e54676372174ef335bf31244de42ec18c0384197e98818152cc",
+      "sourceHash": "a450d2c967ae48ffa15ee523ec3586024e60471a993151d4c102c6c85d43a223"
+    },
+    "translationEditor.validation.placeholderMissing": {
+      "value": "{key} : variable de substitution {name} manquant",
+      "baseTargetHash": "68dcf8164de2cacdca0484e9df37cd004ba0bf35928fef08ecbd983df057fe41",
+      "sourceHash": "5a8840ce6416375f7c3e0efae5be9b437b215d7815eb419128bddbec16b8a995"
+    },
+    "translationEditor.qa.placeholderMissing": {
+      "value": "{key} : variable de substitution {token} manquant",
+      "baseTargetHash": "9741741e3b2bfb892910583726c53042486953241c1005fe82b24cbb46307308",
+      "sourceHash": "9ff7a3ee8bbde69a0745d6796975f3af6be125d03568248f8742a2242b1671d8"
+    },
+    "translationEditor.qa.name.placeholder": {
+      "value": "Variable de substitution incohérent",
+      "baseTargetHash": "78594faf6eabfbc3b6b5041428969b511edbc1ec214cd445ae97e6aceccc2cf6",
+      "sourceHash": "f4da1680931311ab27f4b7fab1f0c9bd66899f6fd04db48ed1ad3c1e69caa033"
+    }
+  }
+}
