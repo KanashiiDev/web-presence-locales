@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 1,
+  "id": "de-extension-20261228-34cfa0a1",
+  "lang": "de",
+  "ns": "extension",
+  "baseCommit": "3aed58eae4fedc90dae00474a2fd9aa6bb82793b",
+  "source": {
+    "commit": "4b5fc0b36d90c03c2b617cbd3625ee78d84d7429"
+  },
+  "changes": {
+    "history.deleteSelected": {
+      "value": "{count} ausgewählte Einträge löschen",
+      "baseTargetHash": "1042aad5c2fdc2f2916992d58207aadb826ccbf43bab6d3e8122c73caf3a0960",
+      "sourceHash": "7c95a1647984d74eb15f1b0ffcb0463d274dff484c657e61c191421ebaf93317"
+    },
+    "button.back": {
+      "value": "Zurück",
+      "baseTargetHash": "df9987a0ff84c580435be323ae9b4f53b784d549f95b08b110fd1e8ce742023c",
+      "sourceHash": "98aafba68e7e83525daf098678a4a53b3b9d2e05816245110b40c120bb3e0101"
+    },
+    "stats.totalPlays.title": {
+      "value": "Wiedergaben insgesamt",
+      "baseTargetHash": "fec5d7d253ad1470c377135a6105f6a525379bea2f0cc1659b6d4178ee471e1e",
+      "sourceHash": "8d5e85220f561fdcb172e75875875e19bbc10c6b50543e4917a1c757d208f576"
+    },
+    "stats.topArtists.empty": {
+      "value": "Keine Daten.",
+      "baseTargetHash": "ea2214c7f85dce6d4eb331a13cfe0135fbdf4798ba5079f1c03f5239cc1e5160",
+      "sourceHash": "22bda938e71e9734590dbde91442dc696fa682b1ab4ae77b7e747d6ec1963ec9"
+    },
+    "settings.priority.desc": {
+      "value": "Lege fest, welche Website Vorrang hat, wenn mehrere Websites gleichzeitig Medien wiedergeben!",
+      "baseTargetHash": "3eecce6fc9982bcb6070355f8521d4c75eefbf2f858adc4c4fbec8342e22ec27",
+      "sourceHash": "0ee3f342e67a38b5ce814938ef6d00d499419763286660ee62a24191107ed64e"
+    },
+    "settings.priority.add": {
+      "value": "Zur Prioritätsliste hinzufügen",
+      "baseTargetHash": "ef4c4c8548d43d70f85eac50bc8c9532ac419bff8539a82a5af9de941037902d",
+      "sourceHash": "30a8b9cfb2ca0e7506fd22e3915e847a4a467ab2627a5203655fd2279b805dbc"
+    },
+    "settings.priority.remove": {
+      "value": "Aus der Prioritätsliste entfernen",
+      "baseTargetHash": "a5baae3825c819457a0df261bf69b02cc9fca59749f796ced9208c0f8e8b0890",
+      "sourceHash": "00f19dfb5e41a7a5b0503f8184ebaa5bded9c8db7d7ee6e09969bf1bf8a566ac"
+    },
+    "settings.lastfm.status.sessionExpired": {
+      "value": "Sitzung abgelaufen – autorisiere dein Konto erneut, um die Verbindung wiederherzustellen.",
+      "baseTargetHash": "557e106fb7fc1dce420090e97707cc741f1ccdc36a7f903e0db47746283cb23a",
+      "sourceHash": "6d57254c8c89e23a25f87225b71a9c2bb87cad545e1e3c811708efa3e84d32ad"
+    },
+    "settings.lastfm.sourcesTitle": {
+      "value": "Liste zugelassener Quellen",
+      "baseTargetHash": "7123155254bae9b7fd2d80acc2e321e47c52d9e682077d2705b48bfdf7189507",
+      "sourceHash": "2de273adf501c43f922ee6b51a932064c5636cc425b97a364fa18f3035a6e437"
+    },
+    "settings.lastfm.session.expired": {
+      "value": "Sitzung abgelaufen",
+      "baseTargetHash": "e5df07e03cd6355687bc4bb8375388ca4d8fe32397f828c125919fbadcf78566",
+      "sourceHash": "a411fb35d1d2f243f3f16e476a9e8496d5f37f3be005604fd0c0d8762f5ad5bc"
+    },
+    "settings.globalActivitySettings": {
+      "value": "Globale Aktivitätseinstellungen",
+      "baseTargetHash": "e608d0c32cd01fa836dbf0be0bc08dae537d38736569d1c3cd0dc396600b31c6",
+      "sourceHash": "8468597466d3eea05e2e26a3f0b7bb36159b952c3f984dba394546f7750d0262"
+    },
+    "settings.globalActivitySettings.toggle": {
+      "value": "Globale Aktivitätseinstellungen bearbeiten",
+      "baseTargetHash": "4356409a6c5a51d0d3f91b3a03d823d06881abaf6bf54cbb7889f94a028dd342",
+      "sourceHash": "6a1c5cb54dcc85797f5781b97884b9b719f9987e784d410806aa3732c334ac78"
+    },
+    "settings.globalActivitySettings.description": {
+      "value": "Diese Einstellungen gelten für alle Aktivitäten, sofern sie nicht einzeln überschrieben werden.",
+      "baseTargetHash": "560fd5bb2a1b82aa4e104f2e1e6fedb34bcdede2a59e8d4060ec8f498b9c87da",
+      "sourceHash": "51bb6415771475e776f63210393810fcaeb30f519ee08c1088445844923493a8"
+    },
+    "settings.factory": {
+      "value": "Auf Werkseinstellungen zurücksetzen (Standardeinstellungen)",
+      "baseTargetHash": "0cb457393eb68d526e35c60792e1705e3127812e60a8fd2a717f59f8a7e8a074",
+      "sourceHash": "8af4ca746d85a1a45b3cfe17edd9ec6f9febf321670c1d2d59310e6e46147bdd"
+    },
+    "settings.factory_confirm": {
+      "value": "Dadurch wird diese Erweiterung zurückgesetzt. Möchtest du fortfahren?",
+      "baseTargetHash": "1129645cab04dc64ce29194f8e3619b5fdcb4589e6609994f54b4be68ef4ea8d",
+      "sourceHash": "702917bf96d91205a60320c4c60f2877520e84537a9016aa11dc581a51f12f63"
+    },
+    "settings.normalization.tip.disable": {
+      "value": "Sendet Titel und Künstler unverändert.",
+      "baseTargetHash": "5709a01143bca547298745d673e9d7a79f38dd0143619f03ef13046a2bb1d5c2",
+      "sourceHash": "57ca741b77b7892b2b20cb4fd8b83933305e37701e6cb30d229161b254551a29"
+    },
+    "parserOptions.usingGlobalSettings": {
+      "value": "Globale Einstellungen werden verwendet",
+      "baseTargetHash": "e6c9e41f9ac836ca9567a4251a62fcb8eb38329aa8eafc141d7b040bc5fa4f2f",
+      "sourceHash": "a1b68895f411818537897ec116fa1c2a746971cdcdb916ac1997d09c5f2e3b12"
+    },
+    "parserOptions.notUsingGlobalSettings": {
+      "value": "Globale Einstellungen werden derzeit nicht verwendet",
+      "baseTargetHash": "188b7528a1299c322eb98d799d8d56846b87f5f548b5f2bde011ee906a10f3dc",
+      "sourceHash": "4a0e54c395ebade4878ccc9d23c1de570d23219a559e003d34e4450d89cdace2"
+    },
+    "parserOptions.useGlobalSettings": {
+      "value": "Globale Einstellungen verwenden",
+      "baseTargetHash": "08eaea565e262d75aadc79e92a80e6c807d47fe6ee0c281ea30b12e67620a080",
+      "sourceHash": "ca87a74eb314bc3b299d1fef5b1567b1e70a0c29ffa20505873b49b445153c32"
+    },
+    "tutorial.step6": {
+      "value": "Du kannst Titel oder Künstler blockieren oder bearbeiten, indem du auf „Filter öffnen“ klickst.",
+      "baseTargetHash": "870b1bebe7c8b0e742d815f26de6f10a41941a16f3f0d16820576eef79e787d4",
+      "sourceHash": "5072a1922160483191e7d7073e2154249ac54de7d4318a207736fcc811b8f2b6"
+    },
+    "onboarding.progress": {
+      "value": "Schritt {current} von {total}",
+      "baseTargetHash": "26ad3d812d6e89f4cecd784be73941e2920f6ec1d505eb449e79601e00f19ec9",
+      "sourceHash": "f24c5ba10cda8e56105feac441c399a3c28b06303bc6aa6fbb7b3ad869afd9f3"
+    },
+    "onboarding.finishError": {
+      "value": "Die Einrichtung konnte nicht gespeichert werden. Bitte versuche es erneut.",
+      "baseTargetHash": "1476dea3ce287aaf3b4b23100dd2f0c08d0315ba6a0c80c3d6d042f7f9a75ef2",
+      "sourceHash": "2156e5e76d097dd86b5f70d07417bc075e8ffe367285d564e10cddbeca0bdccf"
+    },
+    "onboarding.step.welcome": {
+      "value": "Willkommen",
+      "baseTargetHash": "fc96916b00fd8a4990250080cd0627a9ffe523e7eeb752dfd2e35bda3f27a7b7",
+      "sourceHash": "76c4dd430fac99eef08cb2d3a4e1a1d791203fcfe46b9213f1421a146181dda5"
+    },
+    "onboarding.step.language": {
+      "value": "Sprache",
+      "baseTargetHash": "45d49ad31df96594430113be3f00f7bb996bc78e2fed062b527c7bb96b258cb4",
+      "sourceHash": "21591a83272f32d93f8aafd8f20fca82c3820dcef62d77f5eb8529bab39a0cb2"
+    },
+    "onboarding.step.hostPermission": {
+      "value": "Website-Zugriff",
+      "baseTargetHash": "a99bdd0608481727308d49fceb32ae8af42a7bed1ccb68d211fd21f27ce4def9",
+      "sourceHash": "5ddb42cf9c4023b52488444afe36383dc5020ba33ea9bb50b90318bd96f62486"
+    },
+    "onboarding.step.userScripts": {
+      "value": "Userscripts",
+      "baseTargetHash": "edc7fa1c5507c8fb2781974e1ff14362d4541a6cf44e986b69ef493aa256acab",
+      "sourceHash": "bf043255503a759a7c5c5f5ed76d4f8360ca67fdff8fad1b9ebc98d9e6f2e3b3"
+    },
+    "onboarding.step.runtime": {
+      "value": "Verbindung",
+      "baseTargetHash": "c8173636648942317272ed92b8bfeee30ffd4c2af3a759d2b2fe1389351cb012",
+      "sourceHash": "9c978eaea1d7250555a6e4af4ff73e81a8659846be242f0acb4791654c227a75"
+    },
+    "onboarding.step.platform": {
+      "value": "Plattform",
+      "baseTargetHash": "9b175aed007a4c4a193f794e1946616b3ffbad8c56a9ad5328ceee8eec2fcee5",
+      "sourceHash": "32355b7f457b158a6f6e15f5be8d91609d69ac6232ebacd50f41e880c9dfd10c"
+    },
+    "onboarding.step.activities": {
+      "value": "Aktivitäten",
+      "baseTargetHash": "de2d8ba4c3688c61ad25eef10e633fe17adec54c10a5099da4b8a2455ba75830",
+      "sourceHash": "7c857c5c6dd28097554c72989e8b4b2b97ef8a194dbbcd57d0f6b127bb020670"
+    },
+    "onboarding.step.done": {
+      "value": "Bereit",
+      "baseTargetHash": "579031b2be9b8212ad9e3ead457b6ea1e6ea1a3c2dfba32c31dc21754b7dad7e",
+      "sourceHash": "2d042ccf95cc18c925973a55d7fa9277b07c2ea690b5365e5c41984bf76e7dfc"
+    },
+    "onboarding.welcome.headline": {
+      "value": "Deine Web-Aktivität jetzt auf Discord.",
+      "baseTargetHash": "28f2df233d487d93d9891c01ab62aa973b2057bb9edea83cce2c97014a754d79",
+      "sourceHash": "69f9e5c5a0fa97bd92fec0b7df926a2b3c58dbf1dcb48ecc27f2c3532489ffa1"
+    },
+    "onboarding.welcome.body": {
+      "value": "Zeige auf Discord, was du gerade anschaust oder anhörst – direkt aus deinem Browser.",
+      "baseTargetHash": "933004c254c341a978da449d3c3380304532793c6912849b14062f802b911eb0",
+      "sourceHash": "671426fe10898e2f7b275da76bb95d195e135f1f5aad60afe573cfd2b614eff1"
+    },
+    "onboarding.welcome.getStarted": {
+      "value": "Loslegen",
+      "baseTargetHash": "3c4389d129e44dfc7755e9227eda1bee355f1093cb6bd4c3914196199a44f65f",
+      "sourceHash": "04eca948fdb046f07dbddc9ce56cb2fb364a784df12a8e7c133bcc7e53393811"
+    },
+    "onboarding.language.title": {
+      "value": "Wähle deine Sprache",
+      "baseTargetHash": "db34cf328f236f34853cd6b9702767f0cb0212108ef29ddfde9dd17c1e13557f",
+      "sourceHash": "06eb59077dcba9346d5e569c1cf35bccd3254bb030358a59740e9a2cf5a0bc1e"
+    },
+    "onboarding.language.body": {
+      "value": "Wähle die Sprache, die du in Web Presence verwenden möchtest.",
+      "baseTargetHash": "aebe1c9db13663eaf84808898cd5279de2af042af5542a2dc524357062d2817e",
+      "sourceHash": "7a2eea8c4e2acc15c8f05d29137eb8977d64b97032179433c8bc971af3b5c93b"
+    },
+    "onboarding.language.loading": {
+      "value": "Sprachen werden geladen...",
+      "baseTargetHash": "5f04c36e5deaebc182b73872975326472f2110be1b7bd5af88751b2de98f152e",
+      "sourceHash": "7beb4809688198f5db446c58753e3c4e1c51decbfe9296246c26b8b6e8c1412d"
+    },
+    "onboarding.language.loadFailed": {
+      "value": "Sprachen konnten nicht geladen werden.",
+      "baseTargetHash": "da84e9ecd6449a95b98dba4e9b25e3058078f0ed31812ccc020426887a700291",
+      "sourceHash": "4bd9465101e6b1bf87350bc7e24215ef025584fb1b0190651ead81fd655df78f"
+    },
+    "onboarding.hostPermission.title": {
+      "value": "Zugriff auf Websites erlauben",
+      "baseTargetHash": "555e5681aa0c450304a64dbed3bc5ec3096eadd835f63b66aa997ac09baa5851",
+      "sourceHash": "97e32e2c2404494faab436f3937d985e7375159680673eeea69b1764edef5477"
+    },
+    "onboarding.permission.granted": {
+      "value": "Berechtigung erteilt",
+      "baseTargetHash": "54298e3d84ba8b154ca707a641950441c648df2a0ce135b1540b69d4826a58ec",
+      "sourceHash": "359961985aed35c59e1ce5c055cc3cd2206d0603166ed4f0457ec830a9d05184"
+    },
+    "onboarding.hostPermission.hint": {
+      "value": "Dieser Schritt ist erforderlich, um fortzufahren.",
+      "baseTargetHash": "ba2d0b58ce93726023df11945fccc995e263a96c171c12154ac6185a70feda67",
+      "sourceHash": "8de0de4cd480b023c91716046f7f7ffbf3dc18032ab31116bb3080760c3ea31e"
+    },
+    "onboarding.runtime.title": {
+      "value": "Wie nutzt du Discord?",
+      "baseTargetHash": "0b5c34be272f8587b1e684b52b7b5a029332ab55d0a7a225803d5de984c6e884",
+      "sourceHash": "f751d281223d60cb90ad9e9e9e02410993a5159b2e42756e7178beae8d5d5fc7"
+    },
+    "onboarding.runtime.body": {
+      "value": "Wähle, wo deine Aktivität angezeigt werden soll.",
+      "baseTargetHash": "e2d96fb7c4fbb5d2aaa7321294fc6ec75e16cbec2776786141d503afe08bbf96",
+      "sourceHash": "eee7d9225a76033e9612622e1478886368f8678e6331fb7938e05424e3651236"
+    },
+    "onboarding.runtime.webOnly.title": {
+      "value": "Nur Web",
+      "baseTargetHash": "12e6d14d4b909b0665d26cec68c7210a9de84e64b3a44bdc524e9ca35f59ca26",
+      "sourceHash": "afeffdc96104ad8786b32074b23e41d72b4d41e7b610b0bc3867377185382c28"
+    },
+    "onboarding.runtime.webOnly.badge": {
+      "value": "Keine App",
+      "baseTargetHash": "84feed9541b40274950b8c32997f4dfc892ee06c92faf9ca8ecff6c99a4e7816",
+      "sourceHash": "aaac3124a21d8cb5540ab12a0d7ca376f1e3fbf9dc5f47949a3a362652c42812"
+    },
+    "onboarding.runtime.webOnly.desc": {
+      "value": "Lass Discord Web im Browser geöffnet. Keine Bridge-App erforderlich.",
+      "baseTargetHash": "1f1632613f45a2e8635332b40c1f2e5cd7145f0e5d8d2f425270f54411bd1d8f",
+      "sourceHash": "4297cfb64c01e580f56855ad8eca2ce28feb6496a5e8238a0e9d09eaee044521"
+    },
+    "onboarding.runtime.desktop.title": {
+      "value": "Desktop-Bridge",
+      "baseTargetHash": "576981a7d4710bb5eefe0be62ef3383dab913d9d5f5032c04b24b0fdb7d23378",
+      "sourceHash": "c368a8b97047813d44741ffd5784ee028fe37b44f5ba2126ef478b8f1b95035c"
+    },
+    "onboarding.runtime.desktop.badge": {
+      "value": "Empfohlen",
+      "baseTargetHash": "6481f6f85bdcd7b8363f1fa8cfe4adfded6c0b57f684d89f665f0bd042f85a80",
+      "sourceHash": "469a1e08513003e7c27939fccfd5579948bd61b6430b288f7901774ec46d3b6c"
+    },
+    "onboarding.runtime.desktop.desc": {
+      "value": "Unterstützt Discord Web und die Desktop-App. Erfordert die Bridge-App.",
+      "baseTargetHash": "06f72d8e251517218846a3b3749e31cac746c0d87db90c3162a57bd0914b6780",
+      "sourceHash": "b3465aaa7a1e989ab551a518034c12fffb9d59af458cab24567193661860a818"
+    },
+    "onboarding.platform.title": {
+      "value": "Desktop-App herunterladen",
+      "baseTargetHash": "dbe640fbfae91024db31dc192e89101aef7691a97c2e87e77ff7caec1c2ca503",
+      "sourceHash": "f22689735a1ab9986e7d26432205a11aff622210be6edfed65d0e3654d33ea5f"
+    },
+    "onboarding.platform.body": {
+      "value": "Installiere Web Presence auf deinem Computer, damit Aktivitäten automatisch erkannt und an Discord gesendet werden können.",
+      "baseTargetHash": "4e7758250e986b75978b6ceb11b7b16b3bdb601cc4a77e80be9ecdfabb8a1325",
+      "sourceHash": "ad54818392c067025415c8b5adc1195b36b43b596b7e64f6738b418754d1ceff"
+    },
+    "onboarding.activities.title": {
+      "value": "Wähle deine Aktivitäten",
+      "baseTargetHash": "ed89ef3363a5239a96712f265504acf936099d4b0fd3c2e420b95f5bbf16f673",
+      "sourceHash": "8e21584e89fcb1feb9d2c96685066656f4139a93c94d0b5782807e1674c479c2"
+    },
+    "onboarding.activities.body": {
+      "value": "Wähle die Websites aus, die du am häufigsten nutzt. Web Presence erkennt die laufende Wiedergabe und zeigt sie auf Discord an.",
+      "baseTargetHash": "faac6ff8c08d7dc42b576ed12f581d44300247223408fc6ef31ba74ea3af4604",
+      "sourceHash": "77a116ee6504202935ee59d567ebffe266691fa3a6eedb3c3cdd97475723c61a"
+    },
+    "onboarding.activities.popular": {
+      "value": "Beliebt",
+      "baseTargetHash": "d36ab437392b3e0dd9f1adeba6d36367213a28a631cb9dd651d668f83f94ae00",
+      "sourceHash": "b680fba220165b379ed00ec3e76846827d321cbbd651dc36a94e744e4d827723"
+    },
+    "onboarding.activities.loading": {
+      "value": "Aktivitäten werden geladen...",
+      "baseTargetHash": "d4c32a4f42237450e2625a85228b54eb4fc0413913c625a6ac8d5c16402a1b47",
+      "sourceHash": "ba9e137693609cd19d4eeec1285c56f4143fd33a34aaf568e6c18bb68ec674aa"
+    },
+    "onboarding.activities.empty": {
+      "value": "Derzeit sind keine Aktivitäten verfügbar.",
+      "baseTargetHash": "bfdf906239240fbe639536c007803ecdec8ad66bccac1ff8d5cb8b61c2dc0b9c",
+      "sourceHash": "9026db3b4d46a1ceb4ec74fc05b7b0e6a78e42c221f075a9f2a5408a2633d1fb"
+    },
+    "onboarding.activities.retry": {
+      "value": "Erneut versuchen",
+      "baseTargetHash": "df37b47a03ddb6e4a261b8cb0f40bb88015f01f4a7213c7329da3a0fa09ee4b4",
+      "sourceHash": "88f26dee0fe512ab0b15c3b274eb2434ebfed21a0e2ef08270a5731cbcd52de3"
+    },
+    "onboarding.activities.loadFailed": {
+      "value": "Aktivitäten konnten nicht geladen werden.",
+      "baseTargetHash": "e2c24e45268e07560e3a7eeaaa862428fba1d72a5719166eb86b1b7193c533e2",
+      "sourceHash": "caa3de0ae3b0e9d1bf3ff421f2cc1969c493a7f41e4acc27470aa79bc9c8399d"
+    },
+    "onboarding.activities.installed": {
+      "value": "Installiert",
+      "baseTargetHash": "ae2c110154855609528d7daee78fd983671ea163c621b4e871be09cf65ec4d68",
+      "sourceHash": "2f38901d4b31ac9d030d85f64cc99b2b45274fd6802ab9472875bc93be5a29a5"
+    },
+    "onboarding.activities.install": {
+      "value": "{count} ausgewählte installieren",
+      "baseTargetHash": "2df73a7c4294c7916ac22c63296dc7d72b75dd61a50ced5f435ad7f714d0af14",
+      "sourceHash": "76d516c1f1e18897b8b3d719281006e9108fbd7540baeb4d7e0db3b7571ef731"
+    },
+    "onboarding.activities.installing": {
+      "value": "{current} von {total} werden installiert...",
+      "baseTargetHash": "65cf04b27e9c465d8f5e162795a552ab652b0035326425a03388a73e38cdbccb",
+      "sourceHash": "eddbaa7adb9fe0236ccedfd3f37aa2a12e58dfbdc200aea141cb35d221cdbc82"
+    },
+    "onboarding.activities.selected": {
+      "value": "{count} ausgewählt",
+      "baseTargetHash": "9d7cf0cc48c32d37000c55e07595a0cb0b2d1263cc714f537241ad3cf09b82f4",
+      "sourceHash": "3c4327c70e1e064551183cd3d3d1ceb82d54023c20d71dfe3ab3b64794896a24"
+    },
+    "onboarding.activities.installedSummary": {
+      "value": "{count} installiert",
+      "baseTargetHash": "7dc4386a181e1bd1108972b27ac30195a0fc32a5a5bcf9f543710021dc7a8642",
+      "sourceHash": "501034138bd4a564ae9d3f96172621b1fd5430da95c70ef00bcad969c60f7dbb"
+    },
+    "onboarding.activities.failedSummary": {
+      "value": "{count} konnten nicht installiert werden. Versuche es erneut oder fahre ohne sie fort.",
+      "baseTargetHash": "777d3358b433bb1b376df016790e313506c928b9bf2d10b73fa9c4ccbaa80cc9",
+      "sourceHash": "9e81779fe23a6f6a769bd7918b14a81182c7b8d07caf873af6d6d34211fa99e7"
+    },
+    "onboarding.activities.noneSelected": {
+      "value": "Wähle mindestens eine Aktivität aus oder überspringe diesen Schritt vorerst.",
+      "baseTargetHash": "da2f9b85f05b47f36cc90d678b38e1257fa5c34381406600d306ce5812b926ab",
+      "sourceHash": "9fd9307b119016a91538ab00f5cf6f89acbc7a76d268119ad6befdd21528aaed"
+    },
+    "onboarding.activities.retryFailed": {
+      "value": "{count} fehlgeschlagene erneut installieren",
+      "baseTargetHash": "20e8ac023d3070ef040279fb66748332dc1042c35f87c38fa5e2c538958d959e",
+      "sourceHash": "7974b1815d2ad489b9357b10d7add43c00f6b36fab7cbd6cd0f975593a2d0bc1"
+    },
+    "onboarding.done.title": {
+      "value": "Alles bereit",
+      "baseTargetHash": "5fbab26e121376c540fceda9fa51a8e516bdf6bddd2109e93e6408055d1e1782",
+      "sourceHash": "ecffb9f554f9fbca5f3c6e1bc5aa260140ae9eab4bb9d9e3f3795d9d678f2e25"
+    },
+    "onboarding.done.body": {
+      "value": "Web Presence ist bereit. Sobald du im Web surfst, wird deine Aktivität auf Discord angezeigt.",
+      "baseTargetHash": "65804ab87af48578c0b9259318cf1dcad740d8e9b1fe251fd3c248ca8608b767",
+      "sourceHash": "38215b3a85fdddf491f1ed80b984ae144daa9fd8ea4906ce8ad8f4403e0f8f35"
+    },
+    "onboarding.done.connection": {
+      "value": "Verbindung",
+      "baseTargetHash": "014620a0fceb932eac680e876c3cfc2ad99aaacbe1b70dd62c5228a4420d446c",
+      "sourceHash": "1f6d38df241884cb31c2d33fd6b702ffd34e9e709346bfc704417707c6ecfde8"
+    },
+    "onboarding.done.activities": {
+      "value": "Aktivitäten",
+      "baseTargetHash": "5ecc251599338d15474159d7ecb8f1f2a056be9a335729b61ccf860190c97090",
+      "sourceHash": "faaa6909c3396d3953b60acc56c91140a6fb41c098bd802a39d9a48e8ad29a56"
+    },
+    "onboarding.done.none": {
+      "value": "Noch keine",
+      "baseTargetHash": "60963c4ccffab1134fe3ac3896b023fff24f4a476927bcbf95913cf482c8604b",
+      "sourceHash": "c0df23fb7c06e5fb60df1d6b079d63d5f95b18b90df66bbb0d5ce0672a6ea400"
+    },
+    "onboarding.done.disabled": {
+      "value": "Nicht aktiviert",
+      "baseTargetHash": "77f0a901e535662743a6b0c80aaf383a9ad7e2e1944331d110421a3c5d0fcc3d",
+      "sourceHash": "270a376047c9970c6d2dea7b2e6195caec428d0755d07611441091203af9ad19"
+    },
+    "onboarding.done.count": {
+      "value": "{count} installiert",
+      "baseTargetHash": "873763461add4a37ec0c9734e1ebd5ec69e89bdc49f957c0e96dda6fde70a601",
+      "sourceHash": "598fcf147e5d625a9be423dc191bdf58238bf857cb483540849d93228c0e80db"
+    },
+    "onboarding.done.partial": {
+      "value": "Einige Aktivitäten konnten nicht installiert werden. Du kannst sie später über die Aktivitätsbibliothek hinzufügen.",
+      "baseTargetHash": "f81c54587911e20dbd80d935160cf5db026bc0a0201651f65354f6ce86e6e713",
+      "sourceHash": "6ae08ed6f5d9fbb2a2ac35a0a206fe0d4ff2cbc3ab51f13914371a71196541f3"
+    },
+    "onboarding.done.manage": {
+      "value": "Aktivitätsbibliothek öffnen",
+      "baseTargetHash": "806f27fe8c46e89f35055a234a09eab0f0fc686073a8d49f5ccea3517b55eaf4",
+      "sourceHash": "599c30ffd6287b3e96e93b085e2db7a8105115b7bf8e2b66373c65bdfc9db93b"
+    },
+    "onboarding.done.start": {
+      "value": "Web Presence verwenden",
+      "baseTargetHash": "dadf12d513d724b4002d08798d9092861398833c57f2f8e3fd90bc7209490220",
+      "sourceHash": "8bd194e654836281f36bbb1443b727bc775d56c21cc82468a3d6d023f6e67aae"
+    },
+    "popupMessage.deleting": {
+      "value": "Wird gelöscht. Bitte warte...",
+      "baseTargetHash": "a609e3f33e610ee49b79f01ddbf8e55efe69e7c201a8fdb5771f915a99f56f0b",
+      "sourceHash": "518e60d012a29573f55d9b665045b6c132e20a28b9f81eed49d12be7629afc85"
+    },
+    "popupMessage.activity.unblock.ActionSuccess": {
+      "value": "Die Blockierung der Aktivität wurde erfolgreich aufgehoben!",
+      "baseTargetHash": "020278d87d2a33a23d8acff496d44148ff9bbe8054a77decdee8447fc624ff43",
+      "sourceHash": "f5f1ad4cc3da10d2b2927c68c71dbf0f9902f24c2ca83a7bc9cc3c1860c8079a"
+    },
+    "filter.blockCurrent.empty": {
+      "value": "Keine kürzlich erfasste Aktivität gefunden",
+      "baseTargetHash": "e940f869e16c8b2da0fd4cdfc8fbcc72b8c5ace3d3191d6e0091ee217d015e6b",
+      "sourceHash": "2a00b89498504c3bdfb14dc4bfbd03e2f86d48be62ef678ce2301c9534dc48f9"
+    },
+    "userscript.editor.activityInfoEncryption.label": {
+      "value": "Aktivitätsinformationen verschlüsseln (GitHub-Beitrag)",
+      "baseTargetHash": "194d305a038381b2a28465ff006bdcbdc17145f63e511c2b51d41fd31ed198a1",
+      "sourceHash": "d499117ab43e34aa3b13b3d4dd5ca1fc528804d8b2fe21fce744726c21fc41ac"
+    },
+    "userscript.editor.activityInfoEncryption.help": {
+      "value": "Wenn du diese Aktivität für eine externe Inhaltsplattform erstellst, aktiviere diese Option, um das Risiko einer Entfernung von GitHub aus Gründen außerhalb unserer Kontrolle zu verringern.",
+      "baseTargetHash": "d167965545905aec69e3a08c87ebe7316bcc37b27f52b7c6904535ee4b1c3a23",
+      "sourceHash": "928d5162ad2e6e3838639ce160217e08069cd6847530240a76d7a7f51b3477e6"
+    },
+    "userscript.editor.activityInfoEncryption.residual": {
+      "value": "Verschlüsselte Aktivitätsinformationen: Der Name ist noch in folgenden Zeilen enthalten: {lines}.",
+      "baseTargetHash": "afb00f4cfd54cfbffecc1c900dbc91ec40a1c2a7cc14778d85585d4bc8aa0cd0",
+      "sourceHash": "c028d20c2f6e1892656d6469ca931ea49483725bd18ad1d17b53c5a26f3aba55"
+    },
+    "userscript.editor.warn.emptyAuthors": {
+      "value": "Bitte gib gültige Autorennamen ein.",
+      "baseTargetHash": "db0ffb4fcc1f6416db6ad6f08e0c180a04a08e709220e56bd87b7ff7cf297783",
+      "sourceHash": "513ab1583133b73da4d64bd421ff34e3e59bd265e80e18ecf6a9cc7f6b7a5642"
+    },
+    "userscript.editor.warn.missingVariables": {
+      "value": "Fehlende Pflichtvariablen:",
+      "baseTargetHash": "8bb094edc47cbab70394ac9ee70746aacbfb800a2cb0b11afa14cd379e90218a",
+      "sourceHash": "c506d61b9396dd37fc77cb1cbf2e13a3ec846a42fdb694934cf4870d9aa42bc6"
+    },
+    "userscript.codeEditor.initCodeBlocks.label": {
+      "value": "Initialisierungscodeblock:",
+      "baseTargetHash": "b287693709addbfdd95fb596ccd47ca481bf4ebe2ce2ea2fce92d34e4f27bfea",
+      "sourceHash": "312347229a94084f1dabdcf08214900fa610895ba6909f9e0929655143891877"
+    },
+    "userscript.codeEditor.castSupport.note": {
+      "value": "Ein beliebiger als wahr ausgewerteter Wert, der eine laufende Wiedergabe anzeigt; wird für die Cast-Unterstützung verwendet (optional)",
+      "baseTargetHash": "28bb5c24a2d4352a9fd7e3ac298ec50bd00dea0a63997332f07022898f82af30",
+      "sourceHash": "fb107c3daa8ca04e95a0eb934fa882f8cf3494d4aacfc393f5a3daa8f58d8e3e"
+    },
+    "userscript.codeEditor.openedTabs.label": {
+      "value": "Geöffnete Tabs:",
+      "baseTargetHash": "5ab13211d924b5a36cae63a1e1503063bd7ccc20827279f30c7775f6d6d15d6f",
+      "sourceHash": "94c7362d08c621c31e83f82382af4cb3c5f9c4e5412beacafd9981893a6e4a9d"
+    },
+    "userscript.codeEditor.openedTabs.alsoRegisterNote": {
+      "value": "Führt dieses Skript in einem Tab aus, der durch einen Klick auf einen dieser CSS-Selektoren geöffnet wird (ein Selektor oder eine Liste). Auch später hinzugefügte Elemente funktionieren. Gibt eine Funktion zurück, die die Selektoren wieder entfernt.",
+      "baseTargetHash": "fc596d760c8f89b368c559e58798129adff6305f353e3af94a5a8c5bec056b9a",
+      "sourceHash": "1882ad2aca42e65e596994ea7c7d715b03b291839ea31304402c98eaf8207fe7"
+    },
+    "userscript.codeEditor.openedTabs.redirectNote": {
+      "value": "Nur in einem Tab wahr, der durch einen registrierten Klick geöffnet wurde. Solange dieser Tab geöffnet ist, sendet der ursprüngliche Tab keine Aktivitäten mehr.",
+      "baseTargetHash": "6b36427b8d918b82e084b2a57eba96aaff193e87cdf8f8b0df6bb58fff5b1e2f",
+      "sourceHash": "7785191e747ac3a61768411c11b1930462763ccbfb467b418d476e18bbf937e1"
+    },
+    "userscript.codeEditor.openedTabs.openerDataNote": {
+      "value": "Liest die Aktivität des Tabs, der diesen Tab geöffnet hat. Gibt in anderen Tabs oder bei fehlender Aktivität des ursprünglichen Tabs null zurück.",
+      "baseTargetHash": "d01336351b7010ab12a51d901f21687e0c29677d2fe43b80ed772a5c367bdecf",
+      "sourceHash": "eafa5d054a91fb91306802a4a86c6b229e4819b59367420c058a5ed12c101bca"
+    },
+    "userscript.codeEditor.openedTabs.oneTimeOnlyNote": {
+      "value": "Boolesche Option für getOpenerData. Wenn sie wahr ist, wird das erste Ergebnis ungleich null für die aktuelle Seite gespeichert und bei späteren Aufrufen zurückgegeben, ohne den ursprünglichen Tab erneut abzufragen.",
+      "baseTargetHash": "872ea68cea6f165c33cb52222036bd5d2c0b5f1c3c72033b76cd312d9beaf632",
+      "sourceHash": "ff6dc4f02c03bcdc433c2faefad4a19a89e148532ba9f86e052cf6f548609ca7"
+    },
+    "userscript.status.edited.title": {
+      "value": "Dieses Skript wurde lokal bearbeitet. Ein Repository-Update kann deine Änderungen überschreiben.",
+      "baseTargetHash": "79ccc141e922a529412b908eafc0046bed5ff6fd6ac07730f8562bc2a2a1b847",
+      "sourceHash": "3c0b1c7677093e7df79fc37c7f0180df9b638925e281b1481ce56b95c85c2a16"
+    },
+    "userscript.contribute.button": {
+      "value": "Zum Repository beitragen",
+      "baseTargetHash": "abaaa4eef0c8e31bf8d1e4f423fdc734c85d2fd41e746956a86b1049dc85acf7",
+      "sourceHash": "0568be3b1ec6fb44093d258483c10844039fd95424249ba73a8da321dc0a2ca1"
+    },
+    "userscript.contribute.modal.title": {
+      "value": "Zum Repository beitragen",
+      "baseTargetHash": "f3027996ab72a82c2812aa8a9d3b254ee35a32897d39baf70c180bed84005d71",
+      "sourceHash": "3e56fc3fe27b6ad9f6de3f413505d8a5dfcab1ca54c5fda3168aed724a0c3403"
+    },
+    "userscript.contribute.status.authFailed": {
+      "value": "Authentifizierung fehlgeschlagen. Bitte stelle die Verbindung erneut her.",
+      "baseTargetHash": "aaad8b8f2c0f7e7ca7adef53310dce5136b4c5b3f9208c0eb31b256e9eaf9528",
+      "sourceHash": "d3bfd25e107f516acd712704e00b9f33050d9607831567fb0aeb3a4f1e412a31"
+    },
+    "userscript.contribute.error.rateLimited": {
+      "value": "Das Anfragelimit der GitHub-API wurde erreicht. Bitte warte einige Minuten und versuche es erneut.",
+      "baseTargetHash": "c9ae8c9120ec8eb55f920bf2c2ea076c35b3241eab8468a13bd738d7af6ed015",
+      "sourceHash": "c8f91c01ea881af90cf9075faf52354b68eb31b75e0f320abde628167d789a84"
+    },
+    "userscript.contribute.oauth.expires": {
+      "value": "Läuft in {count} ab",
+      "baseTargetHash": "20c91c8b805cc0ed3755e9c906479d16afc23caf1ab3f0b244bb5f35f3f73734",
+      "sourceHash": "e43c9eb9a08c7270537c8b396c62e095417528715836a82d55baea0c0c96a289"
+    },
+    "userscript.contribute.status.versionSame": {
+      "value": "Der offene PR enthält bereits die Version ({branchVersion}) – aktualisiere die Versionsnummer deines Skripts, um fortzufahren.",
+      "baseTargetHash": "f56b6f351ed7f906912e4dd59e87bd9b2097739786cf4fbbef52c527ac5c09ad",
+      "sourceHash": "76e964cb022423d977ee1bcff7a384d0c498baa0354f136edda4384b63f448f8"
+    },
+    "userscript.contribute.status.versionOutdated": {
+      "value": "Ein offener PR enthält bereits die Version ({branchVersion}). Erhöhe die Versionsnummer deines Skripts, bevor du es einreichst.",
+      "baseTargetHash": "324aed8c988d290fba80a8b452e0c4e66f907d964f70ed613eefbb950b9d1a62",
+      "sourceHash": "e99b2b6a5ddd06044d962db1a058f8a9e9fe4186dfd48482c5ccf8a1acf7d3bf"
+    },
+    "userscript.contribute.confirm.inRepo": {
+      "value": "Im Repository",
+      "baseTargetHash": "be1cb2ba08272e1f17be465765d27e17da8f8fc54301cf99db0cace6223bc2f0",
+      "sourceHash": "a7946dbb6e21bd6a48e2043b8a51e48a9e65a15670476f76c8b6bee5eb54927d"
+    },
+    "userscript.tabs.repoScripts": {
+      "value": "Aus Repository installiert",
+      "baseTargetHash": "55d4385d7e468ada17651853d0e4228eab405df22cf56251c3df01efde1580df",
+      "sourceHash": "7931cc5798290360cc54c1982a08d93b17a49279d65b5d731b59f28208881c1f"
+    },
+    "userscript.translations.unusedHint": {
+      "value": "Im Code wurde kein direkter Aufruf t(\"key\") mit diesem Schlüssel gefunden. Dynamisch erzeugte Schlüssel können nicht erkannt werden.",
+      "baseTargetHash": "9e888659567156fd1a283f8e76793879e9dd9c37a11bd9ec1708280b6b736f32",
+      "sourceHash": "39d1b1a8c04d2e49f3eb1970ad707182128b482a093a113c3c2442fa203edff8"
+    },
+    "userscript.translations.pruneBody": {
+      "value": "Diese Schlüssel werden von keinem direkten t()-Aufruf verwendet und aus allen Sprachen gelöscht: {keys}. Dynamisch erzeugte Schlüssel, etwa t(variable), können nicht erkannt werden.",
+      "baseTargetHash": "ec8e78245896bfa81b9ef41117339ebfa5e1dc9ae8e95fd9fc1cbc1f330590b9",
+      "sourceHash": "5aea71577b1aca5461e1d3aeb7603cfdc1765758bd018e1f13fcd5b46237311a"
+    },
+    "userscript.list.empty.my": {
+      "value": "Noch keine benutzerdefinierten Skripte. Erstelle eines oder importiere eines aus einer Datei.",
+      "baseTargetHash": "2ee4da7e611468001f2d4a37c26e80c6bc732134059671f88105afbc9e08e160",
+      "sourceHash": "e1d3f7c80e53143ec5accd90da2d682fce5a3d6fd77a5a0bc5519cd5bc1eba4e"
+    },
+    "userscript.list.empty.edited": {
+      "value": "Noch keine bearbeiteten Repository-Skripte. Bearbeite ein installiertes Skript, damit es hier erscheint.",
+      "baseTargetHash": "c3eb4bd46c56ecf39436eb480baea5e44ee5602826766eb69b875340e435fb43",
+      "sourceHash": "9ee057c8b9682b187d8c57330770f4dfe429097d3e58d35fd69ebd1c5d42d01b"
+    },
+    "selector.editor.activityMode.watch.autoDetect.desc": {
+      "value": "Erkennt den Videostatus automatisch. Bei aktivierter Option sind verstrichene Zeit, Dauer und Wiedergabestatus nicht erforderlich.",
+      "baseTargetHash": "da3b1670e0bf5f986d180279870a724f9e8fa152f0bba30c4fe76aff4d619112",
+      "sourceHash": "35fb479e81cb02c26172381b1894f958b8bfc42d982a5d50281820a040db9a8b"
+    },
+    "selector.tip.intro": {
+      "value": "Diese Felder kannst du für die Website ausfüllen. Mit Selektor-Flags kannst du bei jedem Selektor genauer festlegen, welche Daten er ausliest.",
+      "baseTargetHash": "a01ce1a1cfbbe9a8721299e789ad1ce469dbfadcb2f01b2c3c24f3fa9af3fcad",
+      "sourceHash": "21aec4cd925c07a3a3010a28aa56b2f4e30c111ce5ebfff13e1df18eb8f2f789"
+    },
+    "selector.tip.fieldsTitle": {
+      "value": "Felder",
+      "baseTargetHash": "99d00c8aa1131ba34adbd601a45f25d714440330bdd9540bc94fb780543e0a6f",
+      "sourceHash": "89a1fb1c04f7ef31d545e31e1bfb453c0d98ea142400082f5a97bacd5af9d35a"
+    },
+    "selector.tip.flagsTitle": {
+      "value": "Selektor-Flags",
+      "baseTargetHash": "6239b26fc31d63f2e505731fb1c602ef3ab7568ee4a1f93d7b7f363557d8bb59",
+      "sourceHash": "6ac9a351d34ccd37d4bca1e2a130743ca7a467e6ba3858836ccfc7ad9dac0b97"
+    },
+    "selector.tip.badge.required": {
+      "value": "Erforderlich",
+      "baseTargetHash": "60d5b903f354a86a1c3b59a9beb813af13040e54b6f2f726f613b7350190a425",
+      "sourceHash": "1913da0228779a1bec68c57d2735951a42fc189884b4052e9697f9a3781f19fe"
+    },
+    "selector.tip.type.select": {
+      "value": "Menü",
+      "baseTargetHash": "b8a2872ca407ca68993a9668e3f1e7e9fdfc1c179d8d5f39db2fa185e9c23e11",
+      "sourceHash": "ccf48888ef8388d796e45bf1556d7865eef18b78ef357ee4d0c87702afcf9fe5"
+    },
+    "selector.tip.flag.ignore": {
+      "value": "Entfernt Elemente, die diesem Selektor entsprechen, aus dem Text.",
+      "baseTargetHash": "2b0253641facc5579adba79703a6b81e2ca66b7e70b1e93c2dfcbc60e2922f29",
+      "sourceHash": "09b006930b3b4667d6a0a9a000507e1f8346c36ef6bf86f4efb73b92e737c820"
+    },
+    "selector.tip.flag.only": {
+      "value": "Liest das erste Kindelement aus, das diesem Selektor entspricht.",
+      "baseTargetHash": "062aefcdd7f180454605073e03705e1671145b5f4583a362582353a588aaacea",
+      "sourceHash": "d84c9f7c64fd99f1f13a1f9e26fe592cb878ff7905fa23e4bac90cd84001a771"
+    },
+    "selector.tip.flag.strip": {
+      "value": "Entfernt den übereinstimmenden Text oder den Treffer des regulären Ausdrucks aus dem Ergebnis.",
+      "baseTargetHash": "eb0541c72e9c7ec7a5a0474cd6041602ddab712b0adfe70ff0ba0b71761e9f0d",
+      "sourceHash": "95acd58ab12e275c9b32d5cec8cceb6450c1132f0049dd3a50b3728052d8e1ab"
+    },
+    "selector.tip.flag.parent": {
+      "value": "Geht N Ebenen zu übergeordneten Elementen nach oben. Ohne Zahlenangabe wird eine Ebene verwendet.",
+      "baseTargetHash": "7e035e6e38603784488934370e2bca851f68257d76c3d108f581d19e047f3f7e",
+      "sourceHash": "46e89549a4196c1509b75b3b3ff1a3492e89708a0824736d15d7a13b4714a9d7"
+    },
+    "selector.tip.flag.closest": {
+      "value": "Geht zum nächstgelegenen passenden übergeordneten Element.",
+      "baseTargetHash": "058896a4dafdf2d0381bc50d022281071353543e4910843c6995ab74d47ca120",
+      "sourceHash": "3a37b195917c9350c9578f27249cb993663e1baafa73cf429ce494cb39fe56b5"
+    },
+    "selector.tip.flag.attr": {
+      "value": "Liest dieses Attribut statt des Elementtexts aus.",
+      "baseTargetHash": "709e8a4468e07c99292b3668c583badd93ea3e3306c8a2dff90db61d7b740eeb",
+      "sourceHash": "57a1bd56f630ab8bb13f862476098ab8d66b8774ec5158306bff402ece47621e"
+    },
+    "library.checkUpdatesTooltip": {
+      "value": "Alle Repositorys auf Updates prüfen",
+      "baseTargetHash": "f7c60f4d0199fb6054f4b7d6c7c54717a463e81a21a79d2ec0c7f251cb30a726",
+      "sourceHash": "cf683ffff8491489acf142df2496cfade22e59f9ea02303822177a5a4addbb93"
+    },
+    "library.addCustomRepo": {
+      "value": "Eigenes Repository hinzufügen",
+      "baseTargetHash": "2277bc8fb60591ef373c19b17d56e4fcea54763045a1479380f341483e8a17ad",
+      "sourceHash": "5edbca4443e4772ac6d51c7c267d703dd52fb38c1be8f926337123557b239a50"
+    },
+    "library.empty.title": {
+      "value": "Noch keine Repositorys hinzugefügt.",
+      "baseTargetHash": "95a2fde6cbabe4affa3b0c22e4946768c9da4760ab211426641b241d14753b65",
+      "sourceHash": "e02cc74912b678f6284b0fdaa07b3cbf6d0bda8af2a534bb6d937606d1747923"
+    },
+    "library.empty.hint": {
+      "value": "Füge unten ein GitHub-Repository hinzu.",
+      "baseTargetHash": "5f58a144da3c259b2cd2c4abd464f3628da936c9b1a408e079dde9eb05e0d025",
+      "sourceHash": "f7337c74aea52da956e992f2d7a1fbf7266da3131b4b9f06e2b72460b0d1d0d7"
+    },
+    "library.addRepo.label": {
+      "value": "GitHub-Repository-URL",
+      "baseTargetHash": "4a728a9fd32948b84b700731f7462379a4e8f058929b64b30b0186cf6ae6b6a2",
+      "sourceHash": "5c310fe55686256e83b79a76a26eb4aa9679325db61e3ea076d351ee6f61f819"
+    },
+    "library.addRepo.hint": {
+      "value": "Das Repository-Stammverzeichnis muss die Dateien index.json.gz und hash.json enthalten, die automatisch von generate-index.js erzeugt werden. Sieh dir das Beispiel-Repository und die Einrichtungsanleitung an, um loszulegen.",
+      "baseTargetHash": "5aaebb013f0009eb153edf5fb3d6e2ccf2403919fbb1fd28cdf82c8690da0c71",
+      "sourceHash": "e6e584519fb87d24f272bd8ebebdb09faa22ea314b8977401b05a33dcac8fe83"
+    },
+    "library.repo.removeTitle": {
+      "value": "Dieses Repository entfernen",
+      "baseTargetHash": "84431642dcc43c9d3a063882bc92485368da94193f4e0ce4ac02e7764ffbcfdb",
+      "sourceHash": "d63c8ba746f8b4a517b39e3956081ddb75c5f425eda25c33b764ea037c3d6df0"
+    },
+    "library.badge.update": {
+      "value": "⬆ Aktualisieren",
+      "baseTargetHash": "5af79a9e7d297640f8ea308d066ff6b2b6db93c6b09e9fbf40b54f71db6d7952",
+      "sourceHash": "1b70b2e428ab8031ec52e2bc8e5a37ec24b20a38b55cebf10cd1dd7f0922cc7e"
+    },
+    "library.filter.backToAll": {
+      "value": "Zurück zur Gesamtübersicht",
+      "baseTargetHash": "252cf0e48e2a6e2f28e460c71911ef1258ffbc1cbf7a8e1eeae39feab35f1f74",
+      "sourceHash": "3a5b93f5e4480ab09e0ee65565f5a9f46207b8e7a91bca5057a9fe98894bda46"
+    },
+    "library.confirm.removeRepo": {
+      "value": "Dieses Repository entfernen?\n(Alle daraus installierten Websites werden ebenfalls GELÖSCHT!)",
+      "baseTargetHash": "5a423f89cdea8c039ca41a18a102942ffdc0cef574e5a40b36d5df180f8cc5a4",
+      "sourceHash": "9f34947e51dc8f1ee6727e83d733c09ade10ec87f3ae3ae0e709b8a30f4de276"
+    },
+    "library.error.cannotDeleteMain": {
+      "value": "Fehler: Das Standard-Repository kann nicht gelöscht werden.",
+      "baseTargetHash": "36fe3add168ca2e6d9c629f34a8a347e9223949b4c5b37a8498966c0ad101fad",
+      "sourceHash": "976955b32b378c9f964b2c62be83d64f9ea6ba9012279346cea7b2ca4cea2316"
+    },
+    "library.status.addingRepo": {
+      "value": "Repository wird hinzugefügt...",
+      "baseTargetHash": "96c84853351d75bbc366d528078b8119e63a752a357ef8b85d8572bfd064918d",
+      "sourceHash": "ee4e725270bc1373c66d397b3145917c3ac09cea4fa921519d508f6d4fe2f9f7"
+    },
+    "library.status.repoAdded": {
+      "value": "Repository hinzugefügt — {count} Websites gefunden.",
+      "baseTargetHash": "131111bc8dcd16cce8e8cb089651033e658cc729018101e22a82e450a755d09c",
+      "sourceHash": "336ee635e803ebb897bb8b0b46331db5ce73d64fd9521b9d89d36fd68739b8f4"
+    },
+    "library.status.repoRemoved": {
+      "value": "Repository entfernt.",
+      "baseTargetHash": "5b30e07b87ffa37886de9cd4415c0c56b9015e99839ca216a7d8796ae4200c11",
+      "sourceHash": "61f23e72bb79550230d19884c515d0a1fe19613b562beb5fd42b231f90505f93"
+    },
+    "library.status.removingRepo": {
+      "value": "Repository wird entfernt...",
+      "baseTargetHash": "33899f121c1e5e61c6c4db4718e5f059361206ebf7f3f1c970e480fd6fb565a0",
+      "sourceHash": "714d2b371263f3acb69d7bd4ac95cddc4078fb601e509922a921baeee9179351"
+    },
+    "common.unblock": {
+      "value": "Blockierung aufheben",
+      "baseTargetHash": "07dac2251bea6e6bfa7f14c1b05eb076a629bd4669d18cff74714e593e38b2b8",
+      "sourceHash": "beca82b990b5ef6433dcdf66043f03eebe41c507b13d733a229486cfa979d88e"
+    },
+    "popup.pauseRPCAlert": {
+      "value": "Web Presence ist derzeit ausgeschaltet. Klicke auf die Ein-/Aus-Schaltfläche, um es wieder einzuschalten.",
+      "baseTargetHash": "318cfef916c820bb5a6dbcfb035e36b5f845e6d661cbcbe8e3b16ab04c03c27d",
+      "sourceHash": "2cdc4d0d44d3804fc4d3f00048d4257bca53d88b5e8c58fbf2d81d408dc88714"
+    },
+    "popup.pauseRPCActive": {
+      "value": "Web Presence aktivieren",
+      "baseTargetHash": "e3f5a414057898c05fa7251df1080d7da23740dce943c4ca5c64f6131086ab8f",
+      "sourceHash": "fcc9e18b402714300799871eca1e1dd968c08481a3f34c0c5a1598403ff169ad"
+    },
+    "popup.pauseRPCDisable": {
+      "value": "Web Presence deaktivieren",
+      "baseTargetHash": "3cc53e0708e000ae1530db7f48260ff358ad5e3f32f78c188dfb81e07ad97bbb",
+      "sourceHash": "b77c5d3b4a9f01c70f8518e23bfec84c7717d9034810101f078196faa6abcb78"
+    },
+    "settings.rpcCommunication.disableHeading": {
+      "value": "Web Presence ausschalten?",
+      "baseTargetHash": "10377ed6422ba68fa994136adc4773a375b9e4602662c4adc1c70484e064569e",
+      "sourceHash": "bc74fc6aae7e336b4462c26039fa464a5db16ee1f20efc2712588216f42c7a7a"
+    },
+    "settings.rpcCommunication.disableBody": {
+      "value": "Discord-Aktivitäten werden nicht mehr aktualisiert.",
+      "baseTargetHash": "c06dabdd69a55c8f976dc6d402e33da18d72a283e5dc229fe61e7d995aa3d795",
+      "sourceHash": "c8e609b414c7c0555726fb64a84753b09fd468952a66f44de27a5d64faa3943d"
+    },
+    "settings.historyRecording": {
+      "value": "Aktivitätsverlauf",
+      "baseTargetHash": "a95a1848d2ab9ffc55cbf6fdb73a9940e6095db07131e795e61f30d8852d872d",
+      "sourceHash": "b284e74dcac020a8c306321ae877c87f345a9a9265cdfbe434e5da0ab28dbd04"
+    },
+    "settings.historyRecording.disableHeading": {
+      "value": "Aktivitätsverlauf deaktivieren?",
+      "baseTargetHash": "38f0a457e4eacda3a10f9a89fef93edd6735db99248094e5d5a876ef4b7ecb5e",
+      "sourceHash": "92a362c399057ee4174226365ee0e3fef915c31e2cb1d584126dea797ecae85a"
+    },
+    "settings.historyRecording.disableBody": {
+      "value": "Neue Aktivitäten werden nicht mehr zu deinem Verlauf hinzugefügt.",
+      "baseTargetHash": "8c8771f9a47345ef67ca393a3e8fbb56af039804d5286a42f7ef3f3f8bf4beca",
+      "sourceHash": "156c8a6aed9ca3bf25d890afeb649df66195803f47d0a534826955decd9408c4"
+    },
+    "translationEditor.nextUntranslated": {
+      "value": "Nächste unübersetzte Zeile",
+      "baseTargetHash": "1da0a2465b88b495638e6c50a44ad4a594750443c0a930fbad63f247e0e179e6",
+      "sourceHash": "ef7a294f3c469cdd2871313bc31ad0eab8b7a15c052796032338702254a44476"
+    },
+    "translationEditor.conflictTitle": {
+      "value": "Für {count} Schlüssel gibt es Konflikte zwischen offenen Pull Requests. Der älteste PR hat Vorrang; die übrigen PRs sind unten aufgeführt.",
+      "baseTargetHash": "f30c333fa531474a864f33498775fb657993ce05068579e2bf868af1126aad47",
+      "sourceHash": "c4bab7353d76ebc5bb680e1b801ade33f1eb616a868f0b4a9361cf3b2b85278b"
+    },
+    "translationEditor.submitStatus.conflict": {
+      "value": "Diese Zeile wurde inzwischen von jemand anderem geändert",
+      "baseTargetHash": "196af6f826761367d19c0b588215d46dff5514ad22c9a070f4270094d3c72ba5",
+      "sourceHash": "d1fb165711e79c1bc2f8ed307b9dffa3b4d4114d2d77fcbc8def66e079a65f81"
+    },
+    "translationEditor.submitStatus.needsReview": {
+      "value": "Die englische Quelle wurde nach Erstellung dieser Übersetzung geändert",
+      "baseTargetHash": "35d4eb6ad89c23b1780dfbc023c704798051ef2f69dd28c3716420582f74a751",
+      "sourceHash": "85ce2303f024f2df9c71a734198154efebec9a96c5e53b79e9f3a8c2c2d73763"
+    },
+    "translationEditor.submitStatus.rejected": {
+      "value": "Die Einreichung wurde bei der Validierung abgelehnt",
+      "baseTargetHash": "69f2d3d0bf13fe2f8e75e501676a2f97e44ef9d7632b3ecd6bd7bc66d8b23775",
+      "sourceHash": "4bdbb3cc6db357b4e456a7c7e560548f00f6943c37e9adaad9014d831fcc51e4"
+    },
+    "translationEditor.submitStatus.unverified": {
+      "value": "Das Verarbeitungsergebnis konnte nicht überprüft werden",
+      "baseTargetHash": "71359e78432e3a8126533b25448a4f2ef89dc06ab869367cefba5ee9cadc3309",
+      "sourceHash": "20ca9310671c3d57d5f924d62786de88189ded4e2bfe82fab4b8fc2ca7316873"
+    },
+    "translationEditor.submitStatus.error": {
+      "value": "Verarbeitung fehlgeschlagen",
+      "baseTargetHash": "5f1b10cfc1258db0504dd926eb731aa18506432ddcab17bf5eef23865a111ecd",
+      "sourceHash": "d7d1bdbceaa4d19fe251fe38c8d0ece80894887c55adfe5d3dae3c53ec8b2c95"
+    },
+    "translationEditor.submitStatus.other": {
+      "value": "Verarbeitung mit folgendem Status abgeschlossen: {key}",
+      "baseTargetHash": "d03efdb0edf2bbb13ab43dfee44114d14ed37771657f06b83d2c6764a0807574",
+      "sourceHash": "2a90c4252a94c1d9c32aa8ee92b0d61131632410ca4e1af975ed9811a604427b"
+    },
+    "translationEditor.submitModal.notPublished": {
+      "value": "Einreichungen für diese Sprache sind durch eine Einstellung der Projektverantwortlichen (published:false) in languages.json deaktiviert.",
+      "baseTargetHash": "ea1f9854540203390d2f8e83fc39ce6e5c134a72add54296ae7d08cf17713f8a",
+      "sourceHash": "705ddbae919ca1b33d4b565ac49c108a98e122f7dfbc819c5ddc417e3225f490"
+    },
+    "translationEditor.submitModal.lineChanged": {
+      "value": "{key}: Diese Zeile wurde inzwischen geändert",
+      "baseTargetHash": "f8d079c2f03973e2b490e2ae0a0737662026df7ac4f69e41b2c8788f0c3edc88",
+      "sourceHash": "49d5c7283b9723c31b8f7447f17608fdb9b36d7c4a52be253077a859c4e8b5f8"
+    },
+    "translationEditor.home.title": {
+      "value": "Sprachen",
+      "baseTargetHash": "995d61ed25c03d6aa9c0c72569782d8f9c66848db1dd0a39eabe7aca258c51d4",
+      "sourceHash": "01f63cd39ff0598b4183db4656a99ac892cfe3977ad500f6ca464c017c5b6a36"
+    },
+    "translationEditor.home.desc": {
+      "value": "Wähle eine Sprache aus, um ihren Übersetzungseditor zu öffnen.",
+      "baseTargetHash": "d9adfec289b67531de0c3f5d5933381a5a238f3c3d9c1556b597d0df57badb35",
+      "sourceHash": "cc754d2ce2dbca4a168208a862100437b7946b6dd333999871c6225a8ef48b32"
+    },
+    "translationEditor.home.wordsRemaining": {
+      "value": "{count} Wörter zu übersetzen",
+      "baseTargetHash": "ac51b04578a9905e0d75d7b985d231208df57772184ef1d43cdae9767ed9ac83",
+      "sourceHash": "c8bf2dfb8c67a565b914915f4ff83b35a0585ba93f4ee542853e937460ab584d"
+    },
+    "translationEditor.home.empty": {
+      "value": "Keine Sprachen verfügbar.",
+      "baseTargetHash": "861ce99811b2821c7e5afbc63d80e2da1bdbad1033d0809928f8426eb6a67469",
+      "sourceHash": "9cb8fc964fbb62cf6fed442e65c2c550cd584cdb5af2a4388ce0056bf2242bda"
+    },
+    "translationEditor.home.fileModal.title": {
+      "value": "Datei für {lang} auswählen",
+      "baseTargetHash": "c46ec05299797c679f3fbd13a664ab06ed2b45ae5933c1f62458a4da4bbf04e3",
+      "sourceHash": "3e2569939046412c0bf1ff1239af1dffa8304af68d045df54401c431494f7a09"
+    },
+    "translationEditor.home.publishedProgress": {
+      "value": "Veröffentlicht: {percent} %",
+      "baseTargetHash": "90344ad432b9e5f07e12d0652656616837f046c20830d0c714d05bda83f9cc7e",
+      "sourceHash": "1e0e20c7bef7a125666125e4d6789492e676485b530d5087f36f5b43c5d29d84"
+    },
+    "translationEditor.home.publishedHint": {
+      "value": "Anteil der auf GitHub akzeptierten Übersetzungen",
+      "baseTargetHash": "2530eb6bbeaacf0a98aab34479fe457cd23946b7a032493058a98c2f812fcec0",
+      "sourceHash": "d3132d63312475a5d15f64998260551a6b716aa55d066a972d5505cbe54a581c"
+    },
+    "translationEditor.qa.plural": {
+      "value": "{key}: Zugehörige Pluralform fehlt",
+      "baseTargetHash": "99f14ca46c4001afae04a8d2a41415f2da17b1bb791c4797106ffdd044364768",
+      "sourceHash": "c381c2334c7ea4b4a8b36cc739737b85c9eeb80fc46c11e44a9269e952f3249b"
+    },
+    "translationEditor.qa.invalidJson": {
+      "value": "Ungültiges JSON in der Sprachdatei: {error}",
+      "baseTargetHash": "c7f5cd3a02328f0cee417263bfb330cc9324a37de8d33855ebc201d2463ef497",
+      "sourceHash": "a8d78e158018a7b99648d36ba82b79e3b7cf298fcfe5de87c869d78f3a6aaaed"
+    },
+    "translationEditor.stillCorrect": {
+      "value": "Weiterhin korrekt",
+      "baseTargetHash": "4930f9140655ccc2e90dc574e7452fa168b6f4fc26bf1142db779462e7c0a4cb",
+      "sourceHash": "804bce4260c19a0ab79769b08d1bf977be5a93651cbda5bc3f72f3b5a51aca80"
+    },
+    "translationEditor.discussion.title": {
+      "value": "Diskussion zum Übersetzungsschlüssel",
+      "baseTargetHash": "6956bfadb9cd41557c444c053752fa8d2fa427d662b2bd0fa54e14b9ef534ae3",
+      "sourceHash": "3cd87e41f2f2541a1058b541bf28fd9bde23a26d1646f8fb3e6b7921efd5e74a"
+    },
+    "translationEditor.discussion.preview.empty": {
+      "value": "Keine Vorschau verfügbar. Schreibe zuerst etwas Markdown.",
+      "baseTargetHash": "40c50e41ac010e8b9353d9ef0699de11fb65e833a9ac52b2758f0de1476437df",
+      "sourceHash": "e3c67065e68445bc3d33f092f7274b743390f35eb08cf19d5f8dd3fc92a3dd0c"
+    },
+    "translationEditor.discussion.errorRateLimit": {
+      "value": "GitHub-Anfragelimit erreicht. Versuche es später erneut.",
+      "baseTargetHash": "30b576b9d7d2438cc1c9ea5a5d221c5482785f11904325921b1dea0f15269c5b",
+      "sourceHash": "4a609f4ab53b973f9dbb09be538710b46bf5aa38766baed9896749c893cfc64a"
+    }
+  }
+}
