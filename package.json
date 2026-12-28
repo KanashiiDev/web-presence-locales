@@ -7,7 +7,8 @@
   "scripts": {
     "validate": "node tools/bin/validate.js",
     "dry-run": "node tools/bin/dry-run.js",
-    "manifest": "node tools/bin/manifest.js --write"
+    "manifest": "node tools/bin/manifest.js --write",
+    "bulk-submit": "node tools/bin/bulk-submit.js"
   },
   "engines": {
     "node": ">=24.22.1"
